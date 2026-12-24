@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="{{ site.language }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ canonical }}">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ base }}/feed.xml">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ page_title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:type" content="{{ og_type }}">
+{% if site.pinterest_verify %}<meta name="p:domain_verify" content="{{ site.pinterest_verify }}">
+{% endif %}{% if og_image %}<meta property="og:image" content="{{ og_image }}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">{% endif %}
+<link rel="stylesheet" href="{{ base }}/static/style.css">
+{% block head %}{% endblock %}
+{{ ads.head | safe }}
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="{{ base }}/">{{ site.name }}</a>
+    <nav><a href="{{ base }}/archive/">Archive</a><a href="{{ base }}/about/">About</a><a href="{{ base }}/contact/">Contact</a></nav>
+  </div>
+</header>
+{% if ads.top_banner %}<div class="ad ad-top desktop-only">{{ ads.top_banner | safe }}</div>{% endif %}
+{% if ads.mobile_banner %}<div class="ad ad-top mobile-only">{{ ads.mobile_banner | safe }}</div>{% endif %}
+<div class="wrap layout">
+  <main>{% block main %}{% endblock %}</main>
+  {% if ads.sidebar %}<aside class="sidebar desktop-only"><div class="ad ad-sidebar">{{ ads.sidebar | safe }}</div></aside>{% endif %}
+</div>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; {{ year }} {{ site.name }} · <a href="{{ base }}/about/">About</a> · <a href="{{ base }}/privacy/">Privacy</a> · <a href="{{ base }}/contact/">Contact</a> · <a href="{{ base }}/feed.xml">RSS</a></p>
+    <p class="muted">Articles are researched and drafted with AI assistance from public reporting, and link to their sources.</p>
+  </div>
+</footer>
+{{ ads.body_end | safe }}
+</body>
+</html>

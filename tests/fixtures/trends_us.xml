@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ht="https://trends.google.com/trending/rss" version="2.0">
+<channel>
+<title>Daily Search Trends</title>
+<item>
+  <title>nz vs ind</title>
+  <ht:approx_traffic>2000+</ht:approx_traffic>
+  <description/>
+  <link>https://trends.google.com/trending/rss?geo=US</link>
+  <pubDate>Mon, 26 Oct 2026 23:50:00 -0700</pubDate>
+  <ht:picture>https://encrypted-tbn3.gstatic.com/images?q=x</ht:picture>
+  <ht:picture_source>Cricinfo</ht:picture_source>
+  <ht:news_item>
+    <ht:news_item_title>New Zealand hope to salvage series as India brace for Wellington wind</ht:news_item_title>
+    <ht:news_item_snippet/>
+    <ht:news_item_url>https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-3rd-t20i-1539434/match-preview</ht:news_item_url>
+    <ht:news_item_source>Cricinfo</ht:news_item_source>
+  </ht:news_item>
+  <ht:news_item>
+    <ht:news_item_title>New Zealand vs. India live score, win probability for 3rd T20I in Wellington</ht:news_item_title>
+    <ht:news_item_snippet/>
+    <ht:news_item_url>https://sports.yahoo.com/articles/zealand-vs-india-live-score-060002758.html</ht:news_item_url>
+    <ht:news_item_source>Yahoo Sports</ht:news_item_source>
+  </ht:news_item>
+</item>
+<item>
+  <title>aurora forecast</title>
+  <ht:approx_traffic>50,000+</ht:approx_traffic>
+  <description/>
+  <pubDate>Mon, 26 Oct 2026 21:10:00 -0700</pubDate>
+  <ht:news_item>
+    <ht:news_item_title>Northern lights may be visible across northern US tonight</ht:news_item_title>
+    <ht:news_item_snippet>A strong geomagnetic storm watch has been issued.</ht:news_item_snippet>
+    <ht:news_item_url>https://example.com/aurora</ht:news_item_url>
+    <ht:news_item_source>Example News</ht:news_item_source>
+  </ht:news_item>
+</item>
+<item>
+  <title>no news topic</title>
+  <ht:approx_traffic>500+</ht:approx_traffic>
+  <pubDate>Mon, 26 Oct 2026 20:00:00 -0700</pubDate>
+</item>
+</channel>
+</rss>

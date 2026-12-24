@@ -1,0 +1,64 @@
+# ---- Site ----
+site:
+  name: "TrendPress"
+  tagline: "What the world is searching for today, explained."
+  # Your public URL, no trailing slash. For GitHub Pages this is
+  # https://<github-username>.github.io/<repo-name>  (or your custom domain).
+  base_url: "https://trendpress-daily.github.io"
+  language: "en"
+  author: "TrendPress Desk"
+  contact_url: "https://github.com/trendpress-daily/trendpress-daily.github.io/issues/new"   # linked from the Contact page
+  pinterest_verify: "3edd14b741ac0e0c135788745c214130"      # code from Pinterest's "Add HTML tag" (only the content="..." part)
+  direct_link_text: "See today's offer from our advertiser"   # wording of the Adsterra direct link
+
+# ---- Trends ----
+trends:
+  # Google Trends country codes. US/GB/CA/AU traffic pays the most on ad networks.
+  geos: ["US"]
+  posts_per_day: 2          # articles written per run (keep this modest)
+  min_news_items: 1         # skip trends that have no news coverage to cite
+  skip_repeat_days: 5       # don't write about the same topic again within N days
+  # Topics containing any of these words are skipped (case-insensitive).
+  blocklist: ["porn", "nude", "onlyfans", "leaked", "xxx"]
+
+# ---- Writer (Claude API) ----
+writer:
+  model: "claude-opus-5-5"
+  effort: "medium"          # low | medium | high
+  web_search: true          # let the model research the topic on the web
+  max_searches: 4
+  min_words: 600
+
+# ---- Threads ----
+threads:
+  enabled: true
+  # "reply": post the hook text, then add the link as a reply (links in the
+  #          main post tend to get less reach on Threads).
+  # "attach": put the link card directly on the main post.
+  link_mode: "reply"
+  max_posts_per_run: 3
+  # Seconds to wait between Threads posts so the account doesn't look spammy.
+  delay_between_posts: 90
+  hashtags: true            # Threads allows one topic tag per post
+
+# ---- LinkedIn, Pinterest, Quora (see SOCIAL-GUIDE.md) ----
+social:
+  enabled: true             # write drafts and open one review issue per article
+  effort: "low"             # low | medium | high
+  pins_feed: true           # false = pins.xml stays empty, so Pinterest posts nothing
+  review_issues: false      # true = also open a public GitHub issue with the drafts of each article
+
+# ---- Ads (Adsterra) ----
+# Put each Adsterra code in a file named after its slot, such as ads/native.html.
+# A GitHub secret with the name below is used instead when it is set.
+# A slot with neither is left out.
+ads:
+  slots:
+    head: ADSTERRA_HEAD                 # anything Adsterra says to put in <head> (e.g. Popunder)
+    top_banner: ADSTERRA_BANNER_TOP     # 728x90 banner, shown on desktop
+    mobile_banner: ADSTERRA_BANNER_MOBILE  # 320x50 banner, shown on phones
+    in_article: ADSTERRA_IN_ARTICLE     # 300x250 banner, placed mid-article
+    native: ADSTERRA_NATIVE             # Native Banner, shown under each article
+    sidebar: ADSTERRA_SIDEBAR           # 160x600 / 300x250, sidebar on desktop
+    direct_link: ADSTERRA_DIRECT_LINK   # direct link / Smartlink address, shown as a labelled ad under each article
+    body_end: ADSTERRA_BODY_END         # Social Bar / anything that goes before </body>

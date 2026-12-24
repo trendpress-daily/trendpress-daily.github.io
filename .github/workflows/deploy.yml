@@ -1,0 +1,64 @@
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["README.md", "content/posts/**", "data/**"]   # publish.yml handles new articles
+  workflow_dispatch:
+  workflow_call:
+    outputs:
+      base_url:
+        value: ${{ jobs.build.outputs.base_url }}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      base_url: ${{ steps.url.outputs.base_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - id: pages
+        uses: actions/configure-pages@v5
+      - id: url
+        run: echo "base_url=${{ vars.SITE_BASE_URL || steps.pages.outputs.base_url }}" >> "$GITHUB_OUTPUT"
+      - name: Build site
+        env:
+          SITE_BASE_URL: ${{ steps.url.outputs.base_url }}
+          ADSTERRA_HEAD: ${{ secrets.ADSTERRA_HEAD }}
+          ADSTERRA_BANNER_TOP: ${{ secrets.ADSTERRA_BANNER_TOP }}
+          ADSTERRA_BANNER_MOBILE: ${{ secrets.ADSTERRA_BANNER_MOBILE }}
+          ADSTERRA_IN_ARTICLE: ${{ secrets.ADSTERRA_IN_ARTICLE }}
+          ADSTERRA_NATIVE: ${{ secrets.ADSTERRA_NATIVE }}
+          ADSTERRA_SIDEBAR: ${{ secrets.ADSTERRA_SIDEBAR }}
+          ADSTERRA_DIRECT_LINK: ${{ secrets.ADSTERRA_DIRECT_LINK }}
+          ADSTERRA_BODY_END: ${{ secrets.ADSTERRA_BODY_END }}
+        run: python -m autoblog.cli build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

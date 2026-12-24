@@ -1,0 +1,61 @@
+name: Publish new articles
+
+# Runs when new articles are added: rebuilds the site, posts to Threads and opens the review issues.
+on:
+  push:
+    branches: [main]
+    paths: ["content/posts/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-posts
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit
+
+  promote:
+    needs: publish
+    runs-on: ubuntu-latest
+    env:
+      HAS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Give GitHub Pages a minute to go live
+        run: sleep 60
+      - name: Post to Threads
+        if: ${{ env.HAS_TOKEN == 'true' }}
+        env:
+          SITE_BASE_URL: ${{ needs.publish.outputs.base_url }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+        run: python -m autoblog.cli promote
+      - name: Open review issues for LinkedIn, Pinterest and Quora
+        if: ${{ !cancelled() }}
+        env:
+          SITE_BASE_URL: ${{ needs.publish.outputs.base_url }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m autoblog.cli open-issues
+      - name: Save posting state
+        if: always()
+        run: |
+          git config user.name "trendpress-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Social posts $(date -u +%F)"
+          git pull --rebase && git push

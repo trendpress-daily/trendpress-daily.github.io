@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="hero">
+  <h1>{{ heading or site.tagline }}</h1>
+</section>
+{% if not posts %}<p class="muted">No articles yet. The first ones will appear after the next daily run.</p>{% endif %}
+<ul class="post-list">
+{% for p in posts %}
+  <li>
+    <a href="{{ p.url }}"><h2>{{ p.meta.title }}</h2></a>
+    <p class="meta">{{ p.date_human }} · {{ p.minutes }} min read{% if p.meta.tags %} · {{ p.meta.tags[:3] | join(", ") }}{% endif %}</p>
+    <p>{{ p.meta.description }}</p>
+  </li>
+  {% if loop.index == [4, posts|length]|min and ads.native %}<li class="ad ad-native">{{ ads.native | safe }}</li>{% endif %}
+{% endfor %}
+</ul>
+{% if show_archive %}<p><a href="{{ base }}/archive/">See all articles &rarr;</a></p>{% endif %}
+{% endblock %}

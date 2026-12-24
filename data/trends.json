@@ -1,0 +1,213 @@
+{
+  "collected_at": "2026-12-23T23:58:46+00:00",
+  "trends": [
+    {
+      "query": "spurs vs nets",
+      "geo": "US",
+      "traffic": 10000,
+      "published": "2026-12-23T15:30:00-08:00",
+      "news": [
+        {
+          "title": "Nets vs. Spurs preview: A tall task before Christmas",
+          "url": "https://www.netsdaily.com/nets-game-previews/118045/brooklyn-nets-san-antonio-spurs-preview-score-victor-wembanyama",
+          "source": "NetsDaily",
+          "snippet": ""
+        },
+        {
+          "title": "Don't Sleep on Brooklyn: Preview, How to Watch Spurs Take on Nets Before Friday's Finals Rematch",
+          "url": "https://sports.yahoo.com/nba/articles/dont-sleep-brooklyn-preview-watch-183906804.html",
+          "source": "Yahoo Sports",
+          "snippet": ""
+        },
+        {
+          "title": "Spurs vs. Nets: How to watch the game, who's starting, who's out",
+          "url": "https://www.expressnews.com/sports/spurs/article/spurs-vs-nets-watch-game-starting-22593530.php",
+          "source": "San Antonio Express-News",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "stanford vs oregon state",
+      "geo": "US",
+      "traffic": 10000,
+      "published": "2026-12-23T15:30:00-08:00",
+      "news": [
+        {
+          "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Stanford-Oregon State",
+          "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-stanford-oregon-state-145848143.html",
+          "source": "Yahoo Sports",
+          "snippet": ""
+        },
+        {
+          "title": "How to watch Stanford vs Oregon State: Poinsettia Bowl live stream, TV channel, start time",
+          "url": "https://sports.yahoo.com/college-football/articles/watch-stanford-vs-oregon-state-232000680.html",
+          "source": "Yahoo Sports",
+          "snippet": ""
+        },
+        {
+          "title": "The sounds of college football are back in San Diego",
+          "url": "https://fox5sandiego.com/news/local-news/san-diego/poinsettia-bowl-returns-san-diego/",
+          "source": "FOX 5 San Diego & KUSI News",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "jazz vs knicks",
+      "geo": "US",
+      "traffic": 5000,
+      "published": "2026-12-23T15:30:00-08:00",
+      "news": [
+        {
+          "title": "Utah Jazz @ New York Knicks Odds",
+          "url": "https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-new-york-knicks-36460276",
+          "source": "FanDuel Sportsbook",
+          "snippet": ""
+        },
+        {
+          "title": "Utah Jazz vs New York Knicks Prediction, Picks & Odds | NBA Wednesday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/utah-jazz-vs-new-york-knicks-prediction-odds-6019985/",
+          "source": "Sportsgambler",
+          "snippet": ""
+        },
+        {
+          "title": "Jazz Injury Report vs. Knicks: Updates on Darryn Peterson, Jalen Brunson",
+          "url": "https://www.si.com/nba/jazz/onsi/jazz-injury-report-vs-knicks-updates-on-darryn-peterson-jalen-brunson",
+          "source": "Sports Illustrated",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "rockets vs 76ers",
+      "geo": "US",
+      "traffic": 5000,
+      "published": "2026-12-23T15:30:00-08:00",
+      "news": [
+        {
+          "title": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
+          "url": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets",
+          "source": "ESPN",
+          "snippet": ""
+        },
+        {
+          "title": "Tyrese Maxey Shooting Decides Whether Rockets Roll In Philadelphia",
+          "url": "https://sports.yahoo.com/nba/articles/tyrese-maxey-shooting-decides-whether-223344708.html",
+          "source": "Yahoo Sports",
+          "snippet": ""
+        },
+        {
+          "title": "LeBron James ruled out for Sixers’ game vs. the Rockets on Wednesday amid Nike controversy",
+          "url": "https://www.inquirer.com/sixers/76ers-lebron-james-joel-embiid-sciatica-houston-rockets-20261222.html",
+          "source": "Inquirer.com",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "trail blazers vs celtics",
+      "geo": "US",
+      "traffic": 2000,
+      "published": "2026-12-23T15:40:00-08:00",
+      "news": [
+        {
+          "title": "Trail Blazers at Celtics preview: Jayson Tatum has an opportunity to set a Celtics’ record",
+          "url": "https://www.bostonglobe.com/2026/12/23/sports/celtics-trail-blazers-preview-december-23/",
+          "source": "The Boston Globe",
+          "snippet": ""
+        },
+        {
+          "title": "Portland Trail Blazers (17-11) at Boston Celtics (21-8) Game #30 12/23/26",
+          "url": "https://sports.yahoo.com/nba/articles/portland-trail-blazers-17-11-213000253.html",
+          "source": "Yahoo Sports",
+          "snippet": ""
+        },
+        {
+          "title": "Portland Trail Blazers vs Boston Celtics Prediction, Picks & Odds | NBA Wednesday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/portland-trail-blazers-vs-boston-celtics-prediction-odds-6019992/",
+          "source": "Sportsgambler",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "travis barker and kourtney kardashian",
+      "geo": "US",
+      "traffic": 2000,
+      "published": "2026-12-23T15:40:00-08:00",
+      "news": [
+        {
+          "title": "Kourtney Kardashian and Travis Barker Help Alabama Barker Celebrate Early 21st Birthday: ‘Always Be My Baby Girl’",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kourtney-kardashian-travis-barker-help-193557114.html",
+          "source": "Yahoo",
+          "snippet": ""
+        },
+        {
+          "title": "Travis Barker Shares Emotional Speech During Daughter Alabama Barker’s 21st Birthday Dinner",
+          "url": "https://people.com/travis-barker-shares-emotional-speech-during-daughter-alabama-barker-21st-birthday-12402859",
+          "source": "People.com",
+          "snippet": ""
+        },
+        {
+          "title": "Travis Barker Shares Heartfelt Speech at Daughter Alabama Barker’s 21st Birthday Dinner",
+          "url": "https://www.eonline.com/news/1438979/inside-travis-barkers-daughter-alabama-barkers-21st-birthday-dinner",
+          "source": "E! News",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "jade chan blind one eye",
+      "geo": "US",
+      "traffic": 500,
+      "published": "2026-12-23T15:30:00-08:00",
+      "news": [
+        {
+          "title": "NYC powder attack suspect linked to 2 incidents in Manhattan",
+          "url": "https://abc7ny.com/post/nyc-powder-attack-suspect-linked-2-incidents-manhattan/20189504/",
+          "source": "ABC7 New York",
+          "snippet": ""
+        },
+        {
+          "title": "Woman arrested after two alleged bleach attacks on New York subway",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
+          "source": "The Guardian",
+          "snippet": ""
+        },
+        {
+          "title": "Woman blind in left eye after New York City powder attack, suspect appears in court",
+          "url": "https://abcnews.com/US/woman-blind-left-eye-after-new-york-city/story?id=139149112",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "paul giamatti",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-23T15:30:00-08:00",
+      "news": [
+        {
+          "title": "‘The Debut’ review: It’s Julianne Moore’s show in Jesse Eisenberg’s dramedy",
+          "url": "https://www.seattletimes.com/entertainment/movies/the-debut-review-its-julianne-moores-show-in-jesse-eisenbergs-dramedy/",
+          "source": "The Seattle Times",
+          "snippet": ""
+        },
+        {
+          "title": "In ‘The Debut,’ Julianne Moore seizes center stage : Pop Culture Happy Hour",
+          "url": "https://www.npr.org/transcripts/nx-s1-6088792",
+          "source": "NPR",
+          "snippet": ""
+        },
+        {
+          "title": "Jesse Eisenberg On His Career And 'The Debut' -- The Actor's Side",
+          "url": "https://deadline.com/video/jesse-eisenberg-career-interview-the-debut/",
+          "source": "Deadline",
+          "snippet": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block head %}<script type="application/ld+json">{{ json_ld | safe }}</script>{% endblock %}
+{% block main %}
+<article class="post">
+  <p class="kicker">Trending in {{ post.meta.geo }} · searched as “{{ post.meta.topic }}”</p>
+  <h1>{{ post.meta.title }}</h1>
+  <p class="meta">{{ post.date_human }} · {{ post.minutes }} min read · {{ site.author }}</p>
+  <div class="content">{{ post.body_html | safe }}</div>
+  {% if post.meta.sources %}
+  <section class="sources">
+    <h2>Sources</h2>
+    <ol>{% for s in post.meta.sources %}<li><a href="{{ s.url }}" rel="noopener nofollow" target="_blank">{{ s.title }}</a>{% if s.source %} <span class="muted">({{ s.source }})</span>{% endif %}</li>{% endfor %}</ol>
+  </section>
+  {% endif %}
+  {% if post.meta.tags %}<p class="tags">{% for t in post.meta.tags %}<span>{{ t }}</span>{% endfor %}</p>{% endif %}
+</article>
+{% if ads.direct_link %}<p class="ad sponsor"><span>Advertisement</span><a href="{{ ads.direct_link }}" rel="sponsored nofollow noopener" target="_blank">{{ site.direct_link_text or "See today's offer from our advertiser" }}</a></p>{% endif %}
+{% if ads.native %}<div class="ad ad-native">{{ ads.native | safe }}</div>{% endif %}
+{% if related %}
+<section class="related">
+  <h2>More trending stories</h2>
+  <ul>{% for r in related %}<li><a href="{{ r.url }}">{{ r.meta.title }}</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% endblock %}

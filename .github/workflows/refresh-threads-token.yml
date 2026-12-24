@@ -1,0 +1,30 @@
+name: Refresh Threads token
+
+# Threads long-lived tokens expire after 60 days. This refreshes it every
+# 1st and 15th of the month and saves the new token back into the repo secret.
+on:
+  schedule:
+    - cron: "0 3 1,15 * *"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      HAS_PAT: ${{ secrets.GH_PAT != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Refresh token
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          NEW_TOKEN_FILE: ${{ runner.temp }}/token
+        run: python -m autoblog.cli refresh-threads-token
+      - name: Save new token as repo secret
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        if: ${{ env.HAS_PAT == 'true' }}
+        run: gh secret set THREADS_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" < "${{ runner.temp }}/token"

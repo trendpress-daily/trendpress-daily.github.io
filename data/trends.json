@@ -1,256 +1,262 @@
 {
-  "collected_at": "2026-12-24T00:48:13+00:00",
+  "collected_at": "2026-12-24T12:49:32+00:00",
   "trends": [
     {
-      "query": "bruce willis",
-      "geo": "US",
-      "traffic": 5000,
-      "published": "2026-12-23T16:20:00-08:00",
-      "news": [
-        {
-          "title": "My husband Bruce Willis has FTD. We don't know who else does | Opinion",
-          "url": "https://www.usatoday.com/story/opinion/2026/12/22/bruce-willis-dementia-die-hard-christmas-movie/93296235007/",
-          "source": "USA Today",
-          "snippet": ""
-        },
-        {
-          "title": "Bruce Willis’ wife says he can no longer say Die Hard line synonymous with ‘holiday joy’",
-          "url": "https://www.the-independent.com/arts-entertainment/films/news/bruce-willis-die-hard-dementia-b3107825.html",
-          "source": "The Independent",
-          "snippet": ""
-        },
-        {
-          "title": "Bruce Willis’ Family Reportedly Bracing For A ‘Difficult Christmas’ As His Ability To Communicate Declines Further",
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/bruce-willis-family-reportedly-bracing-210000891.html",
-          "source": "Yahoo",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "white christmas",
-      "geo": "US",
-      "traffic": 5000,
-      "published": "2026-12-23T16:20:00-08:00",
-      "news": [
-        {
-          "title": "White Christmas forecast hinges on a holiday week storm",
-          "url": "https://weather.com/2026/12/23/holiday/christmas/white-christmas-forecast-el-nino-2026",
-          "source": "The Weather Channel",
-          "snippet": ""
-        },
-        {
-          "title": "White or Green Christmas? See what the snow forecast map shows",
-          "url": "https://www.usatoday.com/story/graphics/2026/12/23/white-or-green-christmas-see-snow-forecast-map/93332454007/",
-          "source": "USA Today",
-          "snippet": ""
-        },
-        {
-          "title": "Exclusive FOX Weather White Christmas forecast: Which regions have the best odds of snow?",
-          "url": "https://www.foxweather.com/weather-news/exclusive-fox-weather-white-christmas-forecast-regions-2026",
-          "source": "FOX Weather",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "jason momoa",
+      "query": "fidelity data breach cyberattack",
       "geo": "US",
       "traffic": 2000,
-      "published": "2026-12-23T16:30:00-08:00",
+      "published": "2026-12-24T04:20:00-08:00",
       "news": [
         {
-          "title": "Adria Arjona and Jason Momoa Show Their Wild Couple Shoe Style at the ‘SNL’ After Party",
-          "url": "https://wwd.com/footwear-news/shoe-trends/adria-arjona-jason-momoa-couple-shoe-style-snl-1239508291/",
-          "source": "WWD",
+          "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+          "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+          "source": "The Guardian",
           "snippet": ""
         },
         {
-          "title": "Jason Momoa and Adria Arjona's Couple Shoe Style [PHOTOS]",
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/jason-momoa-adria-arjonas-couple-173617953.html",
+          "title": "1.2 million Fidelity customers’ details at risk after cyberattack",
+          "url": "https://www.yahoo.com/news/world/articles/1-2-million-fidelity-customers-110510274.html",
           "source": "Yahoo",
           "snippet": ""
         },
         {
-          "title": "Momoa and Arjona Coordinate Bold Shoe Styles in New York",
-          "url": "https://cwibc.co.id/en/momoa-arjona-couple-shoe-style",
-          "source": "cwibc.co.id",
+          "title": "All the major organisations hit by cyber attacks as hackers target Fidelity",
+          "url": "https://www.independent.co.uk/news/uk/home-news/fidelity-breach-customer-information-uk-cyber-attack-b3107714.html",
+          "source": "The Independent",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "the night before",
+      "query": "날씨",
       "geo": "US",
       "traffic": 500,
-      "published": "2026-12-23T16:30:00-08:00",
+      "published": "2026-12-24T03:50:00-08:00",
       "news": [
         {
-          "title": "Texans vs. Eagles Injury Report",
-          "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
-          "source": "Philadelphia Eagles",
+          "title": "포근한 이브, 매서운 성탄절",
+          "url": "https://www.chosun.com/national/transport-environment/2026/12/24/CZJXPKVQHNETRJQRFVQCOKRY4U/",
+          "source": "조선일보",
           "snippet": ""
         },
         {
-          "title": "Houston Texans at Philadelphia Eagles on Thursday Night Football: How to Watch, Listen, & Live Stream",
-          "url": "https://www.houstontexans.com/news/houston-texans-at-philadelphia-eagles-on-thursday-night-football-how-to-watch-listen-live-stream",
-          "source": "Houston Texans",
+          "title": "내일 충청·호남에 많은 눈‥서울 아침 영하 1도",
+          "url": "https://imnews.imbc.com/replay/2026/nw1700/article/10003017_36981.html",
+          "source": "MBC 뉴스",
           "snippet": ""
         },
         {
-          "title": "Houston Texans at Philadelphia Eagles: The Chronicle's sports staff makes its Christmas Eve picks",
-          "url": "https://sports.yahoo.com/betting/articles/houston-texans-philadelphia-eagles-chronicles-223745217.html",
-          "source": "Yahoo Sports",
+          "title": "성탄 연휴 내내 ‘꽁꽁’…모레 서울 -13도",
+          "url": "https://ichannela.com/news/detail/000000566112.do",
+          "source": "채널A",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "zooey deschanel",
+      "query": "guardians of the galaxy vol 3",
       "geo": "US",
-      "traffic": 500,
-      "published": "2026-12-23T16:30:00-08:00",
+      "traffic": 200,
+      "published": "2026-12-24T04:30:00-08:00",
       "news": [
         {
-          "title": "Video: ELF Clip Has Will Ferrell, Zooey Deschanel Sing Duet",
-          "url": "https://www.broadwayworld.com/bwwtv/article/Video-ELF-Clip-Has-Will-Ferrell-Zooey-Deschanel-Sing-Duet-20261223",
-          "source": "BroadwayWorld",
+          "title": "Marvel Unveils Its Next Threequel Movie After Ant-Man 3 & Guardians 3",
+          "url": "https://thedirect.com/article/marvel-ant-man-3-guardians-vol-3-threequel-movie",
+          "source": "The Direct",
           "snippet": ""
         },
         {
-          "title": "Andy Richter reveals why one of his favorite ‘Elf’ scenes could have been creepy",
-          "url": "https://ew.com/andy-richter-reveals-elf-scene-could-have-been-creepy-12344241",
+          "title": "Spider-Man: Beyond The Spider-Verse's Trailer Has Everyone Saying The Same Thing",
+          "url": "https://www.yahoo.com/entertainment/videos/spider-man-beyond-spider-verses-131500947.html",
+          "source": "Yahoo",
+          "snippet": ""
+        },
+        {
+          "title": "Beyond the Spider-Verse – The Most Hyped Animated Movie Ever?",
+          "url": "https://q30tv.com/entertainment/entertainment-report/film/beyond-the-spider-verse-the-most-hyped-animated-movie-ever/",
+          "source": "Q30 Television",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "spotify outage",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-24T04:10:00-08:00",
+      "news": [
+        {
+          "title": "Is Spotify Down? The Latest on the Outage",
+          "url": "https://tech.yahoo.com/streaming/articles/spotify-down-latest-outage-163140977.html",
+          "source": "Yahoo Tech",
+          "snippet": ""
+        },
+        {
+          "title": "Spotify outage in Spain: playback problems on Christmas Eve",
+          "url": "https://karlobag.eu/en/technology/spotify-outage-in-spain-on-christmas-eve-playback-failures-login-issues-and-disr-zax3b/",
+          "source": "KarloBag.eu",
+          "snippet": ""
+        },
+        {
+          "title": "Spotify Not Working on PC or Mac? Spotify’s Own Fixes",
+          "url": "https://adigitalboom.com/guides/spotify-not-working-on-pc/",
+          "source": "Digital Boom",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "alyssa milano",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-24T03:50:00-08:00",
+      "news": [
+        {
+          "title": "People Are Struggling To Recognize Alyssa Milano In This Totally Unedited Photo",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/people-struggling-recognize-alyssa-milano-153959875.html",
+          "source": "Yahoo",
+          "snippet": ""
+        },
+        {
+          "title": "‘Who’s the Boss?’ Star Tony Danza Pens Heartfelt Message to TV Daughter Alyssa Milano to Mark Her 54th Birthday",
+          "url": "https://people.com/tony-danza-pays-tribute-to-tv-daughter-alyssa-milano-12407034",
+          "source": "People.com",
+          "snippet": ""
+        },
+        {
+          "title": "Alyssa Milano celebrates 54th birthday with ‘no makeup, no filter’ selfie",
+          "url": "https://ew.com/alyssa-milano-celebrates-54th-birthday-no-makeup-no-filter-selfie-12397467",
           "source": "Entertainment Weekly",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "grayson allen",
+      "query": "dale earnhardt jr.",
       "geo": "US",
-      "traffic": 500,
-      "published": "2026-12-23T16:20:00-08:00",
+      "traffic": 100,
+      "published": "2026-12-24T04:30:00-08:00",
       "news": [
         {
-          "title": "Hornets Postgame | Grayson Allen - 12/16/26 | Charlotte Hornets",
-          "url": "https://www.nba.com/hornets/videos/hornets-postgame-grayson-allen-12-16-26",
-          "source": "NBA.com",
+          "title": "NASCAR Hall of Famer Dale Earnhardt Jr. Takes Aim at Drivers Who Publicly Shame Young Competitors",
+          "url": "https://sports.yahoo.com/nascar/articles/nascar-hall-famer-dale-earnhardt-005937610.html",
+          "source": "Yahoo Sports",
           "snippet": ""
         },
         {
-          "title": "Grayson Allen Injury: Exits to locker room",
-          "url": "https://www.rotowire.com/basketball/headlines/grayson-allen-injury-exits-to-locker-room-545281",
-          "source": "RotoWire",
+          "title": "NASCAR’s Dale Earnhardt Jr. Opens Up on Pay Driver Debate and Charter Opportunity",
+          "url": "https://heavy.com/sports/nascar/nascars-dale-earnhardt-jr-opens-up-on-pay-driver-debate-and-charter-opportunity/",
+          "source": "Heavy.com",
           "snippet": ""
         },
         {
-          "title": "What happened to Grayson Allen? Live injury updates for Hornets at Magic on Wednesday 12/23/26",
-          "url": "https://dknetwork.draftkings.com/2026/12/23/what-happened-to-grayson-allen-live-injury-updates-for-hornets-at-magic-on-wednesday-12-23-26/",
-          "source": "DraftKings Network",
+          "title": "Briscoe, Earnhardt Jr. Announce Co-Ownership of Sprint Car Team",
+          "url": "https://www.performanceracing.com/magazine/industry-news/12-18-2026/briscoe-earnhardt-jr-announce-co-ownership-sprint-car-team",
+          "source": "Performance Racing Industry",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "kai trump",
+      "query": "gary player pnc championship exit",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-23T16:30:00-08:00",
+      "traffic": 100,
+      "published": "2026-12-24T04:30:00-08:00",
       "news": [
         {
-          "title": "Kai Trump Shares Rare Tiger Woods Photos in Emotional Family Tribute",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kai-trump-shares-rare-tiger-170026513.html",
+          "title": "Finishing in style: Gary Player makes team eagle on final hole at PNC Championship",
+          "url": "https://www.golfchannel.com/pga-tour-champions/news/gary-player-eagles-36th-hole-at-final-pnc-championship",
+          "source": "Golf Channel",
+          "snippet": ""
+        },
+        {
+          "title": "91-year-old Gary Player isn't retiring, but this is his last PNC Championship",
+          "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/19/gary-player-last-pnc-championship-but-not-retiring/93313157007/",
+          "source": "Golfweek",
+          "snippet": ""
+        },
+        {
+          "title": "Emotional Gary Player bids farewell to PNC Championship with a remarkable pledge",
+          "url": "https://www.golfmagic.com/tour/pga-tour/emotional-gary-player-bids-farewell-pnc-championship-remarkable-pledge",
+          "source": "Golfmagic",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "january 2027 air jordan releases",
+      "geo": "US",
+      "traffic": 100,
+      "published": "2026-12-24T04:20:00-08:00",
+      "news": [
+        {
+          "title": "Every Air Jordan Sneaker Releasing in January 2027: What to Know",
+          "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-release-date-calendar-january-2027-1239511257/",
+          "source": "WWD",
+          "snippet": ""
+        },
+        {
+          "title": "Every Air Jordan Sneaker Releasing in January",
+          "url": "https://shopping.yahoo.com/style/shoes/articles/every-air-jordan-sneaker-releasing-195407729.html",
           "source": "Yahoo",
           "snippet": ""
         },
         {
-          "title": "Tiger Woods Shares Rare Personal Message as Vanessa Trump Celebrates 49th Birthday",
-          "url": "https://www.si.com/onsi/athlete-lifestyle/tiger-woods-shares-rare-personal-message-as-vanessa-trump-celebrates-49th-birthday",
-          "source": "Sports Illustrated",
-          "snippet": ""
-        },
-        {
-          "title": "Kai Trump Celebrates Mom Vanessa’s 49th Birthday After Cancer: ‘This Year Hasn’t Been the Easiest’",
-          "url": "https://www.aol.com/articles/kai-trump-celebrates-mom-vanessa-163108000.html",
-          "source": "AOL.com",
+          "title": "First Look: Michael Jordan’s Original Air Jordan 3 Is Getting a New Utility Upgrade",
+          "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-3-retro-utility-ix0198-001-1239510422/",
+          "source": "WWD",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "nba league pass",
+      "query": "scratchcard",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-23T16:30:00-08:00",
+      "traffic": 100,
+      "published": "2026-12-24T04:00:00-08:00",
       "news": [
         {
-          "title": "Utah Jazz vs Los Angeles Lakers Dec 10, 2026 Game Summary",
-          "url": "https://www.nba.com/game/uta-vs-lal-0022601224",
-          "source": "NBA.com",
+          "title": "Coventry dad 'delighted' as he wins Bahamas holiday on casino scratchcard",
+          "url": "https://uk.news.yahoo.com/coventry-dad-delighted-wins-bahamas-142549494.html",
+          "source": "Yahoo News UK",
           "snippet": ""
         },
         {
-          "title": "Minnesota Timberwolves vs Sacramento Kings Dec 10, 2026 Game Summary",
-          "url": "https://www.nba.com/game/min-vs-sac-0022601225",
-          "source": "NBA.com",
+          "title": "Coventry Father Wins Bahamas Honeymoon Holiday",
+          "url": "https://www.limapagi.id/en/coventry-father-bahamas-holiday",
+          "source": "Limapagi",
           "snippet": ""
         },
         {
-          "title": "Indiana Pacers vs Washington Wizards Dec 10, 2026 Game Summary",
-          "url": "https://www.nba.com/game/ind-vs-was-0022601218",
-          "source": "NBA.com",
+          "title": "Coventry Father Wins Bahamas Holiday for Honeymoon",
+          "url": "https://beritajejaring.co.id/en/coventry-father-bahamas-holiday",
+          "source": "BeritaJejaring.co.id",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "magic",
+      "query": "catherine, princess of wales",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-23T16:30:00-08:00",
+      "traffic": 100,
+      "published": "2026-12-24T04:00:00-08:00",
       "news": [
         {
-          "title": "Hornets 107-96 76ers (Dec 21, 2026) Final Score",
-          "url": "https://www.espn.com/nba/game/_/gameId/401910159/76ers-hornets",
-          "source": "ESPN",
+          "title": "Kate Middleton Treated Princess Charlotte and Prince Louis to a Special Secret Outing Before Christmas",
+          "url": "https://people.com/kate-middleton-treated-princess-charlotte-prince-louis-special-secret-outing-before-christmas-12411188",
+          "source": "People.com",
           "snippet": ""
         },
         {
-          "title": "Heat 128-122 Bulls (Dec 21, 2026) Final Score",
-          "url": "https://www.espn.com/nba/game/_/gameId/401910163/bulls-heat",
-          "source": "ESPN",
+          "title": "Kate Middleton's Secret Christmas Outing With Charlotte and Louis, While Prince George Stayed With William",
+          "url": "https://karlobag.eu/en/entertainment/kate-middleton-s-secret-christmas-outing-with-charlotte-and-louis-while-prince-g-gw3ud/",
+          "source": "KarloBag.eu",
           "snippet": ""
         },
         {
-          "title": "Grizzlies 102-90 Pelicans (Dec 21, 2026) Final Score",
-          "url": "https://www.espn.com/nba/game/_/gameId/401910165/grizzlies-pelicans",
-          "source": "ESPN",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "nvidia news",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-23T16:30:00-08:00",
-      "news": [
-        {
-          "title": "Inside Elon Musk’s Relationship With Jensen Huang",
-          "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
-          "source": "The New York Times",
-          "snippet": ""
-        },
-        {
-          "title": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
-          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/",
-          "source": "Forbes",
-          "snippet": ""
-        },
-        {
-          "title": "SpaceX-Nvidia deal signals AI power consolidation, risks: Big Technology's Kantrowitz",
-          "url": "https://www.cnbc.com/video/2026/12/23/spacex-nvidia-deal-signals-ai-power-consolidation-risks-big-technologys-kantrowitz.html",
-          "source": "CNBC",
+          "title": "Princess Kate takes bold step for Charlotte, Louis despite stalker shock",
+          "url": "https://www.geo.tv/latest/696373-princess-kate-takes-bold-step-for-charlotte-louis-despite-stalker-shock",
+          "source": "Geo News",
           "snippet": ""
         }
       ]

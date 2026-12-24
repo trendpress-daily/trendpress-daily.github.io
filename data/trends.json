@@ -1,210 +1,256 @@
 {
-  "collected_at": "2026-12-23T23:58:46+00:00",
+  "collected_at": "2026-12-24T00:48:13+00:00",
   "trends": [
     {
-      "query": "spurs vs nets",
-      "geo": "US",
-      "traffic": 10000,
-      "published": "2026-12-23T15:30:00-08:00",
-      "news": [
-        {
-          "title": "Nets vs. Spurs preview: A tall task before Christmas",
-          "url": "https://www.netsdaily.com/nets-game-previews/118045/brooklyn-nets-san-antonio-spurs-preview-score-victor-wembanyama",
-          "source": "NetsDaily",
-          "snippet": ""
-        },
-        {
-          "title": "Don't Sleep on Brooklyn: Preview, How to Watch Spurs Take on Nets Before Friday's Finals Rematch",
-          "url": "https://sports.yahoo.com/nba/articles/dont-sleep-brooklyn-preview-watch-183906804.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Spurs vs. Nets: How to watch the game, who's starting, who's out",
-          "url": "https://www.expressnews.com/sports/spurs/article/spurs-vs-nets-watch-game-starting-22593530.php",
-          "source": "San Antonio Express-News",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "stanford vs oregon state",
-      "geo": "US",
-      "traffic": 10000,
-      "published": "2026-12-23T15:30:00-08:00",
-      "news": [
-        {
-          "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Stanford-Oregon State",
-          "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-stanford-oregon-state-145848143.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        },
-        {
-          "title": "How to watch Stanford vs Oregon State: Poinsettia Bowl live stream, TV channel, start time",
-          "url": "https://sports.yahoo.com/college-football/articles/watch-stanford-vs-oregon-state-232000680.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        },
-        {
-          "title": "The sounds of college football are back in San Diego",
-          "url": "https://fox5sandiego.com/news/local-news/san-diego/poinsettia-bowl-returns-san-diego/",
-          "source": "FOX 5 San Diego & KUSI News",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "jazz vs knicks",
+      "query": "bruce willis",
       "geo": "US",
       "traffic": 5000,
-      "published": "2026-12-23T15:30:00-08:00",
+      "published": "2026-12-23T16:20:00-08:00",
       "news": [
         {
-          "title": "Utah Jazz @ New York Knicks Odds",
-          "url": "https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-new-york-knicks-36460276",
-          "source": "FanDuel Sportsbook",
+          "title": "My husband Bruce Willis has FTD. We don't know who else does | Opinion",
+          "url": "https://www.usatoday.com/story/opinion/2026/12/22/bruce-willis-dementia-die-hard-christmas-movie/93296235007/",
+          "source": "USA Today",
           "snippet": ""
         },
         {
-          "title": "Utah Jazz vs New York Knicks Prediction, Picks & Odds | NBA Wednesday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/utah-jazz-vs-new-york-knicks-prediction-odds-6019985/",
-          "source": "Sportsgambler",
+          "title": "Bruce Willis’ wife says he can no longer say Die Hard line synonymous with ‘holiday joy’",
+          "url": "https://www.the-independent.com/arts-entertainment/films/news/bruce-willis-die-hard-dementia-b3107825.html",
+          "source": "The Independent",
           "snippet": ""
         },
         {
-          "title": "Jazz Injury Report vs. Knicks: Updates on Darryn Peterson, Jalen Brunson",
-          "url": "https://www.si.com/nba/jazz/onsi/jazz-injury-report-vs-knicks-updates-on-darryn-peterson-jalen-brunson",
-          "source": "Sports Illustrated",
+          "title": "Bruce Willis’ Family Reportedly Bracing For A ‘Difficult Christmas’ As His Ability To Communicate Declines Further",
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/bruce-willis-family-reportedly-bracing-210000891.html",
+          "source": "Yahoo",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "rockets vs 76ers",
+      "query": "white christmas",
       "geo": "US",
       "traffic": 5000,
-      "published": "2026-12-23T15:30:00-08:00",
+      "published": "2026-12-23T16:20:00-08:00",
       "news": [
         {
-          "title": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
-          "url": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets",
-          "source": "ESPN",
+          "title": "White Christmas forecast hinges on a holiday week storm",
+          "url": "https://weather.com/2026/12/23/holiday/christmas/white-christmas-forecast-el-nino-2026",
+          "source": "The Weather Channel",
           "snippet": ""
         },
         {
-          "title": "Tyrese Maxey Shooting Decides Whether Rockets Roll In Philadelphia",
-          "url": "https://sports.yahoo.com/nba/articles/tyrese-maxey-shooting-decides-whether-223344708.html",
-          "source": "Yahoo Sports",
+          "title": "White or Green Christmas? See what the snow forecast map shows",
+          "url": "https://www.usatoday.com/story/graphics/2026/12/23/white-or-green-christmas-see-snow-forecast-map/93332454007/",
+          "source": "USA Today",
           "snippet": ""
         },
         {
-          "title": "LeBron James ruled out for Sixers’ game vs. the Rockets on Wednesday amid Nike controversy",
-          "url": "https://www.inquirer.com/sixers/76ers-lebron-james-joel-embiid-sciatica-houston-rockets-20261222.html",
-          "source": "Inquirer.com",
+          "title": "Exclusive FOX Weather White Christmas forecast: Which regions have the best odds of snow?",
+          "url": "https://www.foxweather.com/weather-news/exclusive-fox-weather-white-christmas-forecast-regions-2026",
+          "source": "FOX Weather",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "trail blazers vs celtics",
+      "query": "jason momoa",
       "geo": "US",
       "traffic": 2000,
-      "published": "2026-12-23T15:40:00-08:00",
+      "published": "2026-12-23T16:30:00-08:00",
       "news": [
         {
-          "title": "Trail Blazers at Celtics preview: Jayson Tatum has an opportunity to set a Celtics’ record",
-          "url": "https://www.bostonglobe.com/2026/12/23/sports/celtics-trail-blazers-preview-december-23/",
-          "source": "The Boston Globe",
+          "title": "Adria Arjona and Jason Momoa Show Their Wild Couple Shoe Style at the ‘SNL’ After Party",
+          "url": "https://wwd.com/footwear-news/shoe-trends/adria-arjona-jason-momoa-couple-shoe-style-snl-1239508291/",
+          "source": "WWD",
           "snippet": ""
         },
         {
-          "title": "Portland Trail Blazers (17-11) at Boston Celtics (21-8) Game #30 12/23/26",
-          "url": "https://sports.yahoo.com/nba/articles/portland-trail-blazers-17-11-213000253.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Portland Trail Blazers vs Boston Celtics Prediction, Picks & Odds | NBA Wednesday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/portland-trail-blazers-vs-boston-celtics-prediction-odds-6019992/",
-          "source": "Sportsgambler",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "travis barker and kourtney kardashian",
-      "geo": "US",
-      "traffic": 2000,
-      "published": "2026-12-23T15:40:00-08:00",
-      "news": [
-        {
-          "title": "Kourtney Kardashian and Travis Barker Help Alabama Barker Celebrate Early 21st Birthday: ‘Always Be My Baby Girl’",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kourtney-kardashian-travis-barker-help-193557114.html",
+          "title": "Jason Momoa and Adria Arjona's Couple Shoe Style [PHOTOS]",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/jason-momoa-adria-arjonas-couple-173617953.html",
           "source": "Yahoo",
           "snippet": ""
         },
         {
-          "title": "Travis Barker Shares Emotional Speech During Daughter Alabama Barker’s 21st Birthday Dinner",
-          "url": "https://people.com/travis-barker-shares-emotional-speech-during-daughter-alabama-barker-21st-birthday-12402859",
-          "source": "People.com",
-          "snippet": ""
-        },
-        {
-          "title": "Travis Barker Shares Heartfelt Speech at Daughter Alabama Barker’s 21st Birthday Dinner",
-          "url": "https://www.eonline.com/news/1438979/inside-travis-barkers-daughter-alabama-barkers-21st-birthday-dinner",
-          "source": "E! News",
+          "title": "Momoa and Arjona Coordinate Bold Shoe Styles in New York",
+          "url": "https://cwibc.co.id/en/momoa-arjona-couple-shoe-style",
+          "source": "cwibc.co.id",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "jade chan blind one eye",
+      "query": "the night before",
       "geo": "US",
       "traffic": 500,
-      "published": "2026-12-23T15:30:00-08:00",
+      "published": "2026-12-23T16:30:00-08:00",
       "news": [
         {
-          "title": "NYC powder attack suspect linked to 2 incidents in Manhattan",
-          "url": "https://abc7ny.com/post/nyc-powder-attack-suspect-linked-2-incidents-manhattan/20189504/",
-          "source": "ABC7 New York",
+          "title": "Texans vs. Eagles Injury Report",
+          "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
+          "source": "Philadelphia Eagles",
           "snippet": ""
         },
         {
-          "title": "Woman arrested after two alleged bleach attacks on New York subway",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
-          "source": "The Guardian",
+          "title": "Houston Texans at Philadelphia Eagles on Thursday Night Football: How to Watch, Listen, & Live Stream",
+          "url": "https://www.houstontexans.com/news/houston-texans-at-philadelphia-eagles-on-thursday-night-football-how-to-watch-listen-live-stream",
+          "source": "Houston Texans",
           "snippet": ""
         },
         {
-          "title": "Woman blind in left eye after New York City powder attack, suspect appears in court",
-          "url": "https://abcnews.com/US/woman-blind-left-eye-after-new-york-city/story?id=139149112",
-          "source": "ABC News - Breaking News, Latest News and Videos",
+          "title": "Houston Texans at Philadelphia Eagles: The Chronicle's sports staff makes its Christmas Eve picks",
+          "url": "https://sports.yahoo.com/betting/articles/houston-texans-philadelphia-eagles-chronicles-223745217.html",
+          "source": "Yahoo Sports",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "paul giamatti",
+      "query": "zooey deschanel",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-23T15:30:00-08:00",
+      "traffic": 500,
+      "published": "2026-12-23T16:30:00-08:00",
       "news": [
         {
-          "title": "‘The Debut’ review: It’s Julianne Moore’s show in Jesse Eisenberg’s dramedy",
-          "url": "https://www.seattletimes.com/entertainment/movies/the-debut-review-its-julianne-moores-show-in-jesse-eisenbergs-dramedy/",
-          "source": "The Seattle Times",
+          "title": "Video: ELF Clip Has Will Ferrell, Zooey Deschanel Sing Duet",
+          "url": "https://www.broadwayworld.com/bwwtv/article/Video-ELF-Clip-Has-Will-Ferrell-Zooey-Deschanel-Sing-Duet-20261223",
+          "source": "BroadwayWorld",
           "snippet": ""
         },
         {
-          "title": "In ‘The Debut,’ Julianne Moore seizes center stage : Pop Culture Happy Hour",
-          "url": "https://www.npr.org/transcripts/nx-s1-6088792",
-          "source": "NPR",
+          "title": "Andy Richter reveals why one of his favorite ‘Elf’ scenes could have been creepy",
+          "url": "https://ew.com/andy-richter-reveals-elf-scene-could-have-been-creepy-12344241",
+          "source": "Entertainment Weekly",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "grayson allen",
+      "geo": "US",
+      "traffic": 500,
+      "published": "2026-12-23T16:20:00-08:00",
+      "news": [
+        {
+          "title": "Hornets Postgame | Grayson Allen - 12/16/26 | Charlotte Hornets",
+          "url": "https://www.nba.com/hornets/videos/hornets-postgame-grayson-allen-12-16-26",
+          "source": "NBA.com",
           "snippet": ""
         },
         {
-          "title": "Jesse Eisenberg On His Career And 'The Debut' -- The Actor's Side",
-          "url": "https://deadline.com/video/jesse-eisenberg-career-interview-the-debut/",
-          "source": "Deadline",
+          "title": "Grayson Allen Injury: Exits to locker room",
+          "url": "https://www.rotowire.com/basketball/headlines/grayson-allen-injury-exits-to-locker-room-545281",
+          "source": "RotoWire",
+          "snippet": ""
+        },
+        {
+          "title": "What happened to Grayson Allen? Live injury updates for Hornets at Magic on Wednesday 12/23/26",
+          "url": "https://dknetwork.draftkings.com/2026/12/23/what-happened-to-grayson-allen-live-injury-updates-for-hornets-at-magic-on-wednesday-12-23-26/",
+          "source": "DraftKings Network",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "kai trump",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-23T16:30:00-08:00",
+      "news": [
+        {
+          "title": "Kai Trump Shares Rare Tiger Woods Photos in Emotional Family Tribute",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kai-trump-shares-rare-tiger-170026513.html",
+          "source": "Yahoo",
+          "snippet": ""
+        },
+        {
+          "title": "Tiger Woods Shares Rare Personal Message as Vanessa Trump Celebrates 49th Birthday",
+          "url": "https://www.si.com/onsi/athlete-lifestyle/tiger-woods-shares-rare-personal-message-as-vanessa-trump-celebrates-49th-birthday",
+          "source": "Sports Illustrated",
+          "snippet": ""
+        },
+        {
+          "title": "Kai Trump Celebrates Mom Vanessa’s 49th Birthday After Cancer: ‘This Year Hasn’t Been the Easiest’",
+          "url": "https://www.aol.com/articles/kai-trump-celebrates-mom-vanessa-163108000.html",
+          "source": "AOL.com",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "nba league pass",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-23T16:30:00-08:00",
+      "news": [
+        {
+          "title": "Utah Jazz vs Los Angeles Lakers Dec 10, 2026 Game Summary",
+          "url": "https://www.nba.com/game/uta-vs-lal-0022601224",
+          "source": "NBA.com",
+          "snippet": ""
+        },
+        {
+          "title": "Minnesota Timberwolves vs Sacramento Kings Dec 10, 2026 Game Summary",
+          "url": "https://www.nba.com/game/min-vs-sac-0022601225",
+          "source": "NBA.com",
+          "snippet": ""
+        },
+        {
+          "title": "Indiana Pacers vs Washington Wizards Dec 10, 2026 Game Summary",
+          "url": "https://www.nba.com/game/ind-vs-was-0022601218",
+          "source": "NBA.com",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "magic",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-23T16:30:00-08:00",
+      "news": [
+        {
+          "title": "Hornets 107-96 76ers (Dec 21, 2026) Final Score",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910159/76ers-hornets",
+          "source": "ESPN",
+          "snippet": ""
+        },
+        {
+          "title": "Heat 128-122 Bulls (Dec 21, 2026) Final Score",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910163/bulls-heat",
+          "source": "ESPN",
+          "snippet": ""
+        },
+        {
+          "title": "Grizzlies 102-90 Pelicans (Dec 21, 2026) Final Score",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910165/grizzlies-pelicans",
+          "source": "ESPN",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "nvidia news",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-23T16:30:00-08:00",
+      "news": [
+        {
+          "title": "Inside Elon Musk’s Relationship With Jensen Huang",
+          "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+          "source": "The New York Times",
+          "snippet": ""
+        },
+        {
+          "title": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
+          "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/",
+          "source": "Forbes",
+          "snippet": ""
+        },
+        {
+          "title": "SpaceX-Nvidia deal signals AI power consolidation, risks: Big Technology's Kantrowitz",
+          "url": "https://www.cnbc.com/video/2026/12/23/spacex-nvidia-deal-signals-ai-power-consolidation-risks-big-technologys-kantrowitz.html",
+          "source": "CNBC",
           "snippet": ""
         }
       ]

@@ -3,7 +3,7 @@ name: Collect today's trends
 # Saves the free Google Trends list to data/trends.json shortly before the daily writing run.
 on:
   schedule:
-    - cron: "47 11 * * *"     # 4:47 PM in Pakistan
+    - cron: "23 9 * * *"      # 2:23 PM in Pakistan; GitHub often starts it late
   workflow_dispatch:
   push:
     branches: [main]

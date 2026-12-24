@@ -78,7 +78,7 @@ Any slot without a secret is simply left out. Changing ads later = update the se
 
 ## Step 5 — First run
 
-The day's trends are collected at 4:47 PM Pakistan time (`.github/workflows/trends.yml`). Claude writes the articles about an hour later. Adding them starts **Publish new articles**, which updates the site and social posts.
+The day's trends are collected at about 2:23 PM Pakistan time (`.github/workflows/trends.yml`). Claude writes the articles later that afternoon. Adding them starts **Publish new articles**, which updates the site and social posts.
 
 ---
 

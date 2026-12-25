@@ -1,262 +1,262 @@
 {
-  "collected_at": "2026-12-24T12:49:32+00:00",
+  "collected_at": "2026-12-25T16:39:39+00:00",
   "trends": [
     {
-      "query": "fidelity data breach cyberattack",
+      "query": "nfl games",
+      "geo": "US",
+      "traffic": 100000,
+      "published": "2026-12-25T08:20:00-08:00",
+      "news": [
+        {
+          "title": "Houston Texans at Philadelphia Eagles on Thursday Night Football: How to Watch, Listen, & Live Stream",
+          "url": "https://www.houstontexans.com/news/houston-texans-at-philadelphia-eagles-on-thursday-night-football-how-to-watch-listen-live-stream",
+          "source": "Houston Texans",
+          "snippet": ""
+        },
+        {
+          "title": "Texans' best defensive plays vs. Eagles | Week 16",
+          "url": "https://www.nfl.com/videos/texans-best-defensive-plays-vs-eagles-week-16",
+          "source": "NFL.com",
+          "snippet": ""
+        },
+        {
+          "title": "“Worst Quarterback in NFL History” “Fire Sean Mannion”: Fans Don’t Hold Back as Eagles Offense Struggles vs. Houston Amid Severe Weather",
+          "url": "https://sports.yahoo.com/nfl/articles/worst-quarterback-nfl-history-fire-084303425.html",
+          "source": "Yahoo Sports",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "plymouth nh flooding",
+      "geo": "US",
+      "traffic": 5000,
+      "published": "2026-12-25T07:10:00-08:00",
+      "news": [
+        {
+          "title": "Impact weather: Flood warning in effect in northern NH; sun comes out in afternoon",
+          "url": "https://www.wmur.com/article/new-hampshire-christmas-eve-flash-flood-warning-122426/74792435",
+          "source": "WMUR",
+          "snippet": ""
+        },
+        {
+          "title": "Flooding threatens communities along Maine rivers, despite rain moving out",
+          "url": "https://www.wmtw.com/article/flooding-threatens-communities-along-maine-rivers-despite-rain-moving-out/74793938",
+          "source": "WMTW",
+          "snippet": ""
+        },
+        {
+          "title": "Tens of thousands of Mainers without power on Christmas",
+          "url": "https://www.wabi.tv/2026/12/24/outage-numbers-climbing-across-maine/",
+          "source": "WABI",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "nieve",
       "geo": "US",
       "traffic": 2000,
-      "published": "2026-12-24T04:20:00-08:00",
+      "published": "2026-12-25T07:30:00-08:00",
       "news": [
         {
-          "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-          "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-          "source": "The Guardian",
+          "title": "La tormenta que golpea el noreste de EE UU deja a miles sin electricidad y obliga a cancelar más de 300 vuelos en Navidad",
+          "url": "https://elpais.com/us/2026-12-25/la-tormenta-que-golpea-el-noreste-de-ee-uu-deja-a-miles-sin-electricidad-y-obliga-a-cancelar-mas-de-250-vuelos-en-navidad.html",
+          "source": "EL PAÍS",
           "snippet": ""
         },
         {
-          "title": "1.2 million Fidelity customers’ details at risk after cyberattack",
-          "url": "https://www.yahoo.com/news/world/articles/1-2-million-fidelity-customers-110510274.html",
-          "source": "Yahoo",
+          "title": "Navidad inundada, lluviosa y nevada, hay evacuaciones de hogares y cancelación de vuelos al este",
+          "url": "https://www.univision.com/shows/la-voz-de-la-manana/navidad-inundada-lluviosa-y-nevada-hay-evacuaciones-de-hogares-y-cancelacion-de-vuelos-al-este-video",
+          "source": "Univision",
           "snippet": ""
         },
         {
-          "title": "All the major organisations hit by cyber attacks as hackers target Fidelity",
-          "url": "https://www.independent.co.uk/news/uk/home-news/fidelity-breach-customer-information-uk-cyber-attack-b3107714.html",
-          "source": "The Independent",
+          "title": "Tormenta invernal causa inundaciones y cortes de luz en el noreste de EE.UU. y afecta miles de vuelos",
+          "url": "https://cnnespanol.cnn.com/2026/12/24/clima-y-tiempo/eeuu-inundaciones-tormenta-vuelos-trax",
+          "source": "CNN en Español",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "날씨",
+      "query": "nba schedule today",
+      "geo": "US",
+      "traffic": 1000,
+      "published": "2026-12-25T07:40:00-08:00",
+      "news": [
+        {
+          "title": "Kia MVP Ladder: Cooper Flagg reaches Top 5 for first time",
+          "url": "https://www.nba.com/news/kia-mvp-ladder-dec-24-2026",
+          "source": "NBA.com",
+          "snippet": ""
+        },
+        {
+          "title": "Mavericks' Cooper Flagg Gets Bold Prediction From NBA Legend",
+          "url": "https://www.si.com/nba/mavericks/onsi/dallas-mavericks-cooper-flagg-bold-prediction-from-nba-legend-tracy-mcgrady-",
+          "source": "Sports Illustrated",
+          "snippet": ""
+        },
+        {
+          "title": "Cooper Flagg’s playmaking leap is a big part of his Year 2 ascension",
+          "url": "https://www.nytimes.com/athletic/7886003/2026/12/23/cooper-flagg-assists-playmaking-nba/",
+          "source": "The New York Times",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "harlan coben netflix thriller comparison",
       "geo": "US",
       "traffic": 500,
-      "published": "2026-12-24T03:50:00-08:00",
+      "published": "2026-12-25T07:20:00-08:00",
       "news": [
         {
-          "title": "포근한 이브, 매서운 성탄절",
-          "url": "https://www.chosun.com/national/transport-environment/2026/12/24/CZJXPKVQHNETRJQRFVQCOKRY4U/",
-          "source": "조선일보",
+          "title": "Netflix's New Harlan Coben Replacement Thriller is Officially One of the Biggest Shows on Streaming With 660 Million Mins",
+          "url": "https://www.imdb.com/news/ni66165869/?ref_=ttnw_art_perm",
+          "source": "IMDb",
           "snippet": ""
         },
         {
-          "title": "내일 충청·호남에 많은 눈‥서울 아침 영하 1도",
-          "url": "https://imnews.imbc.com/replay/2026/nw1700/article/10003017_36981.html",
-          "source": "MBC 뉴스",
+          "title": "Netflix's 8-Episode Psychological Thriller Beats Harlan Coben at His Own Game",
+          "url": "https://collider.com/the-beast-in-me-netflix-psychological-thriller-beats-harlan-coben/",
+          "source": "Collider",
           "snippet": ""
         },
         {
-          "title": "성탄 연휴 내내 ‘꽁꽁’…모레 서울 -13도",
-          "url": "https://ichannela.com/news/detail/000000566112.do",
-          "source": "채널A",
+          "title": "Netflix’s 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge",
+          "url": "https://screenrant.com/stay-close-netflix-harlan-coben-bestselling-thriller-series-weekend-binge/",
+          "source": "ScreenRant",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "guardians of the galaxy vol 3",
+      "query": "fantasy football rankings",
       "geo": "US",
       "traffic": 200,
-      "published": "2026-12-24T04:30:00-08:00",
+      "published": "2026-12-25T08:00:00-08:00",
       "news": [
         {
-          "title": "Marvel Unveils Its Next Threequel Movie After Ant-Man 3 & Guardians 3",
-          "url": "https://thedirect.com/article/marvel-ant-man-3-guardians-vol-3-threequel-movie",
-          "source": "The Direct",
+          "title": "Fantasy playbook: Week 16's lineup locks and projected scores for each game",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
+          "source": "ESPN",
           "snippet": ""
         },
         {
-          "title": "Spider-Man: Beyond The Spider-Verse's Trailer Has Everyone Saying The Same Thing",
-          "url": "https://www.yahoo.com/entertainment/videos/spider-man-beyond-spider-verses-131500947.html",
-          "source": "Yahoo",
+          "title": "NFL 2026 Week 16 Start ‘Em Sit ‘Em: Fire up Bhayshul Tuten and Sean Tucker",
+          "url": "https://www.nbcsports.com/fantasy/football/news/nfl-2026-week-16-start-em-sit-em-fire-up-bhayshul-tuten-and-sean-tucker",
+          "source": "NBC Sports",
           "snippet": ""
         },
         {
-          "title": "Beyond the Spider-Verse – The Most Hyped Animated Movie Ever?",
-          "url": "https://q30tv.com/entertainment/entertainment-report/film/beyond-the-spider-verse-the-most-hyped-animated-movie-ever/",
-          "source": "Q30 Television",
+          "title": "Week 16 Fantasy Football Full PPR TE Rankings: Justin Boone's top tight ends",
+          "url": "https://sports.yahoo.com/fantasy/article/week-16-fantasy-football-full-ppr-te-rankings-justin-boone-top-tight-ends-181507421.html",
+          "source": "Yahoo Sports",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "spotify outage",
+      "query": "los angeles dodgers",
       "geo": "US",
       "traffic": 200,
-      "published": "2026-12-24T04:10:00-08:00",
+      "published": "2026-12-25T07:50:00-08:00",
       "news": [
         {
-          "title": "Is Spotify Down? The Latest on the Outage",
-          "url": "https://tech.yahoo.com/streaming/articles/spotify-down-latest-outage-163140977.html",
-          "source": "Yahoo Tech",
+          "title": "10 MLB managers and GMs with the hottest seats this Christmas, lockout or not",
+          "url": "https://fansided.com/mlb/10-mlb-managers-and-gms-with-the-hottest-seats-this-christmas-lockout-or-not-01mabt794pa1",
+          "source": "FanSided",
           "snippet": ""
         },
         {
-          "title": "Spotify outage in Spain: playback problems on Christmas Eve",
-          "url": "https://karlobag.eu/en/technology/spotify-outage-in-spain-on-christmas-eve-playback-failures-login-issues-and-disr-zax3b/",
-          "source": "KarloBag.eu",
-          "snippet": ""
-        },
-        {
-          "title": "Spotify Not Working on PC or Mac? Spotify’s Own Fixes",
-          "url": "https://adigitalboom.com/guides/spotify-not-working-on-pc/",
-          "source": "Digital Boom",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "alyssa milano",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-24T03:50:00-08:00",
-      "news": [
-        {
-          "title": "People Are Struggling To Recognize Alyssa Milano In This Totally Unedited Photo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/people-struggling-recognize-alyssa-milano-153959875.html",
-          "source": "Yahoo",
-          "snippet": ""
-        },
-        {
-          "title": "‘Who’s the Boss?’ Star Tony Danza Pens Heartfelt Message to TV Daughter Alyssa Milano to Mark Her 54th Birthday",
-          "url": "https://people.com/tony-danza-pays-tribute-to-tv-daughter-alyssa-milano-12407034",
-          "source": "People.com",
-          "snippet": ""
-        },
-        {
-          "title": "Alyssa Milano celebrates 54th birthday with ‘no makeup, no filter’ selfie",
-          "url": "https://ew.com/alyssa-milano-celebrates-54th-birthday-no-makeup-no-filter-selfie-12397467",
-          "source": "Entertainment Weekly",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "dale earnhardt jr.",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-24T04:30:00-08:00",
-      "news": [
-        {
-          "title": "NASCAR Hall of Famer Dale Earnhardt Jr. Takes Aim at Drivers Who Publicly Shame Young Competitors",
-          "url": "https://sports.yahoo.com/nascar/articles/nascar-hall-famer-dale-earnhardt-005937610.html",
+          "title": "Were Dodgers Naughty or Nice This Holiday Season?",
+          "url": "https://sports.yahoo.com/mlb/articles/were-dodgers-naughty-nice-holiday-133024978.html",
           "source": "Yahoo Sports",
           "snippet": ""
         },
         {
-          "title": "NASCAR’s Dale Earnhardt Jr. Opens Up on Pay Driver Debate and Charter Opportunity",
-          "url": "https://heavy.com/sports/nascar/nascars-dale-earnhardt-jr-opens-up-on-pay-driver-debate-and-charter-opportunity/",
-          "source": "Heavy.com",
-          "snippet": ""
-        },
-        {
-          "title": "Briscoe, Earnhardt Jr. Announce Co-Ownership of Sprint Car Team",
-          "url": "https://www.performanceracing.com/magazine/industry-news/12-18-2026/briscoe-earnhardt-jr-announce-co-ownership-sprint-car-team",
-          "source": "Performance Racing Industry",
+          "title": "Lockout aside, MLB teams show there’s more to baseball than the game",
+          "url": "https://www.southsidesox.com/mlb-news/139664/lockout-aside-mlb-teams-show-theres-more-to-baseball-than-the-game",
+          "source": "South Side Sox",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "gary player pnc championship exit",
+      "query": "christmas music christmas songs",
       "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-24T04:30:00-08:00",
+      "traffic": 200,
+      "published": "2026-12-25T07:40:00-08:00",
       "news": [
         {
-          "title": "Finishing in style: Gary Player makes team eagle on final hole at PNC Championship",
-          "url": "https://www.golfchannel.com/pga-tour-champions/news/gary-player-eagles-36th-hole-at-final-pnc-championship",
-          "source": "Golf Channel",
+          "title": "14 alternative Christmas songs that you may not have heard",
+          "url": "https://www.musicradar.com/artists/singles-albums/14-alternative-christmas-songs-that-you-might-not-have-heard-before",
+          "source": "MusicRadar",
           "snippet": ""
         },
         {
-          "title": "91-year-old Gary Player isn't retiring, but this is his last PNC Championship",
-          "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/19/gary-player-last-pnc-championship-but-not-retiring/93313157007/",
-          "source": "Golfweek",
+          "title": "3 Rock and Metal Christmas Songs for People Who Hate Christmas Music",
+          "url": "https://www.vice.com/en/article/3-rock-and-metal-christmas-songs-for-people-who-hate-christmas-music/",
+          "source": "VICE",
           "snippet": ""
         },
         {
-          "title": "Emotional Gary Player bids farewell to PNC Championship with a remarkable pledge",
-          "url": "https://www.golfmagic.com/tour/pga-tour/emotional-gary-player-bids-farewell-pnc-championship-remarkable-pledge",
-          "source": "Golfmagic",
+          "title": "The perfect playlist for a very metal Christmas",
+          "url": "https://www.aol.com/articles/perfect-playlist-very-metal-christmas-145400000.html",
+          "source": "AOL.com",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "january 2027 air jordan releases",
+      "query": "nba starting lineups",
       "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-24T04:20:00-08:00",
+      "traffic": 200,
+      "published": "2026-12-25T07:40:00-08:00",
       "news": [
         {
-          "title": "Every Air Jordan Sneaker Releasing in January 2027: What to Know",
-          "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-release-date-calendar-january-2027-1239511257/",
-          "source": "WWD",
+          "title": "Brook Lopez 18 Pts, 7 Rebs, 3 Ast vs. Golden State Warriors (12.23.26)",
+          "url": "https://www.nba.com/clippers/videos/brook-lopez-18-pts-7-rebs-3-ast-vs-golden-state-warriors-12-23-26",
+          "source": "NBA.com",
           "snippet": ""
         },
         {
-          "title": "Every Air Jordan Sneaker Releasing in January",
-          "url": "https://shopping.yahoo.com/style/shoes/articles/every-air-jordan-sneaker-releasing-195407729.html",
-          "source": "Yahoo",
+          "title": "Brook Lopez News: Sliding to bench Wednesday",
+          "url": "https://www.rotowire.com/basketball/headlines/brook-lopez-news-sliding-to-bench-wednesday-545320",
+          "source": "RotoWire",
           "snippet": ""
         },
         {
-          "title": "First Look: Michael Jordan’s Original Air Jordan 3 Is Getting a New Utility Upgrade",
-          "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-3-retro-utility-ix0198-001-1239510422/",
-          "source": "WWD",
+          "title": "Clippers Move Brook Lopez to Bench Against Warriors",
+          "url": "https://cwibc.co.id/en/clippers-brook-lopez-bench-move",
+          "source": "cwibc.co.id",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "scratchcard",
+      "query": "gatto",
       "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-24T04:00:00-08:00",
+      "traffic": 200,
+      "published": "2026-12-25T07:40:00-08:00",
       "news": [
         {
-          "title": "Coventry dad 'delighted' as he wins Bahamas holiday on casino scratchcard",
-          "url": "https://uk.news.yahoo.com/coventry-dad-delighted-wins-bahamas-142549494.html",
-          "source": "Yahoo News UK",
+          "title": "Regali bestiali. Ecco cosa trova Fido a Natale sotto l’albero",
+          "url": "https://www.ilgiornale.it/news/animali/regali-bestiali-ecco-cosa-trova-fido-a-natale-sotto-lalbero/",
+          "source": "il Giornale",
           "snippet": ""
         },
         {
-          "title": "Coventry Father Wins Bahamas Honeymoon Holiday",
-          "url": "https://www.limapagi.id/en/coventry-father-bahamas-holiday",
-          "source": "Limapagi",
+          "title": "Dal panettone alle decorazioni: i rischi delle feste per cani e gatti",
+          "url": "https://enpa.org/dal-panettone-alle-decorazioni-i-rischi-delle-feste-per-cani-e-gatti/",
+          "source": "ENPA",
           "snippet": ""
         },
         {
-          "title": "Coventry Father Wins Bahamas Holiday for Honeymoon",
-          "url": "https://beritajejaring.co.id/en/coventry-father-bahamas-holiday",
-          "source": "BeritaJejaring.co.id",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "catherine, princess of wales",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-24T04:00:00-08:00",
-      "news": [
-        {
-          "title": "Kate Middleton Treated Princess Charlotte and Prince Louis to a Special Secret Outing Before Christmas",
-          "url": "https://people.com/kate-middleton-treated-princess-charlotte-prince-louis-special-secret-outing-before-christmas-12411188",
-          "source": "People.com",
-          "snippet": ""
-        },
-        {
-          "title": "Kate Middleton's Secret Christmas Outing With Charlotte and Louis, While Prince George Stayed With William",
-          "url": "https://karlobag.eu/en/entertainment/kate-middleton-s-secret-christmas-outing-with-charlotte-and-louis-while-prince-g-gw3ud/",
-          "source": "KarloBag.eu",
-          "snippet": ""
-        },
-        {
-          "title": "Princess Kate takes bold step for Charlotte, Louis despite stalker shock",
-          "url": "https://www.geo.tv/latest/696373-princess-kate-takes-bold-step-for-charlotte-louis-despite-stalker-shock",
-          "source": "Geo News",
+          "title": "Il cucciolo di cane o gatto sotto l’albero e quella promessa che non si può scartare",
+          "url": "https://www.lastampa.it/la-zampa/dossier/cani-formazione-proprietari/2026/12/24/news/cane_gatto_cucciolo_regalo_natale_responsabilita-425823356/",
+          "source": "La Stampa",
           "snippet": ""
         }
       ]

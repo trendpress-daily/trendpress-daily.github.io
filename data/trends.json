@@ -1,262 +1,262 @@
 {
-  "collected_at": "2026-12-27T12:45:21+00:00",
+  "collected_at": "2026-12-27T16:19:39+00:00",
   "trends": [
     {
-      "query": "stabbing",
+      "query": "man utd vs nottm forest",
       "geo": "US",
-      "traffic": 2000,
-      "published": "2026-12-27T04:10:00-08:00",
+      "traffic": 20000,
+      "published": "2026-12-27T07:40:00-08:00",
       "news": [
         {
-          "title": "Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show",
-          "url": "https://www.cnn.com/2026/12/26/us/st-petersburg-florida-apartment-stabbing",
-          "source": "CNN",
+          "title": "Pochettino names team to face Forest",
+          "url": "https://www.manutd.com/en/news/mauricio-pochettino-names-team-to-face-forest",
+          "source": "Manchester United",
           "snippet": ""
         },
         {
-          "title": "Man stabs woman, 3 children to death in St. Petersburg apartment: police",
-          "url": "https://www.wfla.com/news/st-petersburg-police-respond-to-multiple-fatalities-at-apartment-complex-including-children/",
-          "source": "WFLA",
+          "title": "Man United vs. Nottingham Forest LIVE: Premier League score, updates and commentary",
+          "url": "https://www.espn.com/soccer/story/_/id/50891415/man-united-nottingham-forest-live-premier-league-updates",
+          "source": "ESPN",
           "snippet": ""
         },
         {
-          "title": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
-          "url": "https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html",
-          "source": "The New York Times",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "winter storm warnings snow gusts",
-      "geo": "US",
-      "traffic": 500,
-      "published": "2026-12-27T04:20:00-08:00",
-      "news": [
-        {
-          "title": "StormTracker8 Forecast: Sunny today; Major Nor’easter develops Sunday",
-          "url": "https://www.wric.com/weather/stormtracker8-forecast-sunny-today-major-noreaster-develops-sunday/",
-          "source": "WRIC ABC 8News",
-          "snippet": ""
-        },
-        {
-          "title": "A Flood Watch is in effect for the entire area with another round of heavy rain Sunday night",
-          "url": "https://www.wtvr.com/weather/todays-forecast/richmond-virginia-dec-26-2026",
-          "source": "WTVR.com",
-          "snippet": ""
-        },
-        {
-          "title": "Winter Storm Warnings: Up to 15 Inches of Snow and 60 MPH Gusts Into Monday",
-          "url": "https://www.autoblog.com/news/winter-storm-warnings-up-to-15-inches-of-snow-and-60-mph-gusts-into-monday",
-          "source": "Autoblog",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "covid symptoms",
-      "geo": "US",
-      "traffic": 500,
-      "published": "2026-12-27T04:00:00-08:00",
-      "news": [
-        {
-          "title": "The New PJ.2.1 ‘Perijove’ COVID Variant Now Dominant in the US. What Are the Symptoms?",
-          "url": "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
-          "source": "TODAY.com",
-          "snippet": ""
-        },
-        {
-          "title": "Maps Show 3 States Where COVID Perijove Will Bring Misery for Christmas",
-          "url": "https://www.newsweek.com/maps-show-3-states-where-covid-perijove-will-bring-misery-for-christmas-12856243",
-          "source": "Newsweek",
-          "snippet": ""
-        },
-        {
-          "title": "How to protect yourself against Perijove amid other respiratory viruses",
-          "url": "https://www.tpr.org/public-health/2026-12-21/how-to-protect-yourself-against-perijove-amid-other-respiratory-viruses",
-          "source": "Texas Public Radio | TPR",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "daytona 500",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-27T04:30:00-08:00",
-      "news": [
-        {
-          "title": "Did Carson Hocevar Just Leak His 2027 Daytona 500 Sponsor?",
-          "url": "https://heavy.com/sports/nascar/carson-hocevar-daytona-500-sponsor/",
-          "source": "Heavy.com",
-          "snippet": ""
-        },
-        {
-          "title": "Three Cars Gone: The Daytona 500 Field Shrinks For 2027",
-          "url": "https://sports.yahoo.com/nascar/articles/three-cars-gone-daytona-500-172849290.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        },
-        {
-          "title": "5 possible additions to the 2027 Daytona 500 entry list",
-          "url": "https://beyondtheflag.com/5-possible-additions-2027-daytona-500-entry-list-01mag86rdn0z",
-          "source": "Beyond the Flag",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "milwaukee brewers",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-27T04:10:00-08:00",
-      "news": [
-        {
-          "title": "Lara dazzled on defense | Brewers World Series champion profiles",
-          "url": "https://www.jsonline.com/story/sports/mlb/brewers/2026/12/27/world-series-champion-milwaukee-brewers-profiles-luis-lara/93258978007/",
-          "source": "Milwaukee Journal Sentinel",
-          "snippet": ""
-        },
-        {
-          "title": "Brewers and Mariners Agreed to a Trade After Christian Yelich's Career Season",
-          "url": "https://athlonsports.com/mlb/milwaukee-brewers/christian-yelich-brewers-domingo-santana-trade-mariners-2018-mvp",
-          "source": "Athlon Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Trevor Megill Trade Could Be Complicated by Recent Reliever Trends",
-          "url": "https://www.si.com/mlb/brewers/onsi/trevor-megill-trade-complicated-recent-reliever-trends-michael3",
+          "title": "Why Matheus Cunha Is Not Playing for Man Utd vs. Nottingham Forest",
+          "url": "https://www.si.com/soccer/why-matheus-cunha-not-playing-man-utd-vs-nottingham-forest",
           "source": "Sports Illustrated",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "the guardian",
+      "query": "canadian traveler stopped us customs",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-27T04:10:00-08:00",
+      "traffic": 500,
+      "published": "2026-12-27T07:50:00-08:00",
       "news": [
         {
-          "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-          "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-          "source": "The Guardian",
+          "title": "U.S. Customs And Border Protection Threatens Global Entry Revocation Despite Traveler's Honest Gift Declaration",
+          "url": "https://www.thetravel.com/us-customs-and-border-protection-threatens-global-entry-revocation-despite-travelers-honest-gift-declaration/",
+          "source": "TheTravel",
           "snippet": ""
         },
         {
-          "title": "AI Adoption Remains Limited Despite Productivity Gains",
-          "url": "https://ozarab.media/ai-adoption-remains-limited-despite-productivity-gains/",
-          "source": "Oz Arab Media",
+          "title": "U.S. Customs And Border Protection Could Seize Americans' Undeclared Holiday Shopping When Returning From Abroad",
+          "url": "https://www.thetravel.com/us-customs-and-border-protection-could-seize-americans-undeclared-holiday-shopping-when-returning-from-abroad/",
+          "source": "TheTravel",
           "snippet": ""
         },
         {
-          "title": "Everyone Is Worried About AI Taking Their Jobs. I’m Worried About Something Much More Frightening",
-          "url": "https://medium.com/bouncin-and-behavin-blogs/everyone-is-worried-about-ai-taking-their-jobs-im-worried-about-something-much-more-frightening-94e9fc09c416",
-          "source": "Medium",
+          "title": "U.S. Customs And Border Protection Stops Canadian Passenger Over Perfectly Legal Item Entry Denial From 16 Years Ago",
+          "url": "https://www.thetravel.com/us-customs-and-border-protection-stops-canadian-passenger-over-perfectly-legal-item-entry-denial-from-16-years-ago/",
+          "source": "TheTravel",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "the queen's gambit",
+      "query": "dave canales",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-27T04:00:00-08:00",
+      "traffic": 500,
+      "published": "2026-12-27T07:40:00-08:00",
       "news": [
         {
-          "title": "6 Years Later, Netflix's 7-Part Historical Drama Is Still a 10/10 Masterpiece",
-          "url": "https://movieweb.com/queens-gambit-streaming-recommendation/",
-          "source": "MovieWeb",
+          "title": "Brad Idzik Emerging As A Top Bucs Coaching Candidate",
+          "url": "https://www.pewterreport.com/brad-idzik-emerging-bucs-coaching-candidate/",
+          "source": "Pewter Report",
           "snippet": ""
         },
         {
-          "title": "Netflix’s Greatest 7-Part Miniseries Is Still Unmatched 6 Years Later",
-          "url": "https://collider.com/netflix-greatest-miniseries-queens-gambit-anya-taylor-joy/",
-          "source": "Collider",
+          "title": "Brad Idzik Gaining Momentum As HC Candidate; Buccaneers Ties Critical?",
+          "url": "https://www.profootballrumors.com/2026/12/brad-idzik-gaining-momentum-as-hc-candidate-buccaneers-ties-critical",
+          "source": "NFL Rumors - ProFootballRumors.com",
           "snippet": ""
         },
         {
-          "title": "5 Netflix Miniseries As Good As The Queen's Gambit",
-          "url": "https://screenrant.com/netflix-miniseries-as-good-the-queens-gambit/",
-          "source": "ScreenRant",
+          "title": "Greg Olsen gives Panthers every reason to start worrying about Brad Idzik",
+          "url": "https://catcrave.com/greg-olsen-gives-carolina-panthers-every-reason-start-worrying-brad-idzik",
+          "source": "Cat Crave",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "south africa vs england",
+      "query": "kristen welker",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-27T04:00:00-08:00",
+      "traffic": 500,
+      "published": "2026-12-27T07:40:00-08:00",
       "news": [
         {
-          "title": "South Africa vs England LIVE: Second Test, day two, Centurion - cricket score & updates",
-          "url": "https://www.bbc.com/sport/cricket/live/ckg8d7m3z8nt",
-          "source": "BBC",
+          "title": "Meet the Press – December 27, 2026",
+          "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-27-2026-rcna615614",
+          "source": "NBC News",
           "snippet": ""
         },
         {
-          "title": "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
-          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/ball-by-ball-commentary",
-          "source": "Cricinfo",
-          "snippet": ""
-        },
-        {
-          "title": "South Africa claims four wickets to leave England still trailing by 141 runs in Boxing Day test",
-          "url": "https://www.10tv.com/article/syndication/associatedpress/south-africa-claims-four-wickets-to-leave-england-still-trailing-by-141-runs-in-boxing-day-test/616-83685cd6-aeb6-46e1-ba60-f4b4a87b2231",
-          "source": "10TV",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "general hospital",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-27T04:30:00-08:00",
-      "news": [
-        {
-          "title": "Weekly General Hospital Spoilers: The Scheme to Gaslight Heather Starts to Crumble",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/weekly-general-hospital-spoilers-scheme-190000146.html",
+          "title": "Nobel Peace laureate Maria Ressa on fighting ‘tech oligarchs’: Full interview",
+          "url": "https://www.yahoo.com/news/videos/nobel-peace-laureate-maria-ressa-140000950.html",
           "source": "Yahoo",
           "snippet": ""
         },
         {
-          "title": "First Look Photos: General Hospital Spoiler Pics for the Week of December 28",
-          "url": "https://www.soapoperadigest.com/photos/first-look-photos-general-hospital-spoiler-pics-for-the-week-of-december-28/",
-          "source": "Soap Opera Digest",
-          "snippet": ""
-        },
-        {
-          "title": "GENERAL HOSPITAL Preview: Port Charles Rings in the New Year with Mind Games, Regrets and Romance",
-          "url": "https://michaelfairmantv.com/general-hospital-preview-port-charles-rings-in-new-year/2026/12/24/",
-          "source": "Michael Fairman TV",
+          "title": "NBC Lists Five Guests for December 27 Meet the Press",
+          "url": "https://www.limapagi.id/en/nbc-meet-press-december-guests",
+          "source": "Limapagi",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "new york lottery",
+      "query": "buccaneers bucky irving",
       "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-27T04:20:00-08:00",
+      "traffic": 500,
+      "published": "2026-12-27T07:30:00-08:00",
       "news": [
         {
-          "title": "NY Lotto, Win 4, Take 5 winning numbers for Saturday, Dec. 26",
-          "url": "https://www.yahoo.com/news/articles/ny-lotto-win-4-5-040101658.html",
-          "source": "Yahoo",
+          "title": "Buccaneers RB Bucky Irving not expected to play again this season, sources say",
+          "url": "https://www.espn.com/nfl/story/_/id/50890541/sources-bucky-irving-not-expected-play-again-season",
+          "source": "ESPN",
           "snippet": ""
         },
         {
-          "title": "Zero Leads Boxing Day — New York Numbers Winning Numbers for December 26, 2026: 0-9-3 Evening, 0-7-1 Midday — Is Yours Worth $500?",
-          "url": "https://www.mcgoo.com.au/zero-leads-boxing-day-new-york-numbers-winning-numbers-for-december-26-2026-0-9-3-evening-0-7-1-midday-is-yours-worth-500/",
-          "source": "www.mcgoo.com.au",
+          "title": "Bucky Irving states that he'll never play for Buccaneers again in latest cryptic post about his NFL future",
+          "url": "https://www.foxnews.com/outkick-sports/bucky-irving-states-hell-never-play-buccaneers-again-latest-cryptic-post-nfl-future",
+          "source": "Fox News",
           "snippet": ""
         },
         {
-          "title": "Triple Nines Stun Christmas Night — New York Numbers Winning Numbers for December 25, 2026: 9-9-9 Evening Draw — Did Your Ticket Win $500?",
-          "url": "https://www.theunionstar.com/triple-nines-stun-christmas-night-new-york-numbers-winning-numbers-for-december-25-2026-9-9-9-evening-draw-did-your-ticket-win-500/",
-          "source": "The Union Star",
+          "title": "Bucky Irving’s status with the Buccaneers remains fluid",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irvings-status-with-the-buccaneers-remains-fluid",
+          "source": "NBC Sports",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "sineth jayawardena",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-27T08:00:00-08:00",
+      "news": [
+        {
+          "title": "Sri Lanka's 'aggressive' batter names MS Dhoni as his role model, backs attacking game",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/sri-lankas-aggressive-batter-names-ms-dhoni-as-his-role-model-backs-attacking-game/articleshow/137082420.cms",
+          "source": "The Times of India",
+          "snippet": ""
+        },
+        {
+          "title": "3rd T20I: ‘I like MS Dhoni, he’s my role model,’ says Sri Lanka’s Sineth Jayawardena",
+          "url": "https://ianslive.in/3rd-t20i-i-like-ms-dhoni-hes-my-role-model-says-sri-lankas-sineth-jayawardena--20261227185526",
+          "source": "IANS LIVE",
+          "snippet": ""
+        },
+        {
+          "title": "3rd T20I: ‘I Like MS Dhoni, He’s My Role Model,’ Says Sri Lanka’s Sineth Jayawardena",
+          "url": "https://www.cricketnmore.com/cricket-news/3rd-t20i-i-like-ms-dhoni-hes-my-role-model-says-sri-lankas-sineth-jayawardena-211239",
+          "source": "Cricketnmore",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "mmff 2026 winners",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-27T08:00:00-08:00",
+      "news": [
+        {
+          "title": "BINI Community Post - THE CELEBRATION OF",
+          "url": "https://weverse.io/bini/fanpost/3-245289716",
+          "source": "Weverse",
+          "snippet": ""
+        },
+        {
+          "title": "MMFF 52 STARS OF THE NIGHT ✨\n\nChristian Vazquez of Los Salvajes Bravos and Bea Binene win the Male and Female Stars of the Night awards during the 52nd Metro Manila Film Festival (MMFF) Gabi ng Parangal Awards Night on Sunday. #newsph #philippinestar #mmff",
+          "url": "https://www.facebook.com/PhilippineSTAR/videos/mmff-52-stars-of-the-night-christian-vazquez-of-los-salvajes-bravos-and-bea-bine/1074998522300552/",
+          "source": "Facebook",
+          "snippet": ""
+        },
+        {
+          "title": "52nd MMFF Gabi ng Parangal to honor outstanding Filipino films tonight",
+          "url": "https://www.dzrh.com.ph/post/52nd-mmff-gabi-ng-parangal-to-honor-outstanding-filipino-films-tonight",
+          "source": "DZRH",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "melissa gilbert",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-27T07:50:00-08:00",
+      "news": [
+        {
+          "title": "Melissa Gilbert Reveals Which ‘Little House on the Prairie’ Costar Was ‘Funniest’",
+          "url": "https://people.com/melissa-gilbert-reveals-which-little-house-on-the-prairie-costar-was-funniest-12409930",
+          "source": "People.com",
+          "snippet": ""
+        },
+        {
+          "title": "Melissa Gilbert Recalls Victor French Amid Husband's Legal Battle",
+          "url": "https://www.limapagi.id/en/melissa-gilbert-victor-french-legal-case",
+          "source": "Limapagi",
+          "snippet": ""
+        },
+        {
+          "title": "Melissa Gilbert Reveals Hilarious Note She Gave Katherine MacGregor to Quit Smoking",
+          "url": "https://people.com/melissa-gilbert-reveals-note-she-gave-katherine-macgregor-to-quit-smoking-12403443",
+          "source": "People.com",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "tesla cybertruck",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-27T07:50:00-08:00",
+      "news": [
+        {
+          "title": "4 New Tesla Models Making Their Debut In 2027",
+          "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+          "source": "Engadget",
+          "snippet": ""
+        },
+        {
+          "title": "2027 Tesla Cars: What’s New, What’s Next, What’s Gone",
+          "url": "https://www.motortrend.com/features/2027-tesla-car-lineup-updates-changes",
+          "source": "MotorTrend",
+          "snippet": ""
+        },
+        {
+          "title": "Tesla's 2027 Lineup: Cybercab Takes Center Stage as Model Y L and Cybertruck Exit",
+          "url": "https://finance.biggo.com/news/a95c838f-66ce-4267-9d64-a555f514cd95",
+          "source": "BigGo Finance",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "jonathan haidt",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-27T07:40:00-08:00",
+      "news": [
+        {
+          "title": "Screens, cellphone bans and mental health: Denver students take on ‘The Anxious Generation’",
+          "url": "https://www.denverpost.com/2026/12/26/anxious-generation-denver-students/",
+          "source": "The Denver Post",
+          "snippet": ""
+        },
+        {
+          "title": "Jonathan Haidt Links Smartphone Use to Teen Anxiety",
+          "url": "https://bsinews.id/en/haidt-smartphone-teen-anxiety",
+          "source": "bsinews.id",
+          "snippet": ""
+        },
+        {
+          "title": "Book Review: The Anxious Generation by Jonathan Haidt",
+          "url": "https://www.lhvc.com/story/2026/12/23/features/book-review-the-anxious-generation-by-jonathan-haidt/12937.html",
+          "source": "Left Hand Valley Courier",
           "snippet": ""
         }
       ]

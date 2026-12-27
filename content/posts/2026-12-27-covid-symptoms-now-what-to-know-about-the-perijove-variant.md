@@ -113,9 +113,9 @@ Call 911 or your local emergency number if you or someone else has:
 
 ## How to lower your risk
 
-Doctors quoted in both reports recommend familiar steps. Wash your hands often, stay away from others when you are ill, and consider a mask in crowded indoor places if you are at higher risk.
+Between them, the NewYork-Presbyterian and Texas Public Radio reports recommend familiar steps. Wash your hands often, stay away from others when you are ill, and consider a mask in crowded indoor places if you are at higher risk.
 
-They also say the current COVID vaccine appears to work against Perijove, especially in preventing serious illness. It may not stop every infection. A flu shot is worth asking about as well, because flu is sending more people to hospital than at this time last year.
+Both say the current COVID vaccine appears to work against Perijove, especially in preventing serious illness. It may not stop every infection. A flu shot is worth asking about as well, because flu is sending more people to hospital than at this time last year.
 
 This article is general information and does not replace advice from your own doctor.
 

@@ -1,256 +1,256 @@
 {
-  "collected_at": "2026-12-28T12:45:24+00:00",
+  "collected_at": "2026-12-28T20:08:09+00:00",
   "trends": [
     {
-      "query": "49ers loss impacts detroit lions",
+      "query": "demar derozan",
       "geo": "US",
-      "traffic": 2000,
-      "published": "2026-12-28T04:30:00-08:00",
+      "traffic": 5000,
+      "published": "2026-12-28T11:30:00-08:00",
       "news": [
         {
-          "title": "What 49ers loss to Chiefs means for chances at getting NFC No. 1 seed",
-          "url": "https://sports.yahoo.com/nfl/articles/49ers-loss-chiefs-means-chances-120432733.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Where 49ers sit in NFC playoff picture after being overwhelmed by Chiefs in loss",
-          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/nfc-playoff-picture-week-16-update/1991149/",
-          "source": "NBC Sports Bay Area & California",
-          "snippet": ""
-        },
-        {
-          "title": "What’s the NFC playoff picture look like behind the 49ers after Sunday?",
-          "url": "https://www.ninersnation.com/san-francisco-49ers-nfl-playoffs/167835/nfc-playoff-picture-49ers-1-seed-week-16-standings",
-          "source": "Niners Nation",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "is amon ra st brown playing today",
-      "geo": "US",
-      "traffic": 2000,
-      "published": "2026-12-28T04:30:00-08:00",
-      "news": [
-        {
-          "title": "NOTEBOOK: St. Brown questionable for Lions-Giants",
-          "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
-          "source": "Detroit Lions",
-          "snippet": ""
-        },
-        {
-          "title": "Adam Schefter Gives Amon-Ra St. Brown Injury Update",
-          "url": "https://sports.yahoo.com/nfl/articles/adam-schefter-gives-amon-ra-162901628.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Is Amon-Ra St. Brown playing? 3 fantasy pickups for playoff lineup pivots if Lions WR is inactive MNF",
-          "url": "https://lindyssports.com/fantasy/fantasy-football-amon-ra-st-brown-injury-waiver-wire-week-16-2026",
-          "source": "Lyndy's Sports Annuals",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "cbs sunday morning",
-      "geo": "US",
-      "traffic": 500,
-      "published": "2026-12-28T04:30:00-08:00",
-      "news": [
-        {
-          "title": "\"Hail and Farewell\": A tribute to those we lost in 2026",
-          "url": "https://www.cbsnews.com/news/hail-and-farewell-a-tribute-to-those-we-lost-in-2026/",
-          "source": "CBS News",
-          "snippet": ""
-        },
-        {
-          "title": "26 in 2026: Progressives We Lost This Year",
-          "url": "https://www.yahoo.com/news/us/articles/26-2026-progressives-lost-100000862.html",
-          "source": "Yahoo",
-          "snippet": ""
-        },
-        {
-          "title": "In Memoriam: Remembering those in politics, culture and media who died in 2026",
-          "url": "https://www.nbcnews.com/meet-the-press/video/in-memoriam-remembering-those-in-politics-culture-and-media-who-died-in-2026-275616325539",
-          "source": "NBC News",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "military bowl",
-      "geo": "US",
-      "traffic": 500,
-      "published": "2026-12-28T04:20:00-08:00",
-      "news": [
-        {
-          "title": "Military Bowl Odds Flip: Army Moves to 2.5-Point Favorite Over Virginia Tech on Sunday Morning",
-          "url": "https://247sports.com/college/virginia-tech/article/army-virginia-tech-military-odds-flip-2026-294886846/",
-          "source": "247Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Army vs Virginia Tech Prediction, Pick, Military Bowl Odds for Monday, Dec. 28",
-          "url": "https://sports.yahoo.com/betting/articles/army-vs-virginia-tech-prediction-103033933.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Military Bowl Parade Canceled in Annapolis, Army and Virginia Tech Still Set to Play Monday",
-          "url": "https://www.eyeonannapolis.net/2026/12/military-bowl-parade-canceled-in-annapolis-army-and-virginia-tech-still-set-to-play-monday/",
-          "source": "Eye On Annapolis",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "waymo cars lined up florida",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-28T04:20:00-08:00",
-      "news": [
-        {
-          "title": "A Florida homeowner stepped outside her house overnight to discover nearly 30 self-driving Waymo vehicles",
-          "url": "https://timesofindia.indiatimes.com/world/us/a-florida-homeowner-stepped-outside-her-house-overnight-to-discover-nearly-30-self-driving-waymo-vehicles-lined-up-along-her-residential-street-passengers-said-the-companys-ride-hailing-app-had-directed-them-to-the-neighbourhood/articleshow/136664675.cms",
-          "source": "The Times of India",
-          "snippet": ""
-        },
-        {
-          "title": "About 30 driverless Waymo cars lined up outside a Miami home at 2am",
-          "url": "https://www.urdupoint.com/weird/en/story/381.html",
-          "source": "UrduPoint",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "nj transit",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-28T04:20:00-08:00",
-      "news": [
-        {
-          "title": "2 passengers stabbed on NJ Transit train bound for NYC",
-          "url": "https://www.nbcnewyork.com/new-jersey/nj-transit-train-stabbing-princeton-station/6588966/",
-          "source": "NBC New York",
-          "snippet": ""
-        },
-        {
-          "title": "Man and woman stabbed on NJ Transit train near Princeton Junction",
-          "url": "https://6abc.com/post/man-woman-stabbed-nj-transit-train-princeton-junction/20199931/",
-          "source": "6abc Philadelphia",
-          "snippet": ""
-        },
-        {
-          "title": "Man suffers life-threatening stab wounds at N.J. train station, 2 others injured",
-          "url": "https://www.nj.com/mercer/2026/12/man-suffers-life-threatening-stab-wounds-at-nj-train-station-2-others-injured.html",
-          "source": "NJ.com",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "wake forest demon deacons football",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-28T04:30:00-08:00",
-      "news": [
-        {
-          "title": "The latest weather forecast for the Rose Bowl game",
-          "url": "https://www.burntorangenation.com/texas-longhorns-football/109478/texas-wake-forest-weather-forecast-rose-bowl",
-          "source": "Burnt Orange Nation",
-          "snippet": ""
-        },
-        {
-          "title": "College Football Playoff quarterfinal odds, picks: Best bets for Texas-Wake Forest",
-          "url": "https://sports.yahoo.com/college-football/betting/article/college-football-playoff-quarterfinal-odds-picks-best-bets-for-texas-wake-forest-222507120.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Texas' Live Mascot Bevo to Make Trip to Rose Bowl for CFP Quarterfinal vs. Wake Forest",
-          "url": "https://bleacherreport.com/articles/25549171-texas-live-mascot-bevo-make-trip-rose-bowl-cfp-quarterfinal-vs-wake-forest",
-          "source": "Bleacher Report",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "when does the new congress get sworn in",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-28T04:30:00-08:00",
-      "news": [
-        {
-          "title": "A Capitol Hill moving frenzy: Hundreds of offices, one hard deadline",
-          "url": "https://wtop.com/today-on-the-hill/2026/12/the-big-move-preparing-for-the-120th-congress/",
-          "source": "WTOP News",
-          "snippet": ""
-        },
-        {
-          "title": "Week Ahead in Washington: Week of December 27",
-          "url": "https://www.wsaw.com/video/2026/12/27/week-ahead-washington-week-december-27/",
-          "source": "WSAW",
-          "snippet": ""
-        },
-        {
-          "title": "What to know about inauguration festivities for DC-area lawmakers",
-          "url": "https://wtop.com/local/2026/12/what-to-know-about-inauguration-festivities-for-dc-area-lawmakers/",
-          "source": "WTOP News",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "globo",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-28T04:20:00-08:00",
-      "news": [
-        {
-          "title": "Outro Canal: Globo usa outras plataformas e GE TV fará Copa do Mundo feminina fora do YouTube",
-          "url": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globo-usa-outras-plataformas-e-ge-tv-fara-copa-do-mundo-feminina-fora-do-youtube.shtml",
-          "source": "UOL",
-          "snippet": ""
-        },
-        {
-          "title": "Globo usa outras plataformas e GE TV fará Copa do Mundo feminina fora do YouTube",
-          "url": "https://www.reporterpb.com.br/noticia-extra/2026/12/28/globo-usa-outras-plataformas-e-ge-tv-fara-copa-do-mundo-feminina-fora-do-youtube/154020.html",
-          "source": "Repórter PB",
-          "snippet": ""
-        },
-        {
-          "title": "É oficial! Assessoria confirma namoro de Duda Santos e Enzo Celulari",
-          "url": "https://revistamarieclaire.globo.com/celebridades/noticia/2026/12/assessoria-confirma-namoro-de-duda-santos-e-enzo-celulari.ghtml",
-          "source": "Globo",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "william lewis colorado",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-28T04:20:00-08:00",
-      "news": [
-        {
-          "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
-          "url": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
+          "title": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources",
+          "url": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
           "source": "The New York Times",
           "snippet": ""
         },
         {
-          "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
-          "source": "The Guardian",
+          "title": "DeMar DeRozan not with Nuggets, sides reportedly discussing future",
+          "url": "https://www.nbcsports.com/nba/news/demar-derozan-not-with-nuggets-sides-reportedly-discussion-future",
+          "source": "NBC Sports",
           "snippet": ""
         },
         {
-          "title": "A 15-year-old cheerleader vanished while walking home in 1970. Now a 75-year-old man has been arrested in her murder",
-          "url": "https://www.cnn.com/2026/12/26/us/colorado-cold-case-murder-charges",
-          "source": "CNN",
+          "title": "David Adelman Addresses DeMar DeRozan’s Absence, Says Front Office ‘Will Handle It’",
+          "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html",
+          "source": "Hoops Rumors",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "zac brown",
+      "geo": "US",
+      "traffic": 5000,
+      "published": "2026-12-28T11:00:00-08:00",
+      "news": [
+        {
+          "title": "Zac Brown and Kendra Scott Split, Months After Greece Ceremony",
+          "url": "https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/",
+          "source": "TMZ",
+          "snippet": ""
+        },
+        {
+          "title": "Zac Brown and Kendra Scott Split 7 Months After Their Wedding Ceremony",
+          "url": "https://people.com/zac-brown-kendra-scott-split-12182085",
+          "source": "People.com",
+          "snippet": ""
+        },
+        {
+          "title": "Zac Brown and Kendra Scott split after just 6 months of marriage as reason for breakup is revealed",
+          "url": "https://pagesix.com/2026/12/28/celebrity-news/zac-brown-and-kendra-scott-split-after-just-6-months-of-marriage-as-reason-for-breakup-is-revealed/",
+          "source": "Page Six",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "rose bowl",
+      "geo": "US",
+      "traffic": 2000,
+      "published": "2026-12-28T11:30:00-08:00",
+      "news": [
+        {
+          "title": "Crunching the Numbers on Wake Forest's offense: Texas Longhorns up against formidable foe in Rose Bowl",
+          "url": "https://247sports.com/college/texas/article/crunching-the-numbers-on-wake-forests-offense-texas-longhorns-up-against-formidable-foe-in-rose-bowl-294867100/",
+          "source": "247Sports",
+          "snippet": ""
+        },
+        {
+          "title": "2027 Rose Bowl weather forecast: Rare metorogical event threatening to dump rain on CFP quarterfinal",
+          "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/",
+          "source": "CBS Sports",
+          "snippet": ""
+        },
+        {
+          "title": "Texas Longhorns Mascot Bevo Cleared to Attend Rose Bowl Game",
+          "url": "https://pasadenanow.com/main/texas-longhorns-mascot-bevo-cleared-to-attend-rose-bowl-game",
+          "source": "Pasadena Now",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "kate middleton",
+      "geo": "US",
+      "traffic": 500,
+      "published": "2026-12-28T11:50:00-08:00",
+      "news": [
+        {
+          "title": "Signs That Kate Middleton Was \"Overwhelmed\" on Christmas Day Walkabout Amid Viral Clip Scandal",
+          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/signs-kate-middleton-overwhelmed-christmas-134203088.html",
+          "source": "Yahoo",
+          "snippet": ""
+        },
+        {
+          "title": "Princess Kate Exhibited \"Very Rigid\" Body Language on Christmas Day, While Princess Charlotte's \"Nerves\" Were Also on Display, Per Royal Expert",
+          "url": "https://www.marieclaire.com/celebrity/royals/princess-kate-very-rigid-body-language-charlotte-nerves-royal-expert-christmas/",
+          "source": "Marie Claire",
+          "snippet": ""
+        },
+        {
+          "title": "Princess Kate ‘overwhelmed’ on major royal outing",
+          "url": "https://www.express.co.uk/news/royal/2277464/princess-kate-overwhelmed-major-royal",
+          "source": "Daily Express",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "pop tart bowl",
+      "geo": "US",
+      "traffic": 500,
+      "published": "2026-12-28T11:30:00-08:00",
+      "news": [
+        {
+          "title": "Oklahoma State unveils sprinkles-themed helmets for Pop-Tarts Bowl",
+          "url": "https://www.espn.com/college-football/story/_/id/50867965/oklahoma-state-pop-tarts-bowl-helmet-sprinkles",
+          "source": "ESPN",
+          "snippet": ""
+        },
+        {
+          "title": "Brodie Vehrs could get big boost as Oklahoma State football QB1 with Pop-Tarts Bowl start",
+          "url": "https://www.oklahoman.com/story/sports/college/cowboys/2026/12/28/pop-starts-bowl-oklahoma-state-football-qb-brodie-vehrs-start-drew-mestemaker-osu-cowboys/93382730007/",
+          "source": "The Oklahoman",
+          "snippet": ""
+        },
+        {
+          "title": "Prediction: One Glaring Statistical Clash Explains Why Clemson is Favored in Pop-Tarts Bowl",
+          "url": "https://sports.yahoo.com/betting/articles/prediction-one-glaring-statistical-clash-183433238.html",
+          "source": "Yahoo Sports",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "trump mexico",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-28T11:50:00-08:00",
+      "news": [
+        {
+          "title": "Mexican President Claudia Sheinbaum warns against military action in Cuba as U.S. pressure ramps up",
+          "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
+          "source": "CBS News",
+          "snippet": ""
+        },
+        {
+          "title": "Sheinbaum, AMLO Risk Trump Feud by Standing With Cuba",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/sheinbaum-amlo-risk-trump-feud-by-standing-with-cuba",
+          "source": "Bloomberg.com",
+          "snippet": ""
+        },
+        {
+          "title": "Rosas: The U.S. Attacks Cuba. What Are the Implications for Mexico?",
+          "url": "https://riograndeguardian.com/stories/rosas-the-us-attacks-cuba-what-are-the-implications-for-mexico,94852",
+          "source": "Rio Grande Guardian",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "giga chikadze",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-28T11:50:00-08:00",
+      "news": [
+        {
+          "title": "Shara Magomedov drops ex-UFC featherweight Giga Chikadze during press conference brawl",
+          "url": "https://bloodyelbow.com/2026/12/28/shara-magomedov-drops-ex-ufc-featherweight-giga-chikadze-during-press-conference-brawl/",
+          "source": "Bloody Elbow",
+          "snippet": ""
+        },
+        {
+          "title": "UFC's Shara Magomedov Drops Giga Chikadze In Press Conference Brawl Over Zabit Loss",
+          "url": "https://www.mmanews.com/article/shara-magomedov-giga-chikadze-hype-armenia-brawl",
+          "source": "MMANews.com",
+          "snippet": ""
+        },
+        {
+          "title": "Hype Armenia fight card, start time, date and location | Tsarukyan vs. Chikadze",
+          "url": "https://www.mmamania.com/bjj-news/494318/hype-armenia-fight-card-start-time-date-and-location-tsarukyan-vs-chikadze",
+          "source": "MMA Mania",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "madison hock",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-28T11:50:00-08:00",
+      "news": [
+        {
+          "title": "ESPN Sideline Reporter Madison Hock Is Having Second Thoughts About Wearing Her Outfit On Live TV",
+          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5095467534364-espn-sideline-reporter-madison-hock-is-having-second-thoughts-about-wearing-her-outfit-on-live-tv",
+          "source": "NewsBreak: Local News & Alerts",
+          "snippet": ""
+        },
+        {
+          "title": "ESPN Sideline Reporter Madison Hock Is Very Worried About Her Outfit Monday",
+          "url": "https://thespun.com/sports-media/espn-sideline-reporter-madison-hock-is-very-worried-about-her-outfit-monday",
+          "source": "The Spun",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "vancouver international airport",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-28T11:50:00-08:00",
+      "news": [
+        {
+          "title": "YVR ranked best among Canada's major airports for flight disruption complaints",
+          "url": "https://dailyhive.com/vancouver/vancouver-international-airport-yvr-flight-disruption-complaints",
+          "source": "Daily Hive",
+          "snippet": ""
+        },
+        {
+          "title": "These Canadian airports are notorious for travel disruption complaints, study finds",
+          "url": "https://nationalpost.com/news/canada/canadian-airports-notorious-travel-disruption-complaints-study/",
+          "source": "National Post",
+          "snippet": ""
+        },
+        {
+          "title": "No One Likes a Disruption: Airports and Airlines with the Most Complaints in Canada",
+          "url": "https://www.travelpulse.ca/news/airlines-airports/no-one-likes-a-disruption-airports-and-airlines-with-the-most-complaints-in-canada",
+          "source": "TravelPulse Canada",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "joe mixon seahawks debut",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-28T11:30:00-08:00",
+      "news": [
+        {
+          "title": "Mike Florio's Joe Mixon report was so bad that even NBC Sports would've been better off ignoring it",
+          "url": "https://www.foxnews.com/outkick-sports/mike-florio-joe-mixon-report-so-bad-nbc-sports-wouldve-been-better-off-ignoring-it",
+          "source": "Fox News",
+          "snippet": ""
+        },
+        {
+          "title": "Source: Seahawks currently plan to start RB Joe Mixon vs. Rams",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/source-seahawks-currently-plan-to-start-rb-joe-mixon-vs-rams",
+          "source": "NBC Sports",
+          "snippet": ""
+        },
+        {
+          "title": "Joe Mixon's mysterious previous foot injury is 'similar' to avascular necrosis, Seahawks GM John Schneider says",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/joe-mixons-mysterious-previous-foot-injury-is-similar-to-avascular-necrosis-seahawks-gm-john-schneider-says-172453515.html",
+          "source": "Yahoo Sports",
           "snippet": ""
         }
       ]

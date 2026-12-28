@@ -25,7 +25,7 @@
     {
       "title": "Waymo Apologizes After Over 20 Robotaxis Line Up on Miami Street, Block Driveways",
       "url": "https://eletric-vehicles.com/waymo/waymo-apologizes-after-over-20-robotaxis-line-up-on-miami-street-block-driveways/",
-      "source": "EV"
+      "source": "eletric-vehicles.com"
     },
     {
       "title": "Why a fleet of self-driving Waymo SUVs flooded a quiet Atlanta street",
@@ -72,7 +72,7 @@ People were waiting on the sidewalk to be picked up. One told her, "This is the 
 
 A neighbor said his driveway was blocked for hours. The resident called the sheriff's office and Waymo. She said the company told her that nothing could be done that night, but that her address would be removed from future rides.
 
-The story has been widely shared again this week, but the event itself took place in early December.
+People are searching for the story again this week, but the event itself took place in early December.
 
 ## Why did the cars go there?
 

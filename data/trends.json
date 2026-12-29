@@ -1,250 +1,262 @@
 {
-  "collected_at": "2026-12-29T12:45:29+00:00",
+  "collected_at": "2026-12-29T17:22:22+00:00",
   "trends": [
     {
-      "query": "flight",
+      "query": "blizzard warnings heavy snow gusts",
       "geo": "US",
       "traffic": 2000,
-      "published": "2026-12-29T04:20:00-08:00",
+      "published": "2026-12-29T08:30:00-08:00",
       "news": [
         {
-          "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-          "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-          "source": "CNBC",
+          "title": "NorCal storm live updates: Sierra chain controls in effect",
+          "url": "https://www.kcra.com/article/northern-california-storm-rain-wind-snow-december-2026/74803287",
+          "source": "KCRA",
           "snippet": ""
         },
         {
-          "title": "Flight disruptions ripple across the Americas after US strikes on Cuba, severe weather",
-          "url": "https://www.wral.com/news/local/flight-disruptions-raleigh-us-cuba-strikes-severe-weather-december-2026/",
-          "source": "WRAL",
+          "title": "Sierra storm could bring 'largest snowfall forecasts of the 21st century'",
+          "url": "https://www.sfgate.com/weather/article/sierra-snowstorm-new-year-22600291.php",
+          "source": "SFGATE",
           "snippet": ""
         },
         {
-          "title": "Miami travelers caught in Cuba airspace shutdown. When will flights resume?",
-          "url": "https://www.miamiherald.com/living/travel/article318757372.html",
-          "source": "Miami Herald",
+          "title": "Winter Storm Watches: Up to 11 Feet of Snow and 100 MPH Gusts Starting Tuesday",
+          "url": "https://www.autoblog.com/news/winter-storm-watches-up-to-11-feet-of-snow-and-100-mph-gusts-starting-tuesday",
+          "source": "Autoblog",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "ryan seacrest",
+      "query": "ricky morton",
       "geo": "US",
-      "traffic": 500,
-      "published": "2026-12-29T04:30:00-08:00",
+      "traffic": 2000,
+      "published": "2026-12-29T08:20:00-08:00",
       "news": [
         {
-          "title": "Ryan Seacrest Shares Sweet Family Christmas Photo & His New Year’s Resolution",
-          "url": "https://www.tvinsider.com/1346224/ryan-seacrest-christmas-family-photo-new-years-resolution/",
+          "title": "Prayers up for WWE legend Ricky Morton",
+          "url": "https://www.sportskeeda.com/wwe/news-prayers-wwe-legend-ricky-morton",
+          "source": "Sportskeeda",
+          "snippet": ""
+        },
+        {
+          "title": "WWE Hall of Famer Hospitalized After Blood Levels Drop Significantly",
+          "url": "https://www.mensjournal.com/news/wwe-hall-famer-ricky-morton-hospitalized-blood-levels-drop",
+          "source": "Men's Journal",
+          "snippet": ""
+        },
+        {
+          "title": "Ricky Morton Shares Health Update From Hospital: “It’s My Turn To Listen To That Advice”",
+          "url": "https://www.newsbreak.com/sescoops-388636570/5096029059343-ricky-morton-shares-health-update-from-hospital-it-s-my-turn-to-listen-to-that-advice",
+          "source": "NewsBreak: Local News & Alerts",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "virginia vs clemson",
+      "geo": "US",
+      "traffic": 1000,
+      "published": "2026-12-29T09:00:00-08:00",
+      "news": [
+        {
+          "title": "No. 7 Virginia Opens ACC Play at Clemson",
+          "url": "https://virginiasports.com/news/2026/12/28/no-7-virginia-opens-acc-play-at-clemson",
+          "source": "University of Virginia Athletics",
+          "snippet": ""
+        },
+        {
+          "title": "Virginia vs Clemson Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 29",
+          "url": "https://www.actionnetwork.com/ncaab/virginia-cavaliers-vs-clemson-tigers-prediction-pick-odds-college-basketball-tuesday-december-29",
+          "source": "Action Network",
+          "snippet": ""
+        },
+        {
+          "title": "Full ACC Basketball Preview: Virginia a Clear Contender",
+          "url": "https://www.si.com/college/virginia/full-acc-basketball-preview-virginia-a-clear-contender-01mapyew4s5k",
+          "source": "Sports Illustrated",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "rachael ray",
+      "geo": "US",
+      "traffic": 1000,
+      "published": "2026-12-29T08:30:00-08:00",
+      "news": [
+        {
+          "title": "Rachael Ray Gets Emotional Answering Question Fans Keep Asking: ‘It Makes Me A Little Teary",
+          "url": "https://dailyvoice.com/article/rachael-ray-gets-emotional-answering-question-fans-keep-asking-it-makes-me-a-little-teary/",
+          "source": "DailyVoice.com",
+          "snippet": ""
+        },
+        {
+          "title": "Rachael Ray Shares Heartfelt Message About What Inspires Her in Christmas Video",
+          "url": "https://entertainmentnow.com/food-tv/rachael-ray-inspiration-message-life-family-christmas-video-fans/",
+          "source": "EntertainmentNow",
+          "snippet": ""
+        },
+        {
+          "title": "Rachael Ray Gets a ‘Little Teary’ in Emotional Holiday Video",
+          "url": "https://www.tvinsider.com/1346301/rachael-ray-christmas-video-crying/",
           "source": "TV Insider",
           "snippet": ""
-        },
-        {
-          "title": "Ryan Seacrest Shares Personal Family Moment Alongside New Year’s Resolution",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/ryan-seacrest-shares-personal-family-072614443.html",
-          "source": "Yahoo",
-          "snippet": ""
-        },
-        {
-          "title": "Ryan Seacrest Shares Joyful Christmas and Birthday Photos After Emotional Holiday Last Year",
-          "url": "https://closerweekly.com/ryan-seacrest-shares-joyful-christmas-and-birthday-photos-after-emotional-holiday-last-year/",
-          "source": "closerweekly.com",
-          "snippet": ""
         }
       ]
     },
     {
-      "query": "steve gleason",
+      "query": "social security office",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-29T04:20:00-08:00",
+      "traffic": 1000,
+      "published": "2026-12-29T08:30:00-08:00",
       "news": [
         {
-          "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
-          "source": "NPR",
+          "title": "What's changing for retirees in Medicare, Social Security, and more in 2027",
+          "url": "https://finance.yahoo.com/economy/article/whats-changing-for-retirees-in-medicare-social-security-and-more-in-2027-110000546.html",
+          "source": "Yahoo Finance",
           "snippet": ""
         },
         {
-          "title": "With 'Rebirth,' former NFL player Steve Gleason celebrates life in the face of ALS",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6022274/with-rebirth-former-nfl-player-steve-gleason-celebrates-life-in-the-face-of-als",
-          "source": "NPR",
-          "snippet": ""
-        },
-        {
-          "title": "New Orleans teen Nathan Jeansonne put his life on hold to care for his dad. And Steve Gleason.",
-          "url": "https://www.nola.com/entertainment_life/nathan-jeansonne-als-gleason/article_1e80833a-c359-448d-98ba-c6665f1ee00d.html",
-          "source": "NOLA.com",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "weather miami",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-29T04:20:00-08:00",
-      "news": [
-        {
-          "title": "South Florida sees chilly start ahead of cool Tuesday afternoon",
-          "url": "https://www.cbsnews.com/miami/video/south-florida-sees-chilly-start-ahead-of-cool-tuesday-afternoon/",
+          "title": "The first 2027 Social Security COLA payments start this week. Here's when to expect your increase.",
+          "url": "https://www.cbsnews.com/news/social-security-2027-cola-payment-dates/",
           "source": "CBS News",
           "snippet": ""
         },
         {
-          "title": "Warmer today before another batch of cold air",
-          "url": "https://www.wpbf.com/article/warmer-today-before-another-batch-of-cold-air/74797744",
-          "source": "WPBF",
-          "snippet": ""
-        },
-        {
-          "title": "COOL CLOUDS KEEP SOFLO COOL TODAY",
-          "url": "https://wsvn.com/weather-blog/cool-clouds-keep-soflo-cool-today/",
-          "source": "WSVN",
+          "title": "Social Security payment schedule for January 2027: When will payments up to $5,358 arrive?",
+          "url": "https://www.cleveland.com/news/2026/12/social-security-payment-schedule-for-january-2027-when-will-payments-up-to-5358-arrive.html",
+          "source": "Cleveland.com",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "bronco sport carbon monoxide risk",
+      "query": "bowl game schedule",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-29T04:10:00-08:00",
+      "traffic": 500,
+      "published": "2026-12-29T08:40:00-08:00",
       "news": [
         {
-          "title": "Tulsa attorney represents families of two college students killed by carbon monoxide in recalled Ford vehicle",
-          "url": "https://www.newson6.com/tulsa-oklahoma-news/tulsa-attorney-sues-ford-bronco-sport-carbon-monoxide-deaths",
-          "source": "News On 6",
+          "title": "CFP quarters' big spreads, Heisman finalists and more. Here's how they play out",
+          "url": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
+          "source": "ESPN",
           "snippet": ""
         },
         {
-          "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
-          "url": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561",
-          "source": "WSJ",
+          "title": "Tom Fornelli's College Football Playoff betting guide: Quarterfinal picks for Miami-Utah, Georgia-BYU, more",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-picks-predictions-odds-quarterfinal-round-betting-guide/",
+          "source": "CBS Sports",
           "snippet": ""
         },
         {
-          "title": "Ford sued over Bronco Sport carbon monoxide deaths after recall involving 704,000 vehicles",
-          "url": "https://www.foxbusiness.com/lifestyle/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-704k-recall",
-          "source": "Fox Business",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "south africa vs england",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-29T04:10:00-08:00",
-      "news": [
-        {
-          "title": "South Africa vs England LIVE: Second Test, day four, Centurion - cricket score & updates",
-          "url": "https://www.bbc.com/sport/cricket/live/cqy88xl1mk1vt",
-          "source": "BBC",
-          "snippet": ""
-        },
-        {
-          "title": "South Africa set England target of 409 to win second men’s cricket Test, day four – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live?page=with:block-6b33a1bf8f080826ee1d6c85",
-          "source": "The Guardian",
-          "snippet": ""
-        },
-        {
-          "title": "The Cricket Briefing: South Africa start building lead after Gus Atkinson fireworks",
-          "url": "https://www.nytimes.com/athletic/7890441/2026/12/27/cricket-south-africa-england-atkinson-rabada-briefing/",
+          "title": "Gio Lopez outduels Arch Manning, Wake advances in oddly specific CFP quarterfinal predictions - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7894908/2026/12/29/college-football-predictions-playoff-wake-forest-texas/",
           "source": "The New York Times",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "the good stuff strands",
+      "query": "harry potter series actor recast",
+      "geo": "US",
+      "traffic": 500,
+      "published": "2026-12-29T08:30:00-08:00",
+      "news": [
+        {
+          "title": "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/jason-isaacs-reacts-johnny-flynn-lucius-malfoy-harry-potter-1236786184/",
+          "source": "The Hollywood Reporter",
+          "snippet": ""
+        },
+        {
+          "title": "New ‘Harry Potter’ Series Made a “Very Different” Change to One of Its Most Popular Villains",
+          "url": "https://collider.com/harry-potter-series-lucius-malfoy-change-johnny-flynn/",
+          "source": "Collider",
+          "snippet": ""
+        },
+        {
+          "title": "Johnny Flynn Reveals How Jason Isaacs Reacted to Him Getting Harry Potter Role He Originated (Exclusive)",
+          "url": "https://people.com/johnny-flynn-reveals-jason-isaacs-reaction-to-him-being-cast-as-lucius-malfoy-in-hbo-harry-potter-series-exclusive-12404034",
+          "source": "People.com",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "mike waltz",
+      "geo": "US",
+      "traffic": 500,
+      "published": "2026-12-29T08:10:00-08:00",
+      "news": [
+        {
+          "title": "Trump faces mounting questions over Cuba strikes as US weighs next steps",
+          "url": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/",
+          "source": "Reuters",
+          "snippet": ""
+        },
+        {
+          "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting?page=with:block-6b33e5018f080826ee1d6edb",
+          "source": "The Guardian",
+          "snippet": ""
+        },
+        {
+          "title": "Trump’s Cuba Strike Prompts Questions About What’s Coming Next",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-bets-on-cuba-strike-as-questions-swirl-about-next-steps",
+          "source": "Bloomberg.com",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "nba trade ideas kyrie irving",
       "geo": "US",
       "traffic": 200,
-      "published": "2026-12-29T04:00:00-08:00",
+      "published": "2026-12-29T09:00:00-08:00",
       "news": [
         {
-          "title": "NYT Strands Hints And Daily Guide For Puzzle #1027 — December 25, 2026: Tips, Theme Clues, And Spangram Help",
-          "url": "https://tech.yahoo.com/puzzles/strands/articles/nyt-strands-hints-daily-guide-175635312.html",
-          "source": "Yahoo Tech",
+          "title": "A New Kyrie Irving Blockbuster NBA Trade Idea",
+          "url": "https://bleacherreport.com/articles/25549686-new-kyrie-irving-blockbuster-nba-trade-idea",
+          "source": "Bleacher Report",
+          "snippet": ""
+        },
+        {
+          "title": "\"I don't see the logic\" - Tim MacMahon doesn't think it makes sense for the Mavericks to trade Kyrie Irving",
+          "url": "https://sports.yahoo.com/nba/articles/dont-see-logic-tim-macmahon-093400624.html",
+          "source": "Yahoo Sports",
+          "snippet": ""
+        },
+        {
+          "title": "The Mavericks are at a crossroads with Kyrie Irving",
+          "url": "https://www.mavsmoneyball.com/mavericks-analysis/64915/the-mavericks-are-at-a-crossroads-with-kyrie-irving",
+          "source": "Mavs Moneyball",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "10 year treasury yield",
+      "query": "raúl castro",
       "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-29T04:30:00-08:00",
+      "traffic": 200,
+      "published": "2026-12-29T08:50:00-08:00",
       "news": [
         {
-          "title": "Treasury yields rise as investors await Fed Minutes",
-          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-          "source": "CNBC",
-          "snippet": ""
-        },
-        {
-          "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-          "source": "Bloomberg",
-          "snippet": ""
-        },
-        {
-          "title": "U.S. Futures Fall as Treasury Yields Hit Four-Week High",
-          "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904",
-          "source": "WSJ",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "equifax credit score settlement",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-29T04:20:00-08:00",
-      "news": [
-        {
-          "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280",
-          "url": "https://apnews.com/article/equifax-credit-score-settlement-claim-8c9ae52223a6cb254bf40a6d9e91370a",
-          "source": "AP News",
-          "snippet": ""
-        },
-        {
-          "title": "Equifax's $100m settlement deadline: Texans have until Monday to file",
-          "url": "https://www.nbcdfw.com/news/local/dallas-morning-news/equifaxs-100-million-settlement-texans-have-until-monday-to-file/4122302/",
-          "source": "NBC 5 Dallas-Fort Worth",
-          "snippet": ""
-        },
-        {
-          "title": "Last chance to claim share of $100 million Equifax settlement: Who qualifies",
-          "url": "https://www.livenowfox.com/news/last-chance-claim-share-100-million-equifax-settlement-who-qualifies",
-          "source": "LiveNOW from FOX",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "truck driver",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-29T04:10:00-08:00",
-      "news": [
-        {
-          "title": "Police link truck driver to $1.27M in cargo theft reports across six states",
-          "url": "https://www.freightwaves.com/news/police-link-truck-driver-to-1-27m-in-cargo-theft-reports-across-six-states",
-          "source": "FreightWaves",
-          "snippet": ""
-        },
-        {
-          "title": "California man accused of stealing $1.27 million in shipments",
-          "url": "https://www.wthr.com/video/news/crime/california-man-accused-of-stealing-127-million-in-shipments/531-26da7bcb-96fc-4d36-842e-7ff27c29d97f",
-          "source": "WTHR",
-          "snippet": ""
-        },
-        {
-          "title": "California man accused of stealing $1.27M in shipments across 6 states, including Indiana",
-          "url": "https://www.yahoo.com/news/us/articles/california-man-accused-stealing-1-190339172.html",
+          "title": "Raul Castro instructs family to kill him if US tries to take him alive",
+          "url": "https://www.yahoo.com/news/us/articles/raul-castro-instructs-family-kill-060000578.html",
           "source": "Yahoo",
+          "snippet": ""
+        },
+        {
+          "title": "Calls for Raul Castro to face justice grow after US strikes on Cuba",
+          "url": "https://www.foxnews.com/video/6410280399112",
+          "source": "Fox News",
+          "snippet": ""
+        },
+        {
+          "title": "Watch 1996 plane downing families would love to see Raúl Castro brought to justice, Rep Claudia Tenney says - FNC",
+          "url": "https://www.fox.com/watch/clip/6410203929112/1996-plane-downing-families-would-love-to-see-ra%C3%BAl-castro-brought-to-justice-rep-claudia-tenney-says",
+          "source": "FOX One",
           "snippet": ""
         }
       ]

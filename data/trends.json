@@ -1,256 +1,250 @@
 {
-  "collected_at": "2026-12-28T20:08:09+00:00",
+  "collected_at": "2026-12-29T12:45:29+00:00",
   "trends": [
     {
-      "query": "demar derozan",
-      "geo": "US",
-      "traffic": 5000,
-      "published": "2026-12-28T11:30:00-08:00",
-      "news": [
-        {
-          "title": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources",
-          "url": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
-          "source": "The New York Times",
-          "snippet": ""
-        },
-        {
-          "title": "DeMar DeRozan not with Nuggets, sides reportedly discussing future",
-          "url": "https://www.nbcsports.com/nba/news/demar-derozan-not-with-nuggets-sides-reportedly-discussion-future",
-          "source": "NBC Sports",
-          "snippet": ""
-        },
-        {
-          "title": "David Adelman Addresses DeMar DeRozan’s Absence, Says Front Office ‘Will Handle It’",
-          "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html",
-          "source": "Hoops Rumors",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "zac brown",
-      "geo": "US",
-      "traffic": 5000,
-      "published": "2026-12-28T11:00:00-08:00",
-      "news": [
-        {
-          "title": "Zac Brown and Kendra Scott Split, Months After Greece Ceremony",
-          "url": "https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/",
-          "source": "TMZ",
-          "snippet": ""
-        },
-        {
-          "title": "Zac Brown and Kendra Scott Split 7 Months After Their Wedding Ceremony",
-          "url": "https://people.com/zac-brown-kendra-scott-split-12182085",
-          "source": "People.com",
-          "snippet": ""
-        },
-        {
-          "title": "Zac Brown and Kendra Scott split after just 6 months of marriage as reason for breakup is revealed",
-          "url": "https://pagesix.com/2026/12/28/celebrity-news/zac-brown-and-kendra-scott-split-after-just-6-months-of-marriage-as-reason-for-breakup-is-revealed/",
-          "source": "Page Six",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "rose bowl",
+      "query": "flight",
       "geo": "US",
       "traffic": 2000,
-      "published": "2026-12-28T11:30:00-08:00",
+      "published": "2026-12-29T04:20:00-08:00",
       "news": [
         {
-          "title": "Crunching the Numbers on Wake Forest's offense: Texas Longhorns up against formidable foe in Rose Bowl",
-          "url": "https://247sports.com/college/texas/article/crunching-the-numbers-on-wake-forests-offense-texas-longhorns-up-against-formidable-foe-in-rose-bowl-294867100/",
-          "source": "247Sports",
+          "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+          "source": "CNBC",
           "snippet": ""
         },
         {
-          "title": "2027 Rose Bowl weather forecast: Rare metorogical event threatening to dump rain on CFP quarterfinal",
-          "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/",
-          "source": "CBS Sports",
+          "title": "Flight disruptions ripple across the Americas after US strikes on Cuba, severe weather",
+          "url": "https://www.wral.com/news/local/flight-disruptions-raleigh-us-cuba-strikes-severe-weather-december-2026/",
+          "source": "WRAL",
           "snippet": ""
         },
         {
-          "title": "Texas Longhorns Mascot Bevo Cleared to Attend Rose Bowl Game",
-          "url": "https://pasadenanow.com/main/texas-longhorns-mascot-bevo-cleared-to-attend-rose-bowl-game",
-          "source": "Pasadena Now",
+          "title": "Miami travelers caught in Cuba airspace shutdown. When will flights resume?",
+          "url": "https://www.miamiherald.com/living/travel/article318757372.html",
+          "source": "Miami Herald",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "kate middleton",
+      "query": "ryan seacrest",
       "geo": "US",
       "traffic": 500,
-      "published": "2026-12-28T11:50:00-08:00",
+      "published": "2026-12-29T04:30:00-08:00",
       "news": [
         {
-          "title": "Signs That Kate Middleton Was \"Overwhelmed\" on Christmas Day Walkabout Amid Viral Clip Scandal",
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/signs-kate-middleton-overwhelmed-christmas-134203088.html",
+          "title": "Ryan Seacrest Shares Sweet Family Christmas Photo & His New Year’s Resolution",
+          "url": "https://www.tvinsider.com/1346224/ryan-seacrest-christmas-family-photo-new-years-resolution/",
+          "source": "TV Insider",
+          "snippet": ""
+        },
+        {
+          "title": "Ryan Seacrest Shares Personal Family Moment Alongside New Year’s Resolution",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/ryan-seacrest-shares-personal-family-072614443.html",
           "source": "Yahoo",
           "snippet": ""
         },
         {
-          "title": "Princess Kate Exhibited \"Very Rigid\" Body Language on Christmas Day, While Princess Charlotte's \"Nerves\" Were Also on Display, Per Royal Expert",
-          "url": "https://www.marieclaire.com/celebrity/royals/princess-kate-very-rigid-body-language-charlotte-nerves-royal-expert-christmas/",
-          "source": "Marie Claire",
-          "snippet": ""
-        },
-        {
-          "title": "Princess Kate ‘overwhelmed’ on major royal outing",
-          "url": "https://www.express.co.uk/news/royal/2277464/princess-kate-overwhelmed-major-royal",
-          "source": "Daily Express",
+          "title": "Ryan Seacrest Shares Joyful Christmas and Birthday Photos After Emotional Holiday Last Year",
+          "url": "https://closerweekly.com/ryan-seacrest-shares-joyful-christmas-and-birthday-photos-after-emotional-holiday-last-year/",
+          "source": "closerweekly.com",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "pop tart bowl",
-      "geo": "US",
-      "traffic": 500,
-      "published": "2026-12-28T11:30:00-08:00",
-      "news": [
-        {
-          "title": "Oklahoma State unveils sprinkles-themed helmets for Pop-Tarts Bowl",
-          "url": "https://www.espn.com/college-football/story/_/id/50867965/oklahoma-state-pop-tarts-bowl-helmet-sprinkles",
-          "source": "ESPN",
-          "snippet": ""
-        },
-        {
-          "title": "Brodie Vehrs could get big boost as Oklahoma State football QB1 with Pop-Tarts Bowl start",
-          "url": "https://www.oklahoman.com/story/sports/college/cowboys/2026/12/28/pop-starts-bowl-oklahoma-state-football-qb-brodie-vehrs-start-drew-mestemaker-osu-cowboys/93382730007/",
-          "source": "The Oklahoman",
-          "snippet": ""
-        },
-        {
-          "title": "Prediction: One Glaring Statistical Clash Explains Why Clemson is Favored in Pop-Tarts Bowl",
-          "url": "https://sports.yahoo.com/betting/articles/prediction-one-glaring-statistical-clash-183433238.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "trump mexico",
+      "query": "steve gleason",
       "geo": "US",
       "traffic": 200,
-      "published": "2026-12-28T11:50:00-08:00",
+      "published": "2026-12-29T04:20:00-08:00",
       "news": [
         {
-          "title": "Mexican President Claudia Sheinbaum warns against military action in Cuba as U.S. pressure ramps up",
-          "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
+          "title": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
+          "source": "NPR",
+          "snippet": ""
+        },
+        {
+          "title": "With 'Rebirth,' former NFL player Steve Gleason celebrates life in the face of ALS",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6022274/with-rebirth-former-nfl-player-steve-gleason-celebrates-life-in-the-face-of-als",
+          "source": "NPR",
+          "snippet": ""
+        },
+        {
+          "title": "New Orleans teen Nathan Jeansonne put his life on hold to care for his dad. And Steve Gleason.",
+          "url": "https://www.nola.com/entertainment_life/nathan-jeansonne-als-gleason/article_1e80833a-c359-448d-98ba-c6665f1ee00d.html",
+          "source": "NOLA.com",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "weather miami",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-29T04:20:00-08:00",
+      "news": [
+        {
+          "title": "South Florida sees chilly start ahead of cool Tuesday afternoon",
+          "url": "https://www.cbsnews.com/miami/video/south-florida-sees-chilly-start-ahead-of-cool-tuesday-afternoon/",
           "source": "CBS News",
           "snippet": ""
         },
         {
-          "title": "Sheinbaum, AMLO Risk Trump Feud by Standing With Cuba",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/sheinbaum-amlo-risk-trump-feud-by-standing-with-cuba",
-          "source": "Bloomberg.com",
+          "title": "Warmer today before another batch of cold air",
+          "url": "https://www.wpbf.com/article/warmer-today-before-another-batch-of-cold-air/74797744",
+          "source": "WPBF",
           "snippet": ""
         },
         {
-          "title": "Rosas: The U.S. Attacks Cuba. What Are the Implications for Mexico?",
-          "url": "https://riograndeguardian.com/stories/rosas-the-us-attacks-cuba-what-are-the-implications-for-mexico,94852",
-          "source": "Rio Grande Guardian",
+          "title": "COOL CLOUDS KEEP SOFLO COOL TODAY",
+          "url": "https://wsvn.com/weather-blog/cool-clouds-keep-soflo-cool-today/",
+          "source": "WSVN",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "giga chikadze",
+      "query": "bronco sport carbon monoxide risk",
       "geo": "US",
       "traffic": 200,
-      "published": "2026-12-28T11:50:00-08:00",
+      "published": "2026-12-29T04:10:00-08:00",
       "news": [
         {
-          "title": "Shara Magomedov drops ex-UFC featherweight Giga Chikadze during press conference brawl",
-          "url": "https://bloodyelbow.com/2026/12/28/shara-magomedov-drops-ex-ufc-featherweight-giga-chikadze-during-press-conference-brawl/",
-          "source": "Bloody Elbow",
+          "title": "Tulsa attorney represents families of two college students killed by carbon monoxide in recalled Ford vehicle",
+          "url": "https://www.newson6.com/tulsa-oklahoma-news/tulsa-attorney-sues-ford-bronco-sport-carbon-monoxide-deaths",
+          "source": "News On 6",
           "snippet": ""
         },
         {
-          "title": "UFC's Shara Magomedov Drops Giga Chikadze In Press Conference Brawl Over Zabit Loss",
-          "url": "https://www.mmanews.com/article/shara-magomedov-giga-chikadze-hype-armenia-brawl",
-          "source": "MMANews.com",
+          "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
+          "url": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561",
+          "source": "WSJ",
           "snippet": ""
         },
         {
-          "title": "Hype Armenia fight card, start time, date and location | Tsarukyan vs. Chikadze",
-          "url": "https://www.mmamania.com/bjj-news/494318/hype-armenia-fight-card-start-time-date-and-location-tsarukyan-vs-chikadze",
-          "source": "MMA Mania",
+          "title": "Ford sued over Bronco Sport carbon monoxide deaths after recall involving 704,000 vehicles",
+          "url": "https://www.foxbusiness.com/lifestyle/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-704k-recall",
+          "source": "Fox Business",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "madison hock",
+      "query": "south africa vs england",
       "geo": "US",
       "traffic": 200,
-      "published": "2026-12-28T11:50:00-08:00",
+      "published": "2026-12-29T04:10:00-08:00",
       "news": [
         {
-          "title": "ESPN Sideline Reporter Madison Hock Is Having Second Thoughts About Wearing Her Outfit On Live TV",
-          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5095467534364-espn-sideline-reporter-madison-hock-is-having-second-thoughts-about-wearing-her-outfit-on-live-tv",
-          "source": "NewsBreak: Local News & Alerts",
+          "title": "South Africa vs England LIVE: Second Test, day four, Centurion - cricket score & updates",
+          "url": "https://www.bbc.com/sport/cricket/live/cqy88xl1mk1vt",
+          "source": "BBC",
           "snippet": ""
         },
         {
-          "title": "ESPN Sideline Reporter Madison Hock Is Very Worried About Her Outfit Monday",
-          "url": "https://thespun.com/sports-media/espn-sideline-reporter-madison-hock-is-very-worried-about-her-outfit-monday",
-          "source": "The Spun",
+          "title": "South Africa set England target of 409 to win second men’s cricket Test, day four – live",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live?page=with:block-6b33a1bf8f080826ee1d6c85",
+          "source": "The Guardian",
+          "snippet": ""
+        },
+        {
+          "title": "The Cricket Briefing: South Africa start building lead after Gus Atkinson fireworks",
+          "url": "https://www.nytimes.com/athletic/7890441/2026/12/27/cricket-south-africa-england-atkinson-rabada-briefing/",
+          "source": "The New York Times",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "vancouver international airport",
+      "query": "the good stuff strands",
       "geo": "US",
       "traffic": 200,
-      "published": "2026-12-28T11:50:00-08:00",
+      "published": "2026-12-29T04:00:00-08:00",
       "news": [
         {
-          "title": "YVR ranked best among Canada's major airports for flight disruption complaints",
-          "url": "https://dailyhive.com/vancouver/vancouver-international-airport-yvr-flight-disruption-complaints",
-          "source": "Daily Hive",
-          "snippet": ""
-        },
-        {
-          "title": "These Canadian airports are notorious for travel disruption complaints, study finds",
-          "url": "https://nationalpost.com/news/canada/canadian-airports-notorious-travel-disruption-complaints-study/",
-          "source": "National Post",
-          "snippet": ""
-        },
-        {
-          "title": "No One Likes a Disruption: Airports and Airlines with the Most Complaints in Canada",
-          "url": "https://www.travelpulse.ca/news/airlines-airports/no-one-likes-a-disruption-airports-and-airlines-with-the-most-complaints-in-canada",
-          "source": "TravelPulse Canada",
+          "title": "NYT Strands Hints And Daily Guide For Puzzle #1027 — December 25, 2026: Tips, Theme Clues, And Spangram Help",
+          "url": "https://tech.yahoo.com/puzzles/strands/articles/nyt-strands-hints-daily-guide-175635312.html",
+          "source": "Yahoo Tech",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "joe mixon seahawks debut",
+      "query": "10 year treasury yield",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-28T11:30:00-08:00",
+      "traffic": 100,
+      "published": "2026-12-29T04:30:00-08:00",
       "news": [
         {
-          "title": "Mike Florio's Joe Mixon report was so bad that even NBC Sports would've been better off ignoring it",
-          "url": "https://www.foxnews.com/outkick-sports/mike-florio-joe-mixon-report-so-bad-nbc-sports-wouldve-been-better-off-ignoring-it",
-          "source": "Fox News",
+          "title": "Treasury yields rise as investors await Fed Minutes",
+          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+          "source": "CNBC",
           "snippet": ""
         },
         {
-          "title": "Source: Seahawks currently plan to start RB Joe Mixon vs. Rams",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/source-seahawks-currently-plan-to-start-rb-joe-mixon-vs-rams",
-          "source": "NBC Sports",
+          "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+          "source": "Bloomberg",
           "snippet": ""
         },
         {
-          "title": "Joe Mixon's mysterious previous foot injury is 'similar' to avascular necrosis, Seahawks GM John Schneider says",
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/joe-mixons-mysterious-previous-foot-injury-is-similar-to-avascular-necrosis-seahawks-gm-john-schneider-says-172453515.html",
-          "source": "Yahoo Sports",
+          "title": "U.S. Futures Fall as Treasury Yields Hit Four-Week High",
+          "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904",
+          "source": "WSJ",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "equifax credit score settlement",
+      "geo": "US",
+      "traffic": 100,
+      "published": "2026-12-29T04:20:00-08:00",
+      "news": [
+        {
+          "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280",
+          "url": "https://apnews.com/article/equifax-credit-score-settlement-claim-8c9ae52223a6cb254bf40a6d9e91370a",
+          "source": "AP News",
+          "snippet": ""
+        },
+        {
+          "title": "Equifax's $100m settlement deadline: Texans have until Monday to file",
+          "url": "https://www.nbcdfw.com/news/local/dallas-morning-news/equifaxs-100-million-settlement-texans-have-until-monday-to-file/4122302/",
+          "source": "NBC 5 Dallas-Fort Worth",
+          "snippet": ""
+        },
+        {
+          "title": "Last chance to claim share of $100 million Equifax settlement: Who qualifies",
+          "url": "https://www.livenowfox.com/news/last-chance-claim-share-100-million-equifax-settlement-who-qualifies",
+          "source": "LiveNOW from FOX",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "truck driver",
+      "geo": "US",
+      "traffic": 100,
+      "published": "2026-12-29T04:10:00-08:00",
+      "news": [
+        {
+          "title": "Police link truck driver to $1.27M in cargo theft reports across six states",
+          "url": "https://www.freightwaves.com/news/police-link-truck-driver-to-1-27m-in-cargo-theft-reports-across-six-states",
+          "source": "FreightWaves",
+          "snippet": ""
+        },
+        {
+          "title": "California man accused of stealing $1.27 million in shipments",
+          "url": "https://www.wthr.com/video/news/crime/california-man-accused-of-stealing-127-million-in-shipments/531-26da7bcb-96fc-4d36-842e-7ff27c29d97f",
+          "source": "WTHR",
+          "snippet": ""
+        },
+        {
+          "title": "California man accused of stealing $1.27M in shipments across 6 states, including Indiana",
+          "url": "https://www.yahoo.com/news/us/articles/california-man-accused-stealing-1-190339172.html",
+          "source": "Yahoo",
           "snippet": ""
         }
       ]

@@ -1,262 +1,262 @@
 {
-  "collected_at": "2026-12-30T17:06:27+00:00",
+  "collected_at": "2026-12-31T12:45:19+00:00",
   "trends": [
     {
-      "query": "ben roethlisberger",
+      "query": "supermarket chain",
       "geo": "US",
       "traffic": 5000,
-      "published": "2026-12-30T07:50:00-08:00",
+      "published": "2026-12-31T04:30:00-08:00",
       "news": [
         {
-          "title": "Ben Roethlisberger, Adrian Peterson among 13 players to advance in voting for Hall of Fame",
-          "url": "https://www.nfl.com/news/ben-roethlisberger-adrian-peterson-among-13-players-to-advance-in-voting-for-hall-of-fame",
-          "source": "NFL.com",
+          "title": "Woolworths: Australian supermarket giant announces A$1bn losses after cyber-attack",
+          "url": "https://www.bbc.com/news/articles/cm933gg8dwl2o",
+          "source": "BBC",
           "snippet": ""
         },
         {
-          "title": "Does Eli Manning deserve to be in the Hall of Fame?",
-          "url": "https://www.espn.com/video/clip/_/id/50920049/does-eli-manning-deserve-the-hall-fame",
+          "title": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
+          "url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-says-recent-cyberattacks-hit-sales-by-647-million-2026-12-30/",
+          "source": "Reuters",
+          "snippet": ""
+        },
+        {
+          "title": "Australia’s biggest retailer takes $650mn Christmas sales hit after hacks",
+          "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf",
+          "source": "Financial Times",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "lake tahoe weather snow",
+      "geo": "US",
+      "traffic": 5000,
+      "published": "2026-12-31T04:10:00-08:00",
+      "news": [
+        {
+          "title": "Operations Update: Wednesday, December 30 Mountain Closure",
+          "url": "https://blog.palisadestahoe.com/operations/december-29-operations-update/",
+          "source": "Palisades Tahoe",
+          "snippet": ""
+        },
+        {
+          "title": "Blizzard Warnings Call for 11 Feet of Snow as 184 MPH Gusts Strike",
+          "url": "https://www.mensjournal.com/news/blizzard-warnings-call-for-11-feet-of-snow-as-184-mph-gusts-strike",
+          "source": "Men's Journal",
+          "snippet": ""
+        },
+        {
+          "title": "Winter Storm Warnings: Up to 11 Feet of Snow and 80 MPH Gusts Through Saturday",
+          "url": "https://www.autoblog.com/news/winter-storm-warnings-up-to-11-feet-of-snow-and-80-mph-gusts-through-saturday",
+          "source": "Autoblog",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "plane crashed",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-31T04:30:00-08:00",
+      "news": [
+        {
+          "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+          "url": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
+          "source": "Fox News",
+          "snippet": ""
+        },
+        {
+          "title": "Small military plane crashes after failed airport landing – video",
+          "url": "https://www.theguardian.com/world/video/2026/dec/31/small-military-plane-crashes-after-failed-airport-landing-video",
+          "source": "The Guardian",
+          "snippet": ""
+        },
+        {
+          "title": "Video: Huge Ball Of Fire Erupts As Ecuadorian Military Plane Crashes At Cuenca Airport",
+          "url": "https://www.ndtv.com/world-news/ecuador-plane-crash-ecuadorean-military-plane-crashes-after-failed-landing-at-mariscal-la-mar-airport-12532793",
+          "source": "NDTV",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "tehran",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-31T04:20:00-08:00",
+      "news": [
+        {
+          "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+          "source": "The New York Times",
+          "snippet": ""
+        },
+        {
+          "title": "Was Khamenei betrayed by a trusted adviser? Iran launches secret probe, NYT says",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-919906",
+          "source": "The Jerusalem Post",
+          "snippet": ""
+        },
+        {
+          "title": "Iran’s Plan 110: How the regime prepared for Khamenei’s assassination and suspects betrayal from within",
+          "url": "https://www.ynetnews.com/article/s1fhtdqfxg",
+          "source": "Ynetnews",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "bengals vs ravens",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-31T04:10:00-08:00",
+      "news": [
+        {
+          "title": "Bengals can clinch AFC North, snap 3-year playoff drought",
+          "url": "https://www.espn.com/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens",
           "source": "ESPN",
           "snippet": ""
         },
         {
-          "title": "Former Steelers QB Ben Roethlisberger among 13 finalists for Pro Football Hall of Fame’s 2027 class",
-          "url": "https://triblive.com/sports/former-steelers-qb-ben-roethlisberger-among-13-finalists-for-pro-football-hall-of-fames-2027-class/",
-          "source": "TribLIVE.com",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "india vs south africa",
-      "geo": "US",
-      "traffic": 2000,
-      "published": "2026-12-30T08:10:00-08:00",
-      "news": [
-        {
-          "title": "SA bowl first in T20I series decider; India unchanged",
-          "url": "https://www.cricinfo.com/story/sa-vs-ind-3rd-t20i-potchefstroom-south-africa-bowl-first-in-t20i-series-decider-india-unchanged-1568883",
-          "source": "Cricinfo",
-          "snippet": ""
-        },
-        {
-          "title": "SA-W vs IND-W T20 2026: India stumble in chase as South Africa force decider",
-          "url": "https://www.olympics.com/en/news/south-africa-vs-india-women-t20-cricket-2026-match-2-report",
-          "source": "Olympics",
-          "snippet": ""
-        },
-        {
-          "title": "India vs South Africa, 2nd T20I highlights: South Africa Women beat India Women by 29 runs",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-south-africa-womens-second-cricket-t20i-live-score-smriti-mandhana-shafali-verma-laura-wolvaardt/liveblog/137144690.cms",
-          "source": "The Times of India",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "six kings slam",
-      "geo": "US",
-      "traffic": 1000,
-      "published": "2026-12-30T08:30:00-08:00",
-      "news": [
-        {
-          "title": "Djokovic Dominates World No. 1 Zverev And Will Play For $6 Million Prize In Six Kings Slam Final",
-          "url": "https://www.forbes.com/sites/adamzagoria/2026/12/28/djokovic-dominates-world-no-1-zverev-will-play-for-6m-prize-in-six-kings-slam-final/",
-          "source": "Forbes",
-          "snippet": ""
-        },
-        {
-          "title": "Six Kings Slam 2026 Bracket, Schedule, Prize Money and More for Tennis Exhibition",
-          "url": "https://bleacherreport.com/articles/25548704-six-kings-slam-2026-bracket-schedule-prize-money-and-more-tennis-exhibition",
-          "source": "Bleacher Report",
-          "snippet": ""
-        },
-        {
-          "title": "Novak Djokovic’s biggest-ever event payout ahead of the $6 million Six Kings Slam final",
-          "url": "https://sports.yahoo.com/tennis/articles/novak-djokovic-biggest-ever-event-210000870.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "kate middleton ring stack change",
-      "geo": "US",
-      "traffic": 500,
-      "published": "2026-12-30T08:50:00-08:00",
-      "news": [
-        {
-          "title": "Kate Middleton Makes a Major Change to Her $527K Ring Stack During Latest Appearance",
-          "url": "https://www.instyle.com/kate-middleton-skips-engagement-ring-christmas-2026-12430420",
-          "source": "InStyle",
-          "snippet": ""
-        },
-        {
-          "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
-          "url": "https://people.com/did-kate-middleton-break-royal-protocol-surprise-beauty-move-christmas-12424070",
-          "source": "People.com",
-          "snippet": ""
-        },
-        {
-          "title": "Princess Kate Broke One of Queen Elizabeth's Biggest Royal Style and Beauty Rules on Christmas Day",
-          "url": "https://www.marieclaire.com/celebrity/royals/princess-kate-broke-queen-elizabeth-royal-beauty-style-rules/",
-          "source": "Marie Claire",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "carlos alcaraz",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-30T08:50:00-08:00",
-      "news": [
-        {
-          "title": "“They’re Both Going To Get Booed” – Fans In Disbelief Watching Carlos Alcaraz & Alexander Zverev Practice Ahead of Six Kings Slam Clash",
-          "url": "https://sports.yahoo.com/tennis/articles/both-going-booed-fans-disbelief-095850363.html",
+          "title": "Baltimore Ravens vs. Cincinnati Bengals: How to watch Thursday Night Football tonight",
+          "url": "https://sports.yahoo.com/nfl/article/baltimore-ravens-vs-cincinnati-bengals-how-to-watch-thursday-night-football-tonight-121500739.html",
           "source": "Yahoo Sports",
           "snippet": ""
         },
         {
-          "title": "+#√[WATCHLIvE@TV]ᴴᴰ*!]Riyadh Tennis 2026 – Alcaraz vs Zverev",
-          "url": "https://www.tallahatchienews.ms/node/506917",
-          "source": "tallahatchienews.ms",
-          "snippet": ""
-        },
-        {
-          "title": "How and Where To Watch Carlos Alcaraz vs Alexander Zverev at the Six Kings Slam? Start Time, Live Streaming, and More",
-          "url": "https://athlonsports.com/tennis/carlos-alcaraz-alexander-zverev-six-kings-slam-start-time-live-streaming",
-          "source": "Athlon Sports",
+          "title": "Quick Hits | Joe Burrow Looks To Keep Late-Season Paycor Magic Alive; Bud Dupree Hopes To Add Another AFC North Title In Possible Bengals Debut",
+          "url": "https://www.bengals.com/news/quick-hits-joe-burrow-looks-to-keep-late-season-paycor-magic-alive-bud-dupree-hopes-to-add-another-afc-north-title-in-possible-bengals-debut",
+          "source": "Cincinnati Bengals",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "michael schumacher",
+      "query": "baby pygmy hippo",
       "geo": "US",
       "traffic": 200,
-      "published": "2026-12-30T08:40:00-08:00",
+      "published": "2026-12-31T04:00:00-08:00",
       "news": [
         {
-          "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
-          "url": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/",
-          "source": "Motorsport.com",
+          "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+          "url": "https://www.bbc.com/news/videos/c5zjjde47nwno",
+          "source": "BBC",
           "snippet": ""
         },
         {
-          "title": "Michael Schumacher’s One-of-One 1994 Bugatti EB110 Super Sport Is Headed to Auction in Paris",
-          "url": "https://hypebeast.com/2026/12/michael-schumacher-bugatti-eb110-super-sport-auction-info",
-          "source": "Hypebeast",
+          "title": "Metro Richmond Zoo welcomes rare baby pygmy hippo",
+          "url": "https://www.foxnews.com/video/6410317552112",
+          "source": "Fox News",
           "snippet": ""
         },
         {
-          "title": "Michael Schumacher’s crashed, flooded Bugatti is up for auction",
-          "url": "https://torquecafe.com/michael-schumacher-bugatti-eb110-auction-paris-2027/",
-          "source": "Torquecafe",
+          "title": "A Hippopotamus for Christmas! Virginia Zoo Welcomes Baby Hippo",
+          "url": "https://www.today.com/video/a-hippopotamus-for-christmas-virginia-zoo-welcomes-baby-hippo-276080709740",
+          "source": "TODAY.com",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "vini jr",
+      "query": "uga football",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-30T08:00:00-08:00",
+      "traffic": 100,
+      "published": "2026-12-31T04:30:00-08:00",
       "news": [
         {
-          "title": "'Vinícius Júnior to join Barcelona' story isn't all it seems",
-          "url": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank",
+          "title": "Inside Georgia coach Kirby Smart's viral pregame speeches",
+          "url": "https://www.espn.com/college-football/story/_/id/50910456/georgia-kirby-smart-pregame-speeches",
           "source": "ESPN",
           "snippet": ""
         },
         {
-          "title": "☕️ Vinicius to Barça?, stunning goals and the day's top stories",
-          "url": "https://sports.yahoo.com/soccer/articles/vinicius-bar-stunning-goals-days-091700260.html",
-          "source": "Yahoo Sports",
+          "title": "Open letter to Georgia football that Kirby Smart won't want players to read",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/college-football-playoffs/2026/12/31/georgia-football-cfp-predictions-kirby-smart-byu/93399074007/",
+          "source": "USA Today",
           "snippet": ""
         },
         {
-          "title": "What do cats and Raphinha have to do with it? The truth behind Vinicius offering himself to Barcelona",
-          "url": "https://www.goal.com/en-in/news/what-do-cats-and-raphinha-have-to-do-with-it-the-truth-behind-vinicius-offering-himself-to-barcelona/blt95b5394153d9ac9c",
-          "source": "Goal.com",
+          "title": "Georgia Is Built Different in College Football’s New Era",
+          "url": "https://www.si.com/college-football/georgia-is-built-different-in-college-footballs-new-era",
+          "source": "Sports Illustrated",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "2027 mock draft dolphins",
+      "query": "ethereum price",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-30T08:00:00-08:00",
+      "traffic": 100,
+      "published": "2026-12-31T04:10:00-08:00",
       "news": [
         {
-          "title": "2027 NFL mock draft: Dolphins take Jeremiah Smith with top pick, Austin Simmons first QB off board to Jets",
-          "url": "https://www.cbssports.com/nfl/draft/news/2027-nfl-mock-draft-dolphins-take-jeremiah-smith-with-top-pick/",
-          "source": "CBS Sports",
+          "title": "Ethereum (ETH), Bitcoin (BTC) and Zcash (ZEC) Price Analysis for December 26: Wave of Changes on the Market",
+          "url": "https://u.today/price-analysis/ethereum-eth-bitcoin-btc-and-zcash-zec-price-analysis-for-december-26-wave-of-changes-on-the-market",
+          "source": "U.Today",
           "snippet": ""
         },
         {
-          "title": "2027 NFL Mock Draft: Six QBs Go in Round 1",
-          "url": "https://www.pff.com/news/2027-nfl-mock-draft-drew-mestemaker-jeremiah-smith-december",
-          "source": "PFF",
+          "title": "Ethereum (ETH) Price Prediction: Ether holds $1,568 as futures positioning leans long but spot momentum stays muted",
+          "url": "https://blockchain.news/news/20261230-price-prediction-eth-ether-holds-1568-as-futures-positioning",
+          "source": "Blockchain News",
           "snippet": ""
         },
         {
-          "title": "Steelers, Falcons and Browns best trade offers for likely No. 1 pick Drew Mestemaker",
-          "url": "https://fansided.com/nfl/steelers-falcons-and-browns-best-trade-offers-for-likely-no-1-pick-drew-mestemaker",
-          "source": "FanSided",
+          "title": "ETH price at 8 AM EST on Dec 31, 2026",
+          "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/eth-price-at-8-am-est-on-dec-31-2026-dec-31-2026/",
+          "source": "Robinhood",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "social security office",
+      "query": "cracker barrel all you can eat pancakes",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-30T08:00:00-08:00",
+      "traffic": 100,
+      "published": "2026-12-31T04:10:00-08:00",
       "news": [
         {
-          "title": "Democratic senators question legality of Social Security chief's pre-election email",
-          "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/",
-          "source": "CBS News",
+          "title": "Cracker Barrel Is Bringing Back a Fan-Favorite Menu Item for the First Time in 6 Years",
+          "url": "https://www.allrecipes.com/cracker-barrel-black-eyed-peas-12424493",
+          "source": "Allrecipes",
           "snippet": ""
         },
         {
-          "title": "Trump Allies Accused of Moronic Social Security Fail",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-allies-accused-moronic-social-181454526.html",
+          "title": "Cracker Barrel Is Bringing Back a Freebie on New Year’s Day—Here’s How to Claim It",
+          "url": "https://www.tasteofhome.com/article/cracker-barrel-free-black-eyed-peas/",
+          "source": "Taste of Home",
+          "snippet": ""
+        },
+        {
+          "title": "Say goodbye to 2026 with Cracker Barrel $5 all-you-can-eat pancakes",
+          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/goodbye-2026-cracker-barrel-5-100841180.html",
           "source": "Yahoo",
           "snippet": ""
-        },
-        {
-          "title": "Social Security Accused of Misleading Seniors in Possibly ‘Illegal’ Email",
-          "url": "https://www.newsweek.com/social-security-accused-of-misleading-seniors-in-possibly-illegal-email-12864637",
-          "source": "Newsweek",
-          "snippet": ""
         }
       ]
     },
     {
-      "query": "vxus",
+      "query": "chris pratt",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-30T07:50:00-08:00",
+      "traffic": 100,
+      "published": "2026-12-31T04:00:00-08:00",
       "news": [
         {
-          "title": "VXUS ETF Outlook: What Investors Should Watch as Markets Reprice Risk and Returns into 2027",
-          "url": "https://kalkine.ca/education/funds-management/vxus-etf-outlook-what-investors-should-watch-as-markets-reprice-risk-and-returns-into-2027",
-          "source": "kalkine.ca",
+          "title": "Gary Sinise praises Mark Wahlberg, Chris Pratt for being vocal about faith: 'We need God'",
+          "url": "https://www.foxnews.com/video/6410111497112",
+          "source": "Fox News",
           "snippet": ""
         },
         {
-          "title": "The author backs international stocks for diver...",
-          "url": "https://pluang.com/en/news-feed/alasan-investasi-saham-internasional-diversifikasi-dan-prospek",
-          "source": "Pluang",
+          "title": "‘Forrest Gump’ Actor Gary Sinise Praises Chris Pratt and Mark Wahlberg for Being Openly Religious",
+          "url": "https://intouchweekly.com/forrest-gump-actor-gary-sinise-praises-chris-pratt-and-mark-wahlberg-for-being-openly-religious/",
+          "source": "intouchweekly.com",
           "snippet": ""
         },
         {
-          "title": "Why I Buy International Stocks: 3 Reasons I Wish I Could Tell All Investors in 2027",
-          "url": "https://www.aol.com/articles/why-buy-international-stocks-3-153502000.html",
-          "source": "AOL.com",
+          "title": "Gary Sinise Praises Pratt and Wahlberg for Sharing Their Faith",
+          "url": "https://cwibc.co.id/en/sinise-praises-pratt-wahlberg-faith",
+          "source": "cwibc.co.id",
           "snippet": ""
         }
       ]

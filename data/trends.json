@@ -1,262 +1,256 @@
 {
-  "collected_at": "2026-12-31T12:45:19+00:00",
+  "collected_at": "2026-12-31T17:18:31+00:00",
   "trends": [
     {
-      "query": "supermarket chain",
+      "query": "flu outbreak",
       "geo": "US",
       "traffic": 5000,
-      "published": "2026-12-31T04:30:00-08:00",
+      "published": "2026-12-31T08:20:00-08:00",
       "news": [
         {
-          "title": "Woolworths: Australian supermarket giant announces A$1bn losses after cyber-attack",
-          "url": "https://www.bbc.com/news/articles/cm933gg8dwl2o",
-          "source": "BBC",
+          "title": "Maps Show How COVID, Flu, RSV Outbreaks Compare as Perijove Wave Peaks",
+          "url": "https://www.newsweek.com/maps-covid-flu-rsv-perijove-wave-peak-12894587",
+          "source": "Newsweek",
           "snippet": ""
         },
         {
-          "title": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway",
-          "url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-says-recent-cyberattacks-hit-sales-by-647-million-2026-12-30/",
-          "source": "Reuters",
+          "title": "What’s making people sick across the Treasure Valley?",
+          "url": "https://idahonews.com/news/local/whats-making-people-sick-across-the-treasure-valley",
+          "source": "KBOI",
           "snippet": ""
         },
         {
-          "title": "Australia’s biggest retailer takes $650mn Christmas sales hit after hacks",
-          "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf",
-          "source": "Financial Times",
+          "title": "Doctors warn of respiratory virus \"tripledemic\" as Georgia flu deaths reach 134 since mid-October",
+          "url": "https://www.cbsnews.com/atlanta/news/doctors-warn-of-respiratory-virus-tripledemic-as-georgia-flu-deaths-reach-134-since-mid-october/",
+          "source": "CBS News",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "lake tahoe weather snow",
+      "query": "uber",
       "geo": "US",
       "traffic": 5000,
-      "published": "2026-12-31T04:10:00-08:00",
+      "published": "2026-12-31T08:10:00-08:00",
       "news": [
         {
-          "title": "Operations Update: Wednesday, December 30 Mountain Closure",
-          "url": "https://blog.palisadestahoe.com/operations/december-29-operations-update/",
-          "source": "Palisades Tahoe",
+          "title": "Rideshare scam warning: How to protect loved ones after $26K Bradenton Uber fraud",
+          "url": "https://www.fox13news.com/news/rideshare-scam-warning-how-protect-loved-ones-after-26k-bradenton-uber-fraud",
+          "source": "FOX 13 Tampa Bay",
           "snippet": ""
         },
         {
-          "title": "Blizzard Warnings Call for 11 Feet of Snow as 184 MPH Gusts Strike",
-          "url": "https://www.mensjournal.com/news/blizzard-warnings-call-for-11-feet-of-snow-as-184-mph-gusts-strike",
-          "source": "Men's Journal",
+          "title": "Florida Uber driver Daniel Cantu charges 90-year-old woman $26K for $18 ride home: police",
+          "url": "https://nypost.com/2026/12/31/us-news/florida-uber-driver-daniel-cantu-charges-90-year-old-woman-26k-for-18-ride-home-police/",
+          "source": "New York Post",
           "snippet": ""
         },
         {
-          "title": "Winter Storm Warnings: Up to 11 Feet of Snow and 80 MPH Gusts Through Saturday",
-          "url": "https://www.autoblog.com/news/winter-storm-warnings-up-to-11-feet-of-snow-and-80-mph-gusts-through-saturday",
-          "source": "Autoblog",
+          "title": "A 90-year-old woman’s $17.97 Uber ride cost her $26,522. Here’s why her driver was arrested",
+          "url": "https://www.nj.com/news/2026/12/a-90-year-old-womans-1797-uber-ride-cost-her-26522-heres-why-her-driver-was-arrested.html",
+          "source": "NJ.com",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "plane crashed",
+      "query": "spurs vs hornets",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-31T04:30:00-08:00",
+      "traffic": 2000,
+      "published": "2026-12-31T08:50:00-08:00",
       "news": [
         {
-          "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
-          "url": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
-          "source": "Fox News",
+          "title": "Game Preview: San Antonio Spurs vs. Charlotte Hornets",
+          "url": "https://www.poundingtherock.com/spurs-game-previews/113013/game-preview-san-antonio-spurs-vs-charlotte-hornets",
+          "source": "Pounding The Rock",
           "snippet": ""
         },
         {
-          "title": "Small military plane crashes after failed airport landing – video",
-          "url": "https://www.theguardian.com/world/video/2026/dec/31/small-military-plane-crashes-after-failed-airport-landing-video",
-          "source": "The Guardian",
+          "title": "Spurs vs. Hornets prediction, odds, time: 2026 NBA picks for Thursday, Dec. 31 from proven model",
+          "url": "https://www.cbssports.com/betting/news/spurs-hornets-prediction-odds-time-2026-nba-picks-thursday-december-31/",
+          "source": "CBS Sports",
           "snippet": ""
         },
         {
-          "title": "Video: Huge Ball Of Fire Erupts As Ecuadorian Military Plane Crashes At Cuenca Airport",
-          "url": "https://www.ndtv.com/world-news/ecuador-plane-crash-ecuadorean-military-plane-crashes-after-failed-landing-at-mariscal-la-mar-airport-12532793",
-          "source": "NDTV",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "tehran",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-31T04:20:00-08:00",
-      "news": [
-        {
-          "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-          "source": "The New York Times",
-          "snippet": ""
-        },
-        {
-          "title": "Was Khamenei betrayed by a trusted adviser? Iran launches secret probe, NYT says",
-          "url": "https://www.jpost.com/middle-east/iran-news/article-919906",
-          "source": "The Jerusalem Post",
-          "snippet": ""
-        },
-        {
-          "title": "Iran’s Plan 110: How the regime prepared for Khamenei’s assassination and suspects betrayal from within",
-          "url": "https://www.ynetnews.com/article/s1fhtdqfxg",
-          "source": "Ynetnews",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "bengals vs ravens",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-31T04:10:00-08:00",
-      "news": [
-        {
-          "title": "Bengals can clinch AFC North, snap 3-year playoff drought",
-          "url": "https://www.espn.com/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens",
-          "source": "ESPN",
-          "snippet": ""
-        },
-        {
-          "title": "Baltimore Ravens vs. Cincinnati Bengals: How to watch Thursday Night Football tonight",
-          "url": "https://sports.yahoo.com/nfl/article/baltimore-ravens-vs-cincinnati-bengals-how-to-watch-thursday-night-football-tonight-121500739.html",
-          "source": "Yahoo Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Quick Hits | Joe Burrow Looks To Keep Late-Season Paycor Magic Alive; Bud Dupree Hopes To Add Another AFC North Title In Possible Bengals Debut",
-          "url": "https://www.bengals.com/news/quick-hits-joe-burrow-looks-to-keep-late-season-paycor-magic-alive-bud-dupree-hopes-to-add-another-afc-north-title-in-possible-bengals-debut",
-          "source": "Cincinnati Bengals",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "baby pygmy hippo",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-31T04:00:00-08:00",
-      "news": [
-        {
-          "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
-          "url": "https://www.bbc.com/news/videos/c5zjjde47nwno",
-          "source": "BBC",
-          "snippet": ""
-        },
-        {
-          "title": "Metro Richmond Zoo welcomes rare baby pygmy hippo",
-          "url": "https://www.foxnews.com/video/6410317552112",
-          "source": "Fox News",
-          "snippet": ""
-        },
-        {
-          "title": "A Hippopotamus for Christmas! Virginia Zoo Welcomes Baby Hippo",
-          "url": "https://www.today.com/video/a-hippopotamus-for-christmas-virginia-zoo-welcomes-baby-hippo-276080709740",
-          "source": "TODAY.com",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "uga football",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-31T04:30:00-08:00",
-      "news": [
-        {
-          "title": "Inside Georgia coach Kirby Smart's viral pregame speeches",
-          "url": "https://www.espn.com/college-football/story/_/id/50910456/georgia-kirby-smart-pregame-speeches",
-          "source": "ESPN",
-          "snippet": ""
-        },
-        {
-          "title": "Open letter to Georgia football that Kirby Smart won't want players to read",
-          "url": "https://www.usatoday.com/story/sports/ncaaf/college-football-playoffs/2026/12/31/georgia-football-cfp-predictions-kirby-smart-byu/93399074007/",
-          "source": "USA Today",
-          "snippet": ""
-        },
-        {
-          "title": "Georgia Is Built Different in College Football’s New Era",
-          "url": "https://www.si.com/college-football/georgia-is-built-different-in-college-footballs-new-era",
+          "title": "Score Predictions for Charlotte Hornets vs. San Antonio Spurs",
+          "url": "https://www.si.com/nba/hornets/onsi/score-predictions-for-charlotte-hornets-vs-san-antonio-spurs-12-31-26",
           "source": "Sports Illustrated",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "ethereum price",
+      "query": "al-ittihad vs al-taawoun",
       "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-31T04:10:00-08:00",
+      "traffic": 2000,
+      "published": "2026-12-31T08:30:00-08:00",
       "news": [
         {
-          "title": "Ethereum (ETH), Bitcoin (BTC) and Zcash (ZEC) Price Analysis for December 26: Wave of Changes on the Market",
-          "url": "https://u.today/price-analysis/ethereum-eth-bitcoin-btc-and-zcash-zec-price-analysis-for-december-26-wave-of-changes-on-the-market",
-          "source": "U.Today",
+          "title": "Preview: Al Ittihad vs Al-Taawoun - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html",
+          "source": "Sports Mole",
           "snippet": ""
         },
         {
-          "title": "Ethereum (ETH) Price Prediction: Ether holds $1,568 as futures positioning leans long but spot momentum stays muted",
-          "url": "https://blockchain.news/news/20261230-price-prediction-eth-ether-holds-1568-as-futures-positioning",
-          "source": "Blockchain News",
+          "title": "Al-Taawoun FC vs. Al-Wehda FC - Live Score - January 11, 2027",
+          "url": "https://www.foxsports.com/soccer/saudi-king-cup-al-taawoun-fc-vs-al-wehda-fc-jan-11-2027-game-boxscore-1100964",
+          "source": "FOX Sports",
           "snippet": ""
         },
         {
-          "title": "ETH price at 8 AM EST on Dec 31, 2026",
-          "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/eth-price-at-8-am-est-on-dec-31-2026-dec-31-2026/",
-          "source": "Robinhood",
+          "title": "Al Ittihad vs Al Taawon Preview & Prediction",
+          "url": "https://www.thestatszone.com/al-ittihad-vs-al-taawon-preview-prediction-256700",
+          "source": "The Stats Zone",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "cracker barrel all you can eat pancakes",
+      "query": "cook islands",
       "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-31T04:10:00-08:00",
+      "traffic": 2000,
+      "published": "2026-12-31T08:20:00-08:00",
       "news": [
         {
-          "title": "Cracker Barrel Is Bringing Back a Fan-Favorite Menu Item for the First Time in 6 Years",
-          "url": "https://www.allrecipes.com/cracker-barrel-black-eyed-peas-12424493",
-          "source": "Allrecipes",
+          "title": "In the Cook Islands, Life Is Deliciously Slow",
+          "url": "https://www.cntraveler.com/story/in-the-cook-islands-life-is-deliciously-slow",
+          "source": "Condé Nast Traveler",
           "snippet": ""
         },
         {
-          "title": "Cracker Barrel Is Bringing Back a Freebie on New Year’s Day—Here’s How to Claim It",
-          "url": "https://www.tasteofhome.com/article/cracker-barrel-free-black-eyed-peas/",
-          "source": "Taste of Home",
-          "snippet": ""
-        },
-        {
-          "title": "Say goodbye to 2026 with Cracker Barrel $5 all-you-can-eat pancakes",
-          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/goodbye-2026-cracker-barrel-5-100841180.html",
-          "source": "Yahoo",
+          "title": "Cook Islands Preserve Their Slow Pace and Polynesian Heritage",
+          "url": "https://beritajejaring.co.id/en/cook-islands-polynesian-heritage",
+          "source": "BeritaJejaring.co.id",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "chris pratt",
+      "query": "kaia gerber quinn hughes relationship",
       "geo": "US",
-      "traffic": 100,
-      "published": "2026-12-31T04:00:00-08:00",
+      "traffic": 500,
+      "published": "2026-12-31T08:40:00-08:00",
       "news": [
         {
-          "title": "Gary Sinise praises Mark Wahlberg, Chris Pratt for being vocal about faith: 'We need God'",
-          "url": "https://www.foxnews.com/video/6410111497112",
-          "source": "Fox News",
+          "title": "Kaia Gerber Is Dating NHL Star Quinn Hughes, His Teammates’ Wives Seemingly Confirm",
+          "url": "https://people.com/kaia-gerber-dating-quinn-hughes-wives-of-nhl-stars-teammates-seemingly-confirm-12386916",
+          "source": "People.com",
           "snippet": ""
         },
         {
-          "title": "‘Forrest Gump’ Actor Gary Sinise Praises Chris Pratt and Mark Wahlberg for Being Openly Religious",
-          "url": "https://intouchweekly.com/forrest-gump-actor-gary-sinise-praises-chris-pratt-and-mark-wahlberg-for-being-openly-religious/",
-          "source": "intouchweekly.com",
+          "title": "Kaia Gerber & Quinn Hughes’ Romance Seemingly Confirmed by Minnesota Wild WAGs",
+          "url": "https://www.justjared.com/2026/12/31/kaia-gerber-quinn-hughes-dating-confirmed-wild-wags/",
+          "source": "Just Jared",
           "snippet": ""
         },
         {
-          "title": "Gary Sinise Praises Pratt and Wahlberg for Sharing Their Faith",
-          "url": "https://cwibc.co.id/en/sinise-praises-pratt-wahlberg-faith",
-          "source": "cwibc.co.id",
+          "title": "Kaia Gerber Dating: Lewis Pullman Split, Quinn Hughes Reports in December",
+          "url": "https://www.mcgoo.com.au/kaia-gerber-dating-lewis-pullman-split-quinn-hughes-reports-in-december/",
+          "source": "www.mcgoo.com.au",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "anthony colandrea",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-31T09:00:00-08:00",
+      "news": [
+        {
+          "title": "From Lakewood to Lincoln: How the Sunshine State shaped Anthony Colandrea",
+          "url": "https://www.ketv.com/article/anthony-colandrea-high-school-football/74821319",
+          "source": "KETV",
+          "snippet": ""
+        },
+        {
+          "title": "A homecoming for Anthony Colandrea and those CFP texts to Matt Rhule",
+          "url": "https://247sports.com/college/nebraska/article/nebraska-football-anthony-colandrea-florida-homecoming-matt-rhule-cfp-reliaquest-bowl-294938211/",
+          "source": "247Sports",
+          "snippet": ""
+        },
+        {
+          "title": "Anthony Colandrea got his start in Tampa Bay. He’s back as Nebraska’s QB",
+          "url": "https://www.tampabay.com/sports/gators/2026/12/29/anthony-colandrea-nebraska-cornhuskers-lakewood-high-reliaquest-bowl/",
+          "source": "Tampa Bay Times",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "4-star quarterback michigan recruiting",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-31T08:50:00-08:00",
+      "news": [
+        {
+          "title": "Recruiting Roundup: 4-star QB committed to ACC team ‘would definitely love’ to visit Michigan",
+          "url": "https://www.maizenbrew.com/michigan-football-recruiting/132480/michigan-football-recruiting-levi-kerr-frederrick-ford-recarder-kitchen-jayden-bell-jake-dickert",
+          "source": "Maize n Brew",
+          "snippet": ""
+        },
+        {
+          "title": "Michigan Recruiting Intel: Top QB flip target emerges",
+          "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-recruiting-intel-top-qb-flip-target-emerges/",
+          "source": "On3",
+          "snippet": ""
+        },
+        {
+          "title": "Potentially Intriguing Quarterback Option for Michigan Football Enters Transfer Portal",
+          "url": "https://www.si.com/college/michigan/football/intriguing-quarterback-option-michigan-football-dylan-raiola-transfer-portal",
+          "source": "Sports Illustrated",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "marcel reed",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-31T08:30:00-08:00",
+      "news": [
+        {
+          "title": "Texas A&M QB Marcel Reed to transfer after Aggies' lackluster season in 2026",
+          "url": "https://sports.yahoo.com/college-football/breaking-news/article/texas-am-qb-marcel-reed-to-transfer-after-aggies-lackluster-season-in-2026-160924399.html",
+          "source": "Yahoo Sports",
+          "snippet": ""
+        },
+        {
+          "title": "Texas A&M QB Marcel Reed to Enter Transfer Portal After 2026 Disaster",
+          "url": "https://www.si.com/college/tamu/football/texas-am-qb-marcel-reed-expected-to-enter-transfer-portal-after-2026-disaster",
+          "source": "Sports Illustrated",
+          "snippet": ""
+        },
+        {
+          "title": "Marcel Reed Reportedly Entering Transfer Portal, Top Landing Spots for Texas A&M QB",
+          "url": "https://bleacherreport.com/articles/25550874-marcel-reed-reportedly-entering-transfer-portal-top-landing-spots-texas-am-qb",
+          "source": "Bleacher Report",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "housing",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2026-12-31T08:20:00-08:00",
+      "news": [
+        {
+          "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+          "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+          "source": "CNBC",
+          "snippet": ""
+        },
+        {
+          "title": "The 2027 housing market: Hope for a rebound, plan around reality",
+          "url": "https://www.wane.com/news/national-world/the-2027-housing-market-hope-for-a-rebound-plan-around-reality/",
+          "source": "WANE 15",
+          "snippet": ""
+        },
+        {
+          "title": "Trends 2027: A survival guide for a long housing market chill",
+          "url": "https://www.realestatenews.com/2026/12/30/trends-2027-a-survival-guide-for-a-long-housing-market-chill",
+          "source": "RealEstateNews.com",
           "snippet": ""
         }
       ]

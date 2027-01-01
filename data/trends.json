@@ -1,256 +1,262 @@
 {
-  "collected_at": "2026-12-31T17:18:31+00:00",
+  "collected_at": "2027-01-01T12:45:30+00:00",
   "trends": [
     {
-      "query": "flu outbreak",
+      "query": "nancy mace",
       "geo": "US",
       "traffic": 5000,
-      "published": "2026-12-31T08:20:00-08:00",
+      "published": "2027-01-01T04:30:00-08:00",
       "news": [
         {
-          "title": "Maps Show How COVID, Flu, RSV Outbreaks Compare as Perijove Wave Peaks",
-          "url": "https://www.newsweek.com/maps-covid-flu-rsv-perijove-wave-peak-12894587",
-          "source": "Newsweek",
+          "title": "Ethics Review Faults Nancy Mace Over Charges for Housing Expenses",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
+          "source": "The New York Times",
           "snippet": ""
         },
         {
-          "title": "What’s making people sick across the Treasure Valley?",
-          "url": "https://idahonews.com/news/local/whats-making-people-sick-across-the-treasure-valley",
-          "source": "KBOI",
+          "title": "Nancy Mace overcharged Congress for housing costs, ethics panel finds",
+          "url": "https://www.cnn.com/2026/12/31/politics/nancy-mace-congress-ethics-report",
+          "source": "CNN",
           "snippet": ""
         },
         {
-          "title": "Doctors warn of respiratory virus \"tripledemic\" as Georgia flu deaths reach 134 since mid-October",
-          "url": "https://www.cbsnews.com/atlanta/news/doctors-warn-of-respiratory-virus-tripledemic-as-georgia-flu-deaths-reach-134-since-mid-october/",
-          "source": "CBS News",
+          "title": "House Ethics staff recommends Nancy Mace pay back excess lodging reimbursements",
+          "url": "https://thehill.com/homenews/house/6310269-house-ethics-nancy-mace-lodging-reimbursements/",
+          "source": "The Hill",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "uber",
+      "query": "college gameday",
       "geo": "US",
-      "traffic": 5000,
-      "published": "2026-12-31T08:10:00-08:00",
+      "traffic": 1000,
+      "published": "2027-01-01T04:30:00-08:00",
       "news": [
         {
-          "title": "Rideshare scam warning: How to protect loved ones after $26K Bradenton Uber fraud",
-          "url": "https://www.fox13news.com/news/rideshare-scam-warning-how-protect-loved-ones-after-26k-bradenton-uber-fraud",
-          "source": "FOX 13 Tampa Bay",
+          "title": "BYU's Sitake hoping to match Georgia's physicality in Peach Bowl",
+          "url": "https://www.espn.com/college-football/story/_/id/50931469/byu-sitake-hoping-match-georgia-physicality-peach-bowl",
+          "source": "ESPN",
           "snippet": ""
         },
         {
-          "title": "Florida Uber driver Daniel Cantu charges 90-year-old woman $26K for $18 ride home: police",
-          "url": "https://nypost.com/2026/12/31/us-news/florida-uber-driver-daniel-cantu-charges-90-year-old-woman-26k-for-18-ride-home-police/",
-          "source": "New York Post",
-          "snippet": ""
-        },
-        {
-          "title": "A 90-year-old woman’s $17.97 Uber ride cost her $26,522. Here’s why her driver was arrested",
-          "url": "https://www.nj.com/news/2026/12/a-90-year-old-womans-1797-uber-ride-cost-her-26522-heres-why-her-driver-was-arrested.html",
-          "source": "NJ.com",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "spurs vs hornets",
-      "geo": "US",
-      "traffic": 2000,
-      "published": "2026-12-31T08:50:00-08:00",
-      "news": [
-        {
-          "title": "Game Preview: San Antonio Spurs vs. Charlotte Hornets",
-          "url": "https://www.poundingtherock.com/spurs-game-previews/113013/game-preview-san-antonio-spurs-vs-charlotte-hornets",
-          "source": "Pounding The Rock",
-          "snippet": ""
-        },
-        {
-          "title": "Spurs vs. Hornets prediction, odds, time: 2026 NBA picks for Thursday, Dec. 31 from proven model",
-          "url": "https://www.cbssports.com/betting/news/spurs-hornets-prediction-odds-time-2026-nba-picks-thursday-december-31/",
-          "source": "CBS Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Score Predictions for Charlotte Hornets vs. San Antonio Spurs",
-          "url": "https://www.si.com/nba/hornets/onsi/score-predictions-for-charlotte-hornets-vs-san-antonio-spurs-12-31-26",
-          "source": "Sports Illustrated",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "al-ittihad vs al-taawoun",
-      "geo": "US",
-      "traffic": 2000,
-      "published": "2026-12-31T08:30:00-08:00",
-      "news": [
-        {
-          "title": "Preview: Al Ittihad vs Al-Taawoun - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html",
-          "source": "Sports Mole",
-          "snippet": ""
-        },
-        {
-          "title": "Al-Taawoun FC vs. Al-Wehda FC - Live Score - January 11, 2027",
-          "url": "https://www.foxsports.com/soccer/saudi-king-cup-al-taawoun-fc-vs-al-wehda-fc-jan-11-2027-game-boxscore-1100964",
-          "source": "FOX Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Al Ittihad vs Al Taawon Preview & Prediction",
-          "url": "https://www.thestatszone.com/al-ittihad-vs-al-taawon-preview-prediction-256700",
-          "source": "The Stats Zone",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "cook islands",
-      "geo": "US",
-      "traffic": 2000,
-      "published": "2026-12-31T08:20:00-08:00",
-      "news": [
-        {
-          "title": "In the Cook Islands, Life Is Deliciously Slow",
-          "url": "https://www.cntraveler.com/story/in-the-cook-islands-life-is-deliciously-slow",
-          "source": "Condé Nast Traveler",
-          "snippet": ""
-        },
-        {
-          "title": "Cook Islands Preserve Their Slow Pace and Polynesian Heritage",
-          "url": "https://beritajejaring.co.id/en/cook-islands-polynesian-heritage",
-          "source": "BeritaJejaring.co.id",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "kaia gerber quinn hughes relationship",
-      "geo": "US",
-      "traffic": 500,
-      "published": "2026-12-31T08:40:00-08:00",
-      "news": [
-        {
-          "title": "Kaia Gerber Is Dating NHL Star Quinn Hughes, His Teammates’ Wives Seemingly Confirm",
-          "url": "https://people.com/kaia-gerber-dating-quinn-hughes-wives-of-nhl-stars-teammates-seemingly-confirm-12386916",
-          "source": "People.com",
-          "snippet": ""
-        },
-        {
-          "title": "Kaia Gerber & Quinn Hughes’ Romance Seemingly Confirmed by Minnesota Wild WAGs",
-          "url": "https://www.justjared.com/2026/12/31/kaia-gerber-quinn-hughes-dating-confirmed-wild-wags/",
-          "source": "Just Jared",
-          "snippet": ""
-        },
-        {
-          "title": "Kaia Gerber Dating: Lewis Pullman Split, Quinn Hughes Reports in December",
-          "url": "https://www.mcgoo.com.au/kaia-gerber-dating-lewis-pullman-split-quinn-hughes-reports-in-december/",
-          "source": "www.mcgoo.com.au",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "anthony colandrea",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-31T09:00:00-08:00",
-      "news": [
-        {
-          "title": "From Lakewood to Lincoln: How the Sunshine State shaped Anthony Colandrea",
-          "url": "https://www.ketv.com/article/anthony-colandrea-high-school-football/74821319",
-          "source": "KETV",
-          "snippet": ""
-        },
-        {
-          "title": "A homecoming for Anthony Colandrea and those CFP texts to Matt Rhule",
-          "url": "https://247sports.com/college/nebraska/article/nebraska-football-anthony-colandrea-florida-homecoming-matt-rhule-cfp-reliaquest-bowl-294938211/",
-          "source": "247Sports",
-          "snippet": ""
-        },
-        {
-          "title": "Anthony Colandrea got his start in Tampa Bay. He’s back as Nebraska’s QB",
-          "url": "https://www.tampabay.com/sports/gators/2026/12/29/anthony-colandrea-nebraska-cornhuskers-lakewood-high-reliaquest-bowl/",
-          "source": "Tampa Bay Times",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "4-star quarterback michigan recruiting",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-31T08:50:00-08:00",
-      "news": [
-        {
-          "title": "Recruiting Roundup: 4-star QB committed to ACC team ‘would definitely love’ to visit Michigan",
-          "url": "https://www.maizenbrew.com/michigan-football-recruiting/132480/michigan-football-recruiting-levi-kerr-frederrick-ford-recarder-kitchen-jayden-bell-jake-dickert",
-          "source": "Maize n Brew",
-          "snippet": ""
-        },
-        {
-          "title": "Michigan Recruiting Intel: Top QB flip target emerges",
-          "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-recruiting-intel-top-qb-flip-target-emerges/",
-          "source": "On3",
-          "snippet": ""
-        },
-        {
-          "title": "Potentially Intriguing Quarterback Option for Michigan Football Enters Transfer Portal",
-          "url": "https://www.si.com/college/michigan/football/intriguing-quarterback-option-michigan-football-dylan-raiola-transfer-portal",
-          "source": "Sports Illustrated",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "marcel reed",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-31T08:30:00-08:00",
-      "news": [
-        {
-          "title": "Texas A&M QB Marcel Reed to transfer after Aggies' lackluster season in 2026",
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/texas-am-qb-marcel-reed-to-transfer-after-aggies-lackluster-season-in-2026-160924399.html",
+          "title": "How to watch no. 8 BYU Football vs. no. 1 Georgia in the CFP Playoffs",
+          "url": "https://sports.yahoo.com/college-football/articles/watch-no-8-byu-football-111800237.html",
           "source": "Yahoo Sports",
           "snippet": ""
         },
         {
-          "title": "Texas A&M QB Marcel Reed to Enter Transfer Portal After 2026 Disaster",
-          "url": "https://www.si.com/college/tamu/football/texas-am-qb-marcel-reed-expected-to-enter-transfer-portal-after-2026-disaster",
-          "source": "Sports Illustrated",
-          "snippet": ""
-        },
-        {
-          "title": "Marcel Reed Reportedly Entering Transfer Portal, Top Landing Spots for Texas A&M QB",
-          "url": "https://bleacherreport.com/articles/25550874-marcel-reed-reportedly-entering-transfer-portal-top-landing-spots-texas-am-qb",
-          "source": "Bleacher Report",
+          "title": "Rise and Grind: Two of a Kind",
+          "url": "https://247sports.com/college/georgia/article/georgia-bulldogs-football-rise-and-grind-two-of-a-kind-kirby-smart-kalani-sitake-peach-bowl-byu-cougars-294973590/",
+          "source": "247Sports",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "housing",
+      "query": "millwall vs wolves",
       "geo": "US",
-      "traffic": 200,
-      "published": "2026-12-31T08:20:00-08:00",
+      "traffic": 1000,
+      "published": "2027-01-01T04:00:00-08:00",
       "news": [
         {
-          "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-          "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-          "source": "CNBC",
+          "title": "Millwall v Wolverhampton Wanderers: Championship stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/ckd77d484qxrt",
+          "source": "BBC",
           "snippet": ""
         },
         {
-          "title": "The 2027 housing market: Hope for a rebound, plan around reality",
-          "url": "https://www.wane.com/news/national-world/the-2027-housing-market-hope-for-a-rebound-plan-around-reality/",
-          "source": "WANE 15",
+          "title": "Millwall boss gives update on Doughty and Osei-Tutu ahead of potential left-back problem against Wolves",
+          "url": "https://southwarknews.co.uk/sport/football/millwall/milwall-boss-gives-update-on-doughty-and-osei-tutu-ahead-of-potential-left-back-problem-against-wolves/",
+          "source": "Southwark News",
           "snippet": ""
         },
         {
-          "title": "Trends 2027: A survival guide for a long housing market chill",
-          "url": "https://www.realestatenews.com/2026/12/30/trends-2027-a-survival-guide-for-a-long-housing-market-chill",
-          "source": "RealEstateNews.com",
+          "title": "Preview: Millwall vs Wolverhampton Wanderers - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/wolves/preview/millwall-vs-wolves-prediction-team-news-lineups_612058.html",
+          "source": "Sports Mole",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "donald trump cuban",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2027-01-01T04:30:00-08:00",
+      "news": [
+        {
+          "title": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
+          "url": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
+          "source": "Fox News",
+          "snippet": ""
+        },
+        {
+          "title": "Trump Lashes Out at France's Macron",
+          "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/trump-lashes-out-at-france-s-macron-EnFjHAbLZqCH5xYbC787",
+          "source": "WSJ",
+          "snippet": ""
+        },
+        {
+          "title": "Trump Trashes French President For Pointing Out Cuba Military Action Violates International Law",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-trashes-french-president-pointing-194214740.html",
+          "source": "Yahoo",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "michael douglas",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2027-01-01T04:20:00-08:00",
+      "news": [
+        {
+          "title": "Michael Douglas, 82, and Catherine Zeta-Jones, 57, Enjoy Romantic Golf Outing Weeks After Celebrating Major Milestone",
+          "url": "https://sg.news.yahoo.com/michael-douglas-82-catherine-zeta-175320580.html",
+          "source": "Yahoo News Singapore",
+          "snippet": ""
+        },
+        {
+          "title": "Catherine Zeta-Jones Layers Up in Divisive Travel Look for Festive Getaway With Husband Michael Douglas",
+          "url": "https://www.instyle.com/catherine-zeta-jones-layers-airport-michael-douglas-12427724",
+          "source": "InStyle",
+          "snippet": ""
+        },
+        {
+          "title": "Catherine Zeta-Jones and Michael Douglas, another Christmas away from home for their 26 years together",
+          "url": "https://www.mundoamerica.com/celebrity/2026/12/30/6b3502fafdddff13438b4580.html",
+          "source": "El Mundo America",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "jeremiah smith nfl draft deadline",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2027-01-01T04:10:00-08:00",
+      "news": [
+        {
+          "title": "Jeremiah Smith $20M Ohio State NIL Contract Floated by Mark Ingram Amid 2027 NFL Draft Rumors",
+          "url": "https://bleacherreport.com/articles/25550015-jeremiah-smith-20m-ohio-state-nil-contract-floated-mark-ingram-amid-2027-nfl-draft-rumors",
+          "source": "Bleacher Report",
+          "snippet": ""
+        },
+        {
+          "title": "Pre-Portal Roster Reset: Jeremiah Smith’s Decision Will Determine Whether Ohio State Needs A Transfer Wide Receiver",
+          "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166467/pre-portal-roster-reset-jeremiah-smith-s-decision-will-determine-whether-ohio-state-needs-a-transfer-wide-receiver",
+          "source": "Eleven Warriors",
+          "snippet": ""
+        },
+        {
+          "title": "Ohio State’s Jeremiah Smith claps back at Barstool Sports founder Dave Portnoy",
+          "url": "https://www.cleveland.com/osu/2026/12/ohio-states-jeremiah-smith-claps-back-at-barstool-sports-founder-dave-portnoy.html",
+          "source": "Cleveland.com",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "melania trump",
+      "geo": "US",
+      "traffic": 100,
+      "published": "2027-01-01T04:30:00-08:00",
+      "news": [
+        {
+          "title": "Melania Trump shares retraction notice of story quoting tennis legend",
+          "url": "https://thehill.com/homenews/administration/6308653-melania-trump-sportskeeda-retraction/",
+          "source": "The Hill",
+          "snippet": ""
+        },
+        {
+          "title": "Sportskeeda Retracts Melania Trump ‘Escort’ Story Amid Pushback",
+          "url": "https://www.thewrap.com/media-platforms/journalism/sportskeeda-retracts-melania-trump-story/",
+          "source": "TheWrap",
+          "snippet": ""
+        },
+        {
+          "title": "Sports Outlet Retracts Story About First Lady That Featured Insane Remarks From Martina Navratilova",
+          "url": "https://www.kslm.news/news/sports-outlet-retracts-story-about-first-lady-that-featured-insane-remarks-from-martina-navratilova-mybnxmjl",
+          "source": "KSLM Radio",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "u.s. cuba news",
+      "geo": "US",
+      "traffic": 100,
+      "published": "2027-01-01T04:20:00-08:00",
+      "news": [
+        {
+          "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+          "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
+          "source": "Reuters",
+          "snippet": ""
+        },
+        {
+          "title": "President Trump declines to rule out sending troops into Cuba",
+          "url": "https://www.wral.com/news/ap/trump-cuba-strikes-will-us-send-troops-january-2027/",
+          "source": "WRAL",
+          "snippet": ""
+        },
+        {
+          "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+          "url": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
+          "source": "CNN",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "new years eve movies on netflix",
+      "geo": "US",
+      "traffic": 100,
+      "published": "2027-01-01T04:20:00-08:00",
+      "news": [
+        {
+          "title": "9 new movies are streaming this week — here are the top 5 you need to watch",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/9-movies-streaming-week-top-050000029.html",
+          "source": "Yahoo",
+          "snippet": ""
+        },
+        {
+          "title": "3 new movies on Netflix to watch on New Year's Eve",
+          "url": "https://netflixlife.com/3-new-movies-netflix-watch-new-years-eve",
+          "source": "Netflix Life",
+          "snippet": ""
+        },
+        {
+          "title": "What to Stream: ‘Spider-Man: Brand New Day,’ New Year’s Eve specials, ‘Forgotten Island’",
+          "url": "https://apnews.com/article/december-2026-streaming-movies-music-tv-c99ec5c52eba950be718bfcfc1364afd",
+          "source": "AP News",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "naomi judd",
+      "geo": "US",
+      "traffic": 100,
+      "published": "2027-01-01T04:20:00-08:00",
+      "news": [
+        {
+          "title": "New Mexico commission says Epstein used ‘powerful connections’ to get away with abuse at Zorro Ranch",
+          "url": "https://www.cnn.com/2026/12/30/politics/epstein-new-mexico-truth-commission-report",
+          "source": "CNN",
+          "snippet": ""
+        },
+        {
+          "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+          "source": "The Guardian",
+          "snippet": ""
+        },
+        {
+          "title": "Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says",
+          "url": "https://www.washingtonpost.com/nation/2026/12/31/new-mexico-commission-epstein-ranch-investigation-stymied-by-institutional-failures/",
+          "source": "The Washington Post",
           "snippet": ""
         }
       ]

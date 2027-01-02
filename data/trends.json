@@ -1,262 +1,236 @@
 {
-  "collected_at": "2027-01-01T17:33:23+00:00",
+  "collected_at": "2027-01-02T12:45:22+00:00",
   "trends": [
     {
-      "query": "hbo max",
+      "query": "sling",
       "geo": "US",
-      "traffic": 5000,
-      "published": "2027-01-01T09:20:00-08:00",
+      "traffic": 2000,
+      "published": "2027-01-02T04:30:00-08:00",
       "news": [
         {
-          "title": "‘The Pitt,’ A24’s ‘Primetime’ and ‘The Lion Queen’ Are New on HBO Max This January",
-          "url": "https://www.cnet.com/tech/the-pitt-a24s-primetime-and-the-lion-queen-are-new-on-hbo-max-this-january/",
-          "source": "CNET",
+          "title": "College Football Playoff Picture 2026-27 Latest Bracket After Fiesta Bowl Quarterfinal",
+          "url": "https://bleacherreport.com/articles/25550795-college-football-playoff-picture-2026-27-latest-bracket-after-fiesta-bowl-quarterfinal",
+          "source": "Bleacher Report",
           "snippet": ""
         },
         {
-          "title": "New to HBO Max in January 2027",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/hbo-max-january-2027-015121191.html",
-          "source": "Yahoo",
+          "title": "'The U' is for Utah: Underdog Utes humble Miami with stunning College Football Playoff statement",
+          "url": "https://sports.yahoo.com/college-football/article/the-u-is-for-utah-underdog-utes-humble-miami-with-stunning-college-football-playoff-statement-073219046.html",
+          "source": "Yahoo Sports",
           "snippet": ""
         },
         {
-          "title": "10 New Shows Coming to HBO in 2027",
-          "url": "https://www.thewrap.com/creative-content/what-to-watch/new-hbo-shows-2027-release-dates/",
-          "source": "TheWrap",
+          "title": "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come",
+          "url": "https://www.espn.com/college-football/story/_/id/50927376/mario-cristobal-cfp-exit-hurts-miami-future-bright",
+          "source": "ESPN",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "youtube tv",
+      "query": "rayo vallecano - atlético madrid",
       "geo": "US",
-      "traffic": 5000,
-      "published": "2027-01-01T09:20:00-08:00",
+      "traffic": 2000,
+      "published": "2027-01-02T04:10:00-08:00",
       "news": [
         {
-          "title": "YouTube TV delivers bad news to sports fans ahead of March Madness",
-          "url": "https://www.thestreet.com/entertainment/youtube-tv-no-longer-supporting-multiview-function-ahead-of-march-madness",
-          "source": "TheStreet",
-          "snippet": ""
-        },
-        {
-          "title": "YouTube TV is getting more expensive. Some viewers face another change.",
-          "url": "https://www.expressnews.com/news/article/youtube-tv-multiview-older-devices-march-madness-22603616.php",
-          "source": "San Antonio Express-News",
-          "snippet": ""
-        },
-        {
-          "title": "YouTube TV Drops Feature on Select Devices Ahead of March Madness",
-          "url": "https://dosyahaber.com/post/youtube-tv-drops-feature-on-select-devices-ahead-of-march-madness-17537384632573",
-          "source": "Dosya Haber",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "when do democrats take over congress",
-      "geo": "US",
-      "traffic": 5000,
-      "published": "2027-01-01T09:20:00-08:00",
-      "news": [
-        {
-          "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
-          "url": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
+          "title": "How to watch Atletico Madrid vs. Rayo Vallecano in the U.S.: TV channel and streaming options for January 2",
+          "url": "https://www.nytimes.com/athletic/7903239/2027/01/02/atletico-madrid-vs-rayo-vallecano-stream-how-to-watch-la-liga-jan-2/",
           "source": "The New York Times",
           "snippet": ""
         },
         {
-          "title": "New year, new Congress. What's on the agenda?",
-          "url": "https://www.wbur.org/hereandnow/2027/01/01/new-congress-agenda",
-          "source": "WBUR",
-          "snippet": ""
-        },
-        {
-          "title": "The first day of the Democratic Congress will go like this",
-          "url": "https://www.politico.com/news/2027/01/01/democratic-congress-first-day-01231639",
-          "source": "Politico",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "notre dame football roster",
-      "geo": "US",
-      "traffic": 2000,
-      "published": "2027-01-01T09:10:00-08:00",
-      "news": [
-        {
-          "title": "No. 7 Irish Rally Back To Down Cal, 83-75",
-          "url": "https://fightingirish.com/news/2026/12/31/no-7-irish-rally-back-to-down-cal-83-75",
-          "source": "Notre Dame Athletics",
-          "snippet": ""
-        },
-        {
-          "title": "Notre Dame 83-75 California (Dec 31, 2026) Game Recap",
-          "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401918270",
-          "source": "ESPN",
-          "snippet": ""
-        },
-        {
-          "title": "“We're Ready for Next Time”: Hannah Hidalgo Drops Season-High 33 as She Guides Young Notre Dame Past Cal",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/were-ready-next-time-hannah-155341877.html",
+          "title": "Atlético Madrid name squad for city derby at Rayo Vallecano",
+          "url": "https://sports.yahoo.com/soccer/articles/atl-tico-madrid-name-squad-201431721.html",
           "source": "Yahoo Sports",
           "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "box truck explosion",
-      "geo": "US",
-      "traffic": 2000,
-      "published": "2027-01-01T09:10:00-08:00",
-      "news": [
-        {
-          "title": "East Village box truck explosion injures 3 on East 10th Street",
-          "url": "https://abc7ny.com/post/east-village-box-truck-explosion-injures-4-10th-street/20218496/",
-          "source": "ABC7 New York",
-          "snippet": ""
         },
         {
-          "title": "Truck explodes in NYC, blowing out windows and sending debris flying in terrifying scene",
-          "url": "https://nypost.com/2027/01/01/us-news/box-truck-explodes-in-nyc-at-least-3-injured/",
-          "source": "New York Post",
-          "snippet": ""
-        },
-        {
-          "title": "New York City village rocked by exploding truck on New Year's Day",
-          "url": "https://www.themirror.com/news/us-news/breaking-new-york-city-village-2147902",
-          "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
+          "title": "Atletico Madrid vs. Rayo Vallecano Prediction, Picks, Live Odds – Jan. 2",
+          "url": "https://www.bleachernation.com/picks/2027/01/01/atletico-madrid-vs-rayo-vallecano-prediction-picks-live-odds-jan-2/",
+          "source": "Bleacher Nation",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "boubacar traore",
+      "query": "pentagon no-bid contract spacex",
       "geo": "US",
       "traffic": 1000,
-      "published": "2027-01-01T09:10:00-08:00",
+      "published": "2027-01-02T04:30:00-08:00",
       "news": [
         {
-          "title": "Why Notre Dame's Boubacar Traore doesn't take days off",
-          "url": "https://www.espn.com/college-football/story/_/id/50913032/boubacar-traore-notre-dame-fighting-irish-cfp",
-          "source": "ESPN",
+          "title": "The Pentagon gave SpaceX a no-bid deal worth up to $2.84 billion. Eight days later, Elon Musk got a seat on its future-of-war panel",
+          "url": "https://finance.yahoo.com/technology/ai/articles/pentagon-gave-spacex-no-bid-230739688.html",
+          "source": "Yahoo Finance",
           "snippet": ""
         },
         {
-          "title": "Notre Dame’s Boubacar Traore ‘practices like a maniac.’ Now it’s time for him to show off on the CFP stage.",
-          "url": "https://www.dailyherald.com/2026/12/31/notre-dame-boubacar-traore-cfp/",
-          "source": "Daily Herald",
+          "title": "DoD Gave SpaceX $2.84B No-Bid Deal Days Before Naming Elon Musk to New War Panel",
+          "url": "https://www.military.com/dod-gave-spacex-2-84b-no-bid-deal-days-before-naming-elon-musk-to-new-war-panel",
+          "source": "Military.com",
           "snippet": ""
         },
         {
-          "title": "Notre Dame DE Boubacar Traore sees Iowa as 'great challenge'",
-          "url": "https://www.on3.com/teams/notre-dame-fighting-irish/news/notre-dame-de-boubacar-traore-sees-iowa-as-great-challenge/",
-          "source": "On3",
+          "title": "SpaceX gets a no-bid Pentagon deal worth up to $2.84 billion",
+          "url": "https://thenextweb.com/news/spacex-pentagon-deal-no-bid-2-84bn-ai-office",
+          "source": "The Next Web",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "michigan vs purdue",
+      "query": "snow",
       "geo": "US",
-      "traffic": 200,
-      "published": "2027-01-01T09:20:00-08:00",
+      "traffic": 1000,
+      "published": "2027-01-02T04:10:00-08:00",
       "news": [
         {
-          "title": "Michigan women's basketball guard Syla Swords ruled out vs. Purdue",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/michigan-womens-basketball-guard-syla-153645149.html",
-          "source": "Yahoo Sports",
+          "title": "Northern California's Highway 50 reopens after lengthy New Year's Eve due to winter storm",
+          "url": "https://www.cbsnews.com/sacramento/news/highway-50-status-new-years-eve-after-closure/",
+          "source": "CBS News",
           "snippet": ""
         },
         {
-          "title": "How to Watch Michigan vs. Purdue Women's Basketball: TV Channel, Live Stream, Time",
-          "url": "https://www.foxsports.com/stories/womens-college-basketball/how-to-watch-michigan-vs-purdue-tv-channel-live-stream-time-jan-1-2027",
-          "source": "FOX Sports",
+          "title": "Highway closures and chain controls impact travel across Nevada, California, and the Sierra",
+          "url": "https://www.2news.com/news/california/highway-closures-and-chain-controls-impact-travel-across-nevada-california-and-the-sierra/article_215e57a5-e6df-4631-ae98-072461b037f5.html",
+          "source": "KTVN",
           "snippet": ""
         },
         {
-          "title": "Women's college basketball picks today: New Year's Day best bets include Michigan vs. Purdue play [1/1/2027]",
-          "url": "https://www.dimers.com/wcbb/news/womens-college-basketball-best-bets-01-01-2027-ac",
-          "source": "Dimers",
+          "title": "‘My heart skipped a beat’: What it’s like to be trapped in the snow on this notorious Tahoe road",
+          "url": "https://www.sfchronicle.com/weather/article/tahoe-donner-pass-snowstorm-stranded-drivers-22600551.php",
+          "source": "San Francisco Chronicle",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "sam roush",
+      "query": "mark harmon",
       "geo": "US",
       "traffic": 200,
-      "published": "2027-01-01T09:20:00-08:00",
+      "published": "2027-01-02T04:00:00-08:00",
       "news": [
         {
-          "title": "Bears put Sam Roush on injured reserve after he played through lacerated kidney vs. Packers",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-put-sam-roush-on-injured-reserve-after-he-played-through-lacerated-kidney-vs-packers",
-          "source": "NBC Sports",
+          "title": "Mark Harmon’s NCIS Future Addressed by CBS Boss",
+          "url": "https://collider.com/mark-harmon-ncis-future-addressed/",
+          "source": "Collider",
           "snippet": ""
         },
         {
-          "title": "Bears to put TE Sam Roush on injured reserve with kidney laceration",
-          "url": "https://chicago.suntimes.com/bears/2027/01/01/bears-to-put-te-sam-roush-on-injured-reserve-with-kidney-laceration",
-          "source": "Chicago Sun-Times",
+          "title": "'NCIS: Origins’ Fans, You’re Going to Be Frustrated By This Season 3 Finale News",
+          "url": "https://www.goodhousekeeping.com/entertainment/tv-shows/a74697603/ncis-origins-episodes-season-3-finale-news/",
+          "source": "Good Housekeeping",
           "snippet": ""
         },
         {
-          "title": "Chicago Bears lose another tight end as Sam Roush will go on injured reserve",
-          "url": "https://www.fox32chicago.com/sports/chicago-bears-lose-another-tight-end-sam-roush-will-go-injured-reserve",
-          "source": "FOX 32 Chicago",
+          "title": "‘NCIS: Origins’ Season 3: The Best of Both Worlds",
+          "url": "https://www.hollywoodoutbreak.com/2026/12/28/ncis-origins-season-3-the-best-of-both-worlds/",
+          "source": "Hollywood Outbreak",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "space",
+      "query": "growth stock",
       "geo": "US",
-      "traffic": 200,
-      "published": "2027-01-01T09:20:00-08:00",
+      "traffic": 100,
+      "published": "2027-01-02T04:30:00-08:00",
       "news": [
         {
-          "title": "Most Notable 2027 Astronomical Events: Your Yearlong Guide to the Night Sky",
-          "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/31/most-notable-2027-astronomical-events-your-yearlong-guide-to-the-night-sky/",
-          "source": "NASA (.gov)",
+          "title": "The Best Growth Stocks to Buy in 2027 With $1,000",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-2027-185002259.html",
+          "source": "Yahoo Finance",
           "snippet": ""
         },
         {
-          "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
-          "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
-          "source": "Space",
+          "title": "My Annual Top 10 Stock Picks: 2027",
+          "url": "https://www.kiplinger.com/investing/my-annual-top-stock-picks-2027",
+          "source": "Kiplinger",
           "snippet": ""
         },
         {
-          "title": "All the eclipses, supermoons, meteor showers and planets to spot in 2027",
-          "url": "https://www.cnn.com/2026/12/31/science/celestial-events-supermoons-meteor-showers-2027",
-          "source": "CNN",
+          "title": "My Biggest Contrarian Bets For 2027 - 4 Stocks I'd Buy",
+          "url": "https://seekingalpha.com/article/4981136-my-biggest-contrarian-bets-for-2027-4-stocks-id-buy",
+          "source": "Seeking Alpha",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "at and t stadium",
+      "query": "harlan coben",
       "geo": "US",
-      "traffic": 200,
-      "published": "2027-01-01T09:20:00-08:00",
+      "traffic": 100,
+      "published": "2027-01-02T04:30:00-08:00",
       "news": [
         {
-          "title": "22.3 million watched Jaguars-Cowboys on Sunday night",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/22-3-million-watched-jaguars-cowboys-on-sunday-night",
-          "source": "NBC Sports",
+          "title": "Prime Video’s 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/prime-video-8-part-thriller-074521584.html",
+          "source": "Yahoo",
           "snippet": ""
         },
         {
-          "title": "Cowboys draw lowest AT&T Stadium crowd vs. Jaguars since before COVID-19 pandemic",
-          "url": "https://www.dallasnews.com/sports/cowboys/article/cowboys-draw-lowest-at-t-stadium-crowd-covid-19-22601335.php",
-          "source": "Dallas News",
+          "title": "Harlan Coben's Best Crime Thriller Series Isn't Even on Netflix",
+          "url": "https://collider.com/best-harlan-coben-series-shelter-prime-video/",
+          "source": "Collider",
           "snippet": ""
         },
         {
-          "title": "Cowboys 'Rubbernecker' Fans Keep Buying As AT&T Stadium Mark Nears NFL Record",
-          "url": "https://sports.yahoo.com/nfl/articles/cowboys-rubbernecker-fans-keep-buying-122207348.html",
-          "source": "Yahoo Sports",
+          "title": "Harlan Coben's Best Crime Thriller Series Isn't Even on Netflix",
+          "url": "https://www.aol.com/articles/harlan-cobens-best-crime-thriller-113118000.html",
+          "source": "AOL.com",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "rihanna",
+      "geo": "US",
+      "traffic": 100,
+      "published": "2027-01-02T04:30:00-08:00",
+      "news": [
+        {
+          "title": "Rihanna Stars in Lady Dior's Campaign With Her Daughter Rocki",
+          "url": "https://hypebae.com/2026/12/rihanna-lady-dior-bags-campaign-daughter-rocki-jonathan-anderson-sam-rock-information",
+          "source": "Hypebae",
+          "snippet": ""
+        },
+        {
+          "title": "Rihanna and Rocki Bring a New Mood to Lady Dior",
+          "url": "https://pursuitist.com/rihanna-and-rocki-bring-a-new-mood-to-lady-dior/",
+          "source": "Pursuitist",
+          "snippet": ""
+        },
+        {
+          "title": "Dior Releases a New Chapter of Its Lady Dior Campaign With Rihanna",
+          "url": "https://ouispeakfashion.com/dior-lady-dior-2027-campaign-rihanna-new-visual",
+          "source": "Oui Speak Fashion",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "politico",
+      "geo": "US",
+      "traffic": 100,
+      "published": "2027-01-02T04:10:00-08:00",
+      "news": [
+        {
+          "title": "Bulgaria after 20 years in the EU: Was it worth it?",
+          "url": "https://www.dw.com/en/bulgaria-after-20-years-in-the-eu-was-it-worth-it/video-80326177",
+          "source": "DW.com",
+          "snippet": ""
+        },
+        {
+          "title": "Bulgarians and Romanians see themselves as 'second-class European citizens,' 20 years after joining the EU",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/31/bulgarians-and-romanians-see-themselves-as-second-class-european-citizens-20-years-after-joining-the-eu_6816824_4.html",
+          "source": "Le Monde.fr",
+          "snippet": ""
+        },
+        {
+          "title": "20 years on, what has the EU done for Bulgaria and Romania?",
+          "url": "https://www.politico.eu/article/20-years-on-what-has-the-eu-done-for-bulgaria-and-romania/",
+          "source": "POLITICO.eu",
           "snippet": ""
         }
       ]

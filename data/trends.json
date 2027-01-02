@@ -1,236 +1,262 @@
 {
-  "collected_at": "2027-01-02T12:45:22+00:00",
+  "collected_at": "2027-01-02T16:23:17+00:00",
   "trends": [
     {
-      "query": "sling",
+      "query": "giants sign carson wentz",
       "geo": "US",
       "traffic": 2000,
-      "published": "2027-01-02T04:30:00-08:00",
+      "published": "2027-01-02T08:00:00-08:00",
       "news": [
         {
-          "title": "College Football Playoff Picture 2026-27 Latest Bracket After Fiesta Bowl Quarterfinal",
-          "url": "https://bleacherreport.com/articles/25550795-college-football-playoff-picture-2026-27-latest-bracket-after-fiesta-bowl-quarterfinal",
-          "source": "Bleacher Report",
+          "title": "QB-needy Giants claim Carson Wentz off waivers from Vikings",
+          "url": "https://www.nfl.com/news/qb-needy-giants-claim-carson-wentz-off-waivers-from-vikings",
+          "source": "NFL.com",
           "snippet": ""
         },
         {
-          "title": "'The U' is for Utah: Underdog Utes humble Miami with stunning College Football Playoff statement",
-          "url": "https://sports.yahoo.com/college-football/article/the-u-is-for-utah-underdog-utes-humble-miami-with-stunning-college-football-playoff-statement-073219046.html",
+          "title": "The Vikings’ Bullpen Officially Loses an Arm",
+          "url": "https://sports.yahoo.com/nfl/articles/vikings-bullpen-officially-loses-arm-142500662.html",
           "source": "Yahoo Sports",
           "snippet": ""
         },
         {
-          "title": "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come",
-          "url": "https://www.espn.com/college-football/story/_/id/50927376/mario-cristobal-cfp-exit-hurts-miami-future-bright",
+          "title": "Giants claim Carson Wentz in wake of JJ McCarthy injury",
+          "url": "https://www.usatoday.com/story/sports/nfl/giants/2027/01/01/giants-carson-wentz-waiver-claim/93450055007/",
+          "source": "USA Today",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "football games today on tv",
+      "geo": "US",
+      "traffic": 1000,
+      "published": "2027-01-02T08:00:00-08:00",
+      "news": [
+        {
+          "title": "Bowl game schedule today: Previewing the Rose Bowl and bowl matchups on Jan. 2",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/2027/01/02/what-college-football-bowl-games-are-today-jan-2/93433693007/",
+          "source": "USA Today",
+          "snippet": ""
+        },
+        {
+          "title": "College Football Picks, Predictions: Our CFP & Bowl Best Bets for Saturday, Jan. 2",
+          "url": "https://www.actionnetwork.com/ncaaf/college-football-picks-predictions-cfp-bowl-best-bets-saturday-january-2",
+          "source": "Action Network",
+          "snippet": ""
+        },
+        {
+          "title": "How To Bet Today's Best Games: Rose Bowl, NFL Saturday, More — Jan. 2",
+          "url": "https://www.foxsports.com/stories/college-football/how-bet-todays-best-games-rose-bowl-nfl-saturday-more-jan-2",
+          "source": "FOX Sports",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "byu fans peach bowl behavior",
+      "geo": "US",
+      "traffic": 1000,
+      "published": "2027-01-02T07:50:00-08:00",
+      "news": [
+        {
+          "title": "BYU fans engage in very weird behavior at Peach Bowl that has college football fans bewildered",
+          "url": "https://www.foxnews.com/outkick-sports/byu-fans-engage-weird-behavior-peach-bowl-college-football-fans-bewildered",
+          "source": "Fox News",
+          "snippet": ""
+        },
+        {
+          "title": "Pat McAfee Facing Backlash For Rooting Interest During BYU vs. Georgia",
+          "url": "https://thespun.com/college-football/pat-mcafee-facing-backlash-for-rooting-interest-during-byu-vs-georgia",
+          "source": "The Spun",
+          "snippet": ""
+        },
+        {
+          "title": "Georgia defense dominates Bear Bachmeier, BYU to reach CFP semifinals",
+          "url": "https://www.espn.com/college-football/story/_/id/50941876/gunner-stockton-no-1-georgia-rout-byu-reach-cfp-semis",
           "source": "ESPN",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "rayo vallecano - atlético madrid",
+      "query": "weather in pasadena california",
       "geo": "US",
-      "traffic": 2000,
-      "published": "2027-01-02T04:10:00-08:00",
+      "traffic": 500,
+      "published": "2027-01-02T08:10:00-08:00",
       "news": [
         {
-          "title": "How to watch Atletico Madrid vs. Rayo Vallecano in the U.S.: TV channel and streaming options for January 2",
-          "url": "https://www.nytimes.com/athletic/7903239/2027/01/02/atletico-madrid-vs-rayo-vallecano-stream-how-to-watch-la-liga-jan-2/",
+          "title": "The Los Angeles Flood Control System Confronts a Deluge",
+          "url": "https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html",
           "source": "The New York Times",
           "snippet": ""
         },
         {
-          "title": "Atlético Madrid name squad for city derby at Rayo Vallecano",
-          "url": "https://sports.yahoo.com/soccer/articles/atl-tico-madrid-name-squad-201431721.html",
-          "source": "Yahoo Sports",
+          "title": "2 Los Angeles County dams spill over during powerful storm",
+          "url": "https://ktla.com/news/local-news/la-county-dams-heavy-rain-flooding/",
+          "source": "KTLA",
           "snippet": ""
         },
         {
-          "title": "Atletico Madrid vs. Rayo Vallecano Prediction, Picks, Live Odds – Jan. 2",
-          "url": "https://www.bleachernation.com/picks/2027/01/01/atletico-madrid-vs-rayo-vallecano-prediction-picks-live-odds-jan-2/",
-          "source": "Bleacher Nation",
+          "title": "2 LA County dams spill over amid heavy rain; officials say system is working as intended",
+          "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20219890",
+          "source": "ABC7 Los Angeles",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "pentagon no-bid contract spacex",
+      "query": "al roker",
       "geo": "US",
-      "traffic": 1000,
-      "published": "2027-01-02T04:30:00-08:00",
+      "traffic": 500,
+      "published": "2027-01-02T08:00:00-08:00",
       "news": [
         {
-          "title": "The Pentagon gave SpaceX a no-bid deal worth up to $2.84 billion. Eight days later, Elon Musk got a seat on its future-of-war panel",
-          "url": "https://finance.yahoo.com/technology/ai/articles/pentagon-gave-spacex-no-bid-230739688.html",
-          "source": "Yahoo Finance",
+          "title": "Hoda Kotb Kicks Off the New Year with Her Daughters and Special Guest Al Roker",
+          "url": "https://people.com/hoda-kotb-kicks-off-the-new-year-daughters-special-guest-al-roker-12436579",
+          "source": "People.com",
           "snippet": ""
         },
         {
-          "title": "DoD Gave SpaceX $2.84B No-Bid Deal Days Before Naming Elon Musk to New War Panel",
-          "url": "https://www.military.com/dod-gave-spacex-2-84b-no-bid-deal-days-before-naming-elon-musk-to-new-war-panel",
-          "source": "Military.com",
-          "snippet": ""
-        },
-        {
-          "title": "SpaceX gets a no-bid Pentagon deal worth up to $2.84 billion",
-          "url": "https://thenextweb.com/news/spacex-pentagon-deal-no-bid-2-84bn-ai-office",
-          "source": "The Next Web",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "snow",
-      "geo": "US",
-      "traffic": 1000,
-      "published": "2027-01-02T04:10:00-08:00",
-      "news": [
-        {
-          "title": "Northern California's Highway 50 reopens after lengthy New Year's Eve due to winter storm",
-          "url": "https://www.cbsnews.com/sacramento/news/highway-50-status-new-years-eve-after-closure/",
-          "source": "CBS News",
-          "snippet": ""
-        },
-        {
-          "title": "Highway closures and chain controls impact travel across Nevada, California, and the Sierra",
-          "url": "https://www.2news.com/news/california/highway-closures-and-chain-controls-impact-travel-across-nevada-california-and-the-sierra/article_215e57a5-e6df-4631-ae98-072461b037f5.html",
-          "source": "KTVN",
-          "snippet": ""
-        },
-        {
-          "title": "‘My heart skipped a beat’: What it’s like to be trapped in the snow on this notorious Tahoe road",
-          "url": "https://www.sfchronicle.com/weather/article/tahoe-donner-pass-snowstorm-stranded-drivers-22600551.php",
-          "source": "San Francisco Chronicle",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "mark harmon",
-      "geo": "US",
-      "traffic": 200,
-      "published": "2027-01-02T04:00:00-08:00",
-      "news": [
-        {
-          "title": "Mark Harmon’s NCIS Future Addressed by CBS Boss",
-          "url": "https://collider.com/mark-harmon-ncis-future-addressed/",
-          "source": "Collider",
-          "snippet": ""
-        },
-        {
-          "title": "'NCIS: Origins’ Fans, You’re Going to Be Frustrated By This Season 3 Finale News",
-          "url": "https://www.goodhousekeeping.com/entertainment/tv-shows/a74697603/ncis-origins-episodes-season-3-finale-news/",
-          "source": "Good Housekeeping",
-          "snippet": ""
-        },
-        {
-          "title": "‘NCIS: Origins’ Season 3: The Best of Both Worlds",
-          "url": "https://www.hollywoodoutbreak.com/2026/12/28/ncis-origins-season-3-the-best-of-both-worlds/",
-          "source": "Hollywood Outbreak",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "growth stock",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2027-01-02T04:30:00-08:00",
-      "news": [
-        {
-          "title": "The Best Growth Stocks to Buy in 2027 With $1,000",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-2027-185002259.html",
-          "source": "Yahoo Finance",
-          "snippet": ""
-        },
-        {
-          "title": "My Annual Top 10 Stock Picks: 2027",
-          "url": "https://www.kiplinger.com/investing/my-annual-top-stock-picks-2027",
-          "source": "Kiplinger",
-          "snippet": ""
-        },
-        {
-          "title": "My Biggest Contrarian Bets For 2027 - 4 Stocks I'd Buy",
-          "url": "https://seekingalpha.com/article/4981136-my-biggest-contrarian-bets-for-2027-4-stocks-id-buy",
-          "source": "Seeking Alpha",
-          "snippet": ""
-        }
-      ]
-    },
-    {
-      "query": "harlan coben",
-      "geo": "US",
-      "traffic": 100,
-      "published": "2027-01-02T04:30:00-08:00",
-      "news": [
-        {
-          "title": "Prime Video’s 8-Part Thriller Based On A Harlan Coben Bestseller Is The Perfect Weekend Binge",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/prime-video-8-part-thriller-074521584.html",
+          "title": "Hoda Kotb and Al Roker delight fans with new photo — even as their reunion plans are thrown into chaos",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/hoda-kotb-al-roker-delight-191509318.html",
           "source": "Yahoo",
           "snippet": ""
         },
         {
-          "title": "Harlan Coben's Best Crime Thriller Series Isn't Even on Netflix",
-          "url": "https://collider.com/best-harlan-coben-series-shelter-prime-video/",
-          "source": "Collider",
-          "snippet": ""
-        },
-        {
-          "title": "Harlan Coben's Best Crime Thriller Series Isn't Even on Netflix",
-          "url": "https://www.aol.com/articles/harlan-cobens-best-crime-thriller-113118000.html",
-          "source": "AOL.com",
+          "title": "Hoda Kotb Shares a Glimpse into Her Joyful New Year’s Eve With Her Kids — And Al Roker",
+          "url": "https://www.today.com/popculture/hoda-kotb-al-roker-new-years-eve-2027-rcna617344",
+          "source": "TODAY.com",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "rihanna",
+      "query": "jett harrison",
       "geo": "US",
-      "traffic": 100,
-      "published": "2027-01-02T04:30:00-08:00",
+      "traffic": 200,
+      "published": "2027-01-02T08:10:00-08:00",
       "news": [
         {
-          "title": "Rihanna Stars in Lady Dior's Campaign With Her Daughter Rocki",
-          "url": "https://hypebae.com/2026/12/rihanna-lady-dior-bags-campaign-daughter-rocki-jonathan-anderson-sam-rock-information",
-          "source": "Hypebae",
+          "title": "Ohio State 5-star WR commit Jett Harrison reclassifies to 2027",
+          "url": "https://sports.yahoo.com/college-football/articles/ohio-state-5-star-wr-155501892.html",
+          "source": "Yahoo Sports",
           "snippet": ""
         },
         {
-          "title": "Rihanna and Rocki Bring a New Mood to Lady Dior",
-          "url": "https://pursuitist.com/rihanna-and-rocki-bring-a-new-mood-to-lady-dior/",
-          "source": "Pursuitist",
+          "title": "Five-star WR Jett Harrison reclassifies from 2028 to 2027, will join Ohio State next season",
+          "url": "https://247sports.com/college/ohio-state/article/five-star-wr-jett-harrison-reclassifies-from-2028-to-2027-will-join-ohio-state-footbal-next-season-294266246/",
+          "source": "247Sports",
           "snippet": ""
         },
         {
-          "title": "Dior Releases a New Chapter of Its Lady Dior Campaign With Rihanna",
-          "url": "https://ouispeakfashion.com/dior-lady-dior-2027-campaign-rihanna-new-visual",
-          "source": "Oui Speak Fashion",
+          "title": "Ohio State 5-star WR commit Jett Harrison now holds multiple Philadelphia City records",
+          "url": "https://www.on3.com/high-school/news/ohio-state-5-star-wr-commit-jett-harrison-now-holds-multiple-philadelphia-city-records/",
+          "source": "On3",
           "snippet": ""
         }
       ]
     },
     {
-      "query": "politico",
+      "query": "chiefs qb status week 17",
       "geo": "US",
-      "traffic": 100,
-      "published": "2027-01-02T04:10:00-08:00",
+      "traffic": 200,
+      "published": "2027-01-02T08:00:00-08:00",
       "news": [
         {
-          "title": "Bulgaria after 20 years in the EU: Was it worth it?",
-          "url": "https://www.dw.com/en/bulgaria-after-20-years-in-the-eu-was-it-worth-it/video-80326177",
-          "source": "DW.com",
+          "title": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
+          "url": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
+          "source": "ESPN",
           "snippet": ""
         },
         {
-          "title": "Bulgarians and Romanians see themselves as 'second-class European citizens,' 20 years after joining the EU",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/31/bulgarians-and-romanians-see-themselves-as-second-class-european-citizens-20-years-after-joining-the-eu_6816824_4.html",
-          "source": "Le Monde.fr",
+          "title": "Xavier Worthy ruled out for Saturday vs. Chargers",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/xavier-worthy-ruled-out-for-saturday-vs-chargers",
+          "source": "NBC Sports",
           "snippet": ""
         },
         {
-          "title": "20 years on, what has the EU done for Bulgaria and Romania?",
-          "url": "https://www.politico.eu/article/20-years-on-what-has-the-eu-done-for-bulgaria-and-romania/",
-          "source": "POLITICO.eu",
+          "title": "Chiefs-Chargers Week 17 Final injury report: Xavier Worthy out for first time this season",
+          "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/221055/chiefs-chargers-week-17-final-injury-report-xavier-worthy-out-first-time-season",
+          "source": "Arrowhead Pride",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "nvidia stock wall street expectations",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2027-01-02T08:00:00-08:00",
+      "news": [
+        {
+          "title": "Nvidia Stock Hasn’t Been So Unloved in Years. It Can Have a Better 2027.",
+          "url": "https://www.barrons.com/articles/nvidia-stock-ai-chips-jensen-huang-81b71e40",
+          "source": "Barron's",
+          "snippet": ""
+        },
+        {
+          "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-nvidia-125002829.html",
+          "source": "Yahoo Finance",
+          "snippet": ""
+        },
+        {
+          "title": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+          "url": "https://www.fool.com/investing/2027/01/01/nvidia-is-down-28-for-2026-heres-what-history-says-about-the-year-after-a-down-year/",
+          "source": "The Motley Fool",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "bainbridge ga",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2027-01-02T08:00:00-08:00",
+      "news": [
+        {
+          "title": "Suspect in custody after shooting in Bainbridge left multiple injured, officials say",
+          "url": "https://www.wctv.tv/2027/01/02/suspect-custody-after-shooting-bainbridge-left-multiple-injured-officials-say/",
+          "source": "WCTV",
+          "snippet": ""
+        },
+        {
+          "title": "Shooter in custody after multiple people injured in Bainbridge",
+          "url": "https://www.walb.com/2027/01/02/shooter-custody-after-multiple-people-injured-bainbridge/",
+          "source": "WALB",
+          "snippet": ""
+        },
+        {
+          "title": "Tallahassee hospital treating Bainbridge, Georgia shooting victims",
+          "url": "https://www.tallahassee.com/story/news/breaking/2027/01/02/bainbridge-georgia-shooting-victims-rushed-to-tallahassee-hospital/93453857007/",
+          "source": "Tallahassee Democrat",
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "query": "mateo pellegrino",
+      "geo": "US",
+      "traffic": 200,
+      "published": "2027-01-02T07:50:00-08:00",
+      "news": [
+        {
+          "title": "Pellegrino nel post: \"Come gruppo dobbiamo stare uniti, dobbiamo trovare la nostra forza\"",
+          "url": "https://www.laziopress.it/news/100305636870/pellegrino-nel-post-come-gruppo-dobbiamo-stare-uniti-dobbiamo-trovare-la-nostra-forza",
+          "source": "LazioPress.it",
+          "snippet": ""
+        },
+        {
+          "title": "Fiorentina-Lazio, tripletta di Pellegrino o autogol di Mandas? La decisione della Lega Serie A",
+          "url": "https://www.tuttomercatoweb.com/serie-a/fiorentina-lazio-tripletta-pellegrino-autogol-mandas-decisione-lega-serie-2309039",
+          "source": "TUTTOmercatoWEB",
+          "snippet": ""
+        },
+        {
+          "title": "Pellegrino e la previsione sui gol: cosa aveva detto a settembre e a che punto è dopo la doppietta alla Lazio",
+          "url": "https://www.corrieredellosport.it/news/calcio/serie-a/fiorentina/2027/01/02-153634133/pellegrino_e_la_previsione_sui_gol_cosa_aveva_detto_a_settembre_e_a_che_punto_dopo_la_doppietta_alla_lazio",
+          "source": "Corriere dello Sport",
           "snippet": ""
         }
       ]
